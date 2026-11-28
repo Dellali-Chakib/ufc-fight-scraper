@@ -1,9 +1,9 @@
 {
   "dataset_hashes": {
-    "output.csv": "6c0c37cdfdfd2eac5512a1e68a98731bc6b9a9af114ce4643d2c3ac165392830",
-    "ufc_fighters.db": "abb7d509b4736fd418e65a63e36ba786f539e2077b822a485aa1cb4d8a1ef154"
+    "output.csv": "c6300faf97d69dcedf064e158c2a110130a439a3df2141437518aa79ab408245",
+    "ufc_fighters.db": "67624e6f6556d9943d778503cddaeed8f16266f5a91ddc4548b5a594bf8d0b03"
   },
-  "discovered_through": "2026-11-28T04:01:55.556898+00:00",
+  "discovered_through": "2026-11-28T21:00:20.636381+00:00",
   "events": {
     "https://www.ufc.com/event/ufc-334": {
       "bouts": [
@@ -1100,8 +1100,245 @@
           "status": "complete"
         }
       ],
-      "checks": {},
+      "checks": {
+        "initial": {
+          "checked_at": "2026-11-28T21:01:44.395957+00:00",
+          "profiles": {
+            "https://www.ufc.com/athlete/aleksandre-topuria": {
+              "fetched_at": "2026-11-28T21:00:22.974277+00:00",
+              "url": "https://www.ufc.com/athlete/aleksandre-topuria"
+            },
+            "https://www.ufc.com/athlete/alessandro-costa": {
+              "fetched_at": "2026-11-28T21:00:23.967257+00:00",
+              "url": "https://www.ufc.com/athlete/alessandro-costa"
+            },
+            "https://www.ufc.com/athlete/alik-lorenz": {
+              "fetched_at": "2026-11-28T21:00:24.988555+00:00",
+              "url": "https://www.ufc.com/athlete/alik-lorenz"
+            },
+            "https://www.ufc.com/athlete/aljamain-sterling": {
+              "fetched_at": "2026-11-28T21:00:26.970943+00:00",
+              "url": "https://www.ufc.com/athlete/aljamain-sterling"
+            },
+            "https://www.ufc.com/athlete/amir-albazi": {
+              "fetched_at": "2026-11-28T21:00:36.957143+00:00",
+              "url": "https://www.ufc.com/athlete/amir-albazi"
+            },
+            "https://www.ufc.com/athlete/asu-almabayev": {
+              "fetched_at": "2026-11-28T21:00:28.895058+00:00",
+              "url": "https://www.ufc.com/athlete/asu-almabayev"
+            },
+            "https://www.ufc.com/athlete/brian-ortega": {
+              "fetched_at": "2026-11-28T21:00:29.948902+00:00",
+              "url": "https://www.ufc.com/athlete/brian-ortega"
+            },
+            "https://www.ufc.com/athlete/dan-hooker": {
+              "fetched_at": "2026-11-28T21:00:38.904624+00:00",
+              "url": "https://www.ufc.com/athlete/dan-hooker"
+            },
+            "https://www.ufc.com/athlete/diyar-nurgozhay": {
+              "fetched_at": "2026-11-28T21:00:44.966406+00:00",
+              "url": "https://www.ufc.com/athlete/diyar-nurgozhay"
+            },
+            "https://www.ufc.com/athlete/dom-mar-fan": {
+              "fetched_at": "2026-11-28T21:00:46.949576+00:00",
+              "url": "https://www.ufc.com/athlete/dom-mar-fan"
+            },
+            "https://www.ufc.com/athlete/ikram-aliskerov": {
+              "fetched_at": "2026-11-28T21:00:49.942930+00:00",
+              "url": "https://www.ufc.com/athlete/ikram-aliskerov"
+            },
+            "https://www.ufc.com/athlete/jake-matthews": {
+              "fetched_at": "2026-11-28T21:00:53.941898+00:00",
+              "url": "https://www.ufc.com/athlete/jake-matthews"
+            },
+            "https://www.ufc.com/athlete/jared-cannonier": {
+              "fetched_at": "2026-11-28T21:01:02.891548+00:00",
+              "url": "https://www.ufc.com/athlete/jared-cannonier"
+            },
+            "https://www.ufc.com/athlete/jiri-prochazka": {
+              "fetched_at": "2026-11-28T21:01:15.888005+00:00",
+              "url": "https://www.ufc.com/athlete/jiri-prochazka"
+            },
+            "https://www.ufc.com/athlete/john-mitchell": {
+              "fetched_at": "2026-11-28T21:01:16.891183+00:00",
+              "url": "https://www.ufc.com/athlete/john-mitchell"
+            },
+            "https://www.ufc.com/athlete/kevin-vallejos": {
+              "fetched_at": "2026-11-28T21:01:23.957682+00:00",
+              "url": "https://www.ufc.com/athlete/kevin-vallejos"
+            },
+            "https://www.ufc.com/athlete/kyoji-horiguchi": {
+              "fetched_at": "2026-11-28T21:01:25.968767+00:00",
+              "url": "https://www.ufc.com/athlete/kyoji-horiguchi"
+            },
+            "https://www.ufc.com/athlete/navajo-stirling": {
+              "fetched_at": "2026-11-28T21:01:27.911851+00:00",
+              "url": "https://www.ufc.com/athlete/navajo-stirling"
+            },
+            "https://www.ufc.com/athlete/nikolas-motta": {
+              "fetched_at": "2026-11-28T21:01:30.912918+00:00",
+              "url": "https://www.ufc.com/athlete/nikolas-motta"
+            },
+            "https://www.ufc.com/athlete/santiago-luna": {
+              "fetched_at": "2026-11-28T21:01:26.910426+00:00",
+              "url": "https://www.ufc.com/athlete/santiago-luna"
+            },
+            "https://www.ufc.com/athlete/shamil-gaziev": {
+              "fetched_at": "2026-11-28T21:01:31.921029+00:00",
+              "url": "https://www.ufc.com/athlete/shamil-gaziev"
+            },
+            "https://www.ufc.com/athlete/shoaib-yousaf": {
+              "fetched_at": "2026-11-28T21:01:38.913046+00:00",
+              "url": "https://www.ufc.com/athlete/shoaib-yousaf"
+            },
+            "https://www.ufc.com/athlete/tahir-abdullayev": {
+              "fetched_at": "2026-11-28T21:01:41.911610+00:00",
+              "url": "https://www.ufc.com/athlete/tahir-abdullayev"
+            },
+            "https://www.ufc.com/athlete/tallison-teixeira": {
+              "fetched_at": "2026-11-28T21:01:39.963567+00:00",
+              "url": "https://www.ufc.com/athlete/tallison-teixeira"
+            }
+          },
+          "results_evidence": {
+            "fetched_at": "2026-11-28T21:00:21.902670+00:00",
+            "sha256": "4307e1a0e7fea5b260dce9d14cdbbf926706029c1632087b7bdd2b505db1ae1d",
+            "status": 200,
+            "url": "https://www.ufc.com/event/ufc-fight-night-november-21-2026"
+          },
+          "unchanged_fighters": [
+            "13a0275fa13c4d26",
+            "98aa60cf58071fd6",
+            "a845f0735bc67405",
+            "cb696ebfb6598724"
+          ],
+          "upstream_incorporation": "unverified; a fresh response or unchanged statistics does not prove event incorporation"
+        }
+      },
       "id": "https://www.ufc.com/event/ufc-fight-night-november-21-2026",
+      "participant_identities": {
+        "https://www.ufc.com/athlete/aleksandre-topuria": {
+          "canonical_url": "https://www.ufc.com/athlete/aleksandre-topuria",
+          "fighter_id": "ufc-141174",
+          "source_id": "141174"
+        },
+        "https://www.ufc.com/athlete/alessandro-costa": {
+          "canonical_url": "https://www.ufc.com/athlete/alessandro-costa",
+          "fighter_id": "3fa97913cfd205d3",
+          "source_id": "118305"
+        },
+        "https://www.ufc.com/athlete/alik-lorenz": {
+          "canonical_url": "https://www.ufc.com/athlete/alik-lorenz",
+          "fighter_id": "ufc-159448",
+          "source_id": "159448"
+        },
+        "https://www.ufc.com/athlete/aljamain-sterling": {
+          "canonical_url": "https://www.ufc.com/athlete/aljamain-sterling",
+          "fighter_id": "cb696ebfb6598724",
+          "source_id": "28027"
+        },
+        "https://www.ufc.com/athlete/amir-albazi": {
+          "canonical_url": "https://www.ufc.com/athlete/amir-albazi",
+          "fighter_id": "6d35bf94f7d30241",
+          "source_id": "103036"
+        },
+        "https://www.ufc.com/athlete/asu-almabayev": {
+          "canonical_url": "https://www.ufc.com/athlete/asu-almabayev",
+          "fighter_id": "8d3273573b85be09",
+          "source_id": "129276"
+        },
+        "https://www.ufc.com/athlete/brian-ortega": {
+          "canonical_url": "https://www.ufc.com/athlete/brian-ortega",
+          "fighter_id": "def8166ff24bd237",
+          "source_id": "28088"
+        },
+        "https://www.ufc.com/athlete/dan-hooker": {
+          "canonical_url": "https://www.ufc.com/athlete/dan-hooker",
+          "fighter_id": "193b9d1858bc4df3",
+          "source_id": "28113"
+        },
+        "https://www.ufc.com/athlete/diyar-nurgozhay": {
+          "canonical_url": "https://www.ufc.com/athlete/diyar-nurgozhay",
+          "fighter_id": "709fadb644ee3f51",
+          "source_id": "145243"
+        },
+        "https://www.ufc.com/athlete/dom-mar-fan": {
+          "canonical_url": "https://www.ufc.com/athlete/dom-mar-fan",
+          "fighter_id": "530af2900b5a1693",
+          "source_id": "153188"
+        },
+        "https://www.ufc.com/athlete/ikram-aliskerov": {
+          "canonical_url": "https://www.ufc.com/athlete/ikram-aliskerov",
+          "fighter_id": "b07aed698fba8624",
+          "source_id": "120811"
+        },
+        "https://www.ufc.com/athlete/jake-matthews": {
+          "canonical_url": "https://www.ufc.com/athlete/jake-matthews",
+          "fighter_id": "a845f0735bc67405",
+          "source_id": "27989"
+        },
+        "https://www.ufc.com/athlete/jared-cannonier": {
+          "canonical_url": "https://www.ufc.com/athlete/jared-cannonier",
+          "fighter_id": "13a0275fa13c4d26",
+          "source_id": "28217"
+        },
+        "https://www.ufc.com/athlete/jiri-prochazka": {
+          "canonical_url": "https://www.ufc.com/athlete/jiri-prochazka",
+          "fighter_id": "009341ed974bad72",
+          "source_id": "99884"
+        },
+        "https://www.ufc.com/athlete/john-mitchell": {
+          "canonical_url": "https://www.ufc.com/athlete/john-mitchell",
+          "fighter_id": "ufc-162114",
+          "source_id": "162114"
+        },
+        "https://www.ufc.com/athlete/kevin-vallejos": {
+          "canonical_url": "https://www.ufc.com/athlete/kevin-vallejos",
+          "fighter_id": "239d8e5359022f3b",
+          "source_id": "131105"
+        },
+        "https://www.ufc.com/athlete/kyoji-horiguchi": {
+          "canonical_url": "https://www.ufc.com/athlete/kyoji-horiguchi",
+          "fighter_id": "98aa60cf58071fd6",
+          "source_id": "27950"
+        },
+        "https://www.ufc.com/athlete/navajo-stirling": {
+          "canonical_url": "https://www.ufc.com/athlete/navajo-stirling",
+          "fighter_id": "b4b496ec2197ee3e",
+          "source_id": "142273"
+        },
+        "https://www.ufc.com/athlete/nikolas-motta": {
+          "canonical_url": "https://www.ufc.com/athlete/nikolas-motta",
+          "fighter_id": "37f560436d745c18",
+          "source_id": "105642"
+        },
+        "https://www.ufc.com/athlete/santiago-luna": {
+          "canonical_url": "https://www.ufc.com/athlete/santiago-luna",
+          "fighter_id": "ufc-150667",
+          "source_id": "150667"
+        },
+        "https://www.ufc.com/athlete/shamil-gaziev": {
+          "canonical_url": "https://www.ufc.com/athlete/shamil-gaziev",
+          "fighter_id": "6747ccd6d1acd266",
+          "source_id": "131083"
+        },
+        "https://www.ufc.com/athlete/shoaib-yousaf": {
+          "canonical_url": "https://www.ufc.com/athlete/shoaib-yousaf",
+          "fighter_id": "ufc-162115",
+          "source_id": "162115"
+        },
+        "https://www.ufc.com/athlete/tahir-abdullayev": {
+          "canonical_url": "https://www.ufc.com/athlete/tahir-abdullayev",
+          "fighter_id": "ufc-157721",
+          "source_id": "157721"
+        },
+        "https://www.ufc.com/athlete/tallison-teixeira": {
+          "canonical_url": "https://www.ufc.com/athlete/tallison-teixeira",
+          "fighter_id": "17923f676f100e16",
+          "source_id": "143031"
+        }
+      },
       "participants": [
         "https://www.ufc.com/athlete/aleksandre-topuria",
         "https://www.ufc.com/athlete/alessandro-costa",
@@ -1129,8 +1366,8 @@
         "https://www.ufc.com/athlete/tallison-teixeira"
       ],
       "results_evidence": {
-        "fetched_at": "2026-11-28T04:01:58.945949+00:00",
-        "sha256": "975fe9ac16923ab47d0476244b9f82e8584a5329cdb01c246463e50da4b24038",
+        "fetched_at": "2026-11-28T21:00:21.902670+00:00",
+        "sha256": "4307e1a0e7fea5b260dce9d14cdbbf926706029c1632087b7bdd2b505db1ae1d",
         "status": 200,
         "url": "https://www.ufc.com/event/ufc-fight-night-november-21-2026"
       },
@@ -1567,7 +1804,7 @@
       "url": "https://www.ufc.com/event/ufc-fight-night-october-31-2026"
     }
   },
-  "generation": "af0d850f861429a5d30eadc1ff585824ec2c1659ea22dfe8c35001b63bf120fa",
+  "generation": "a29cd83dd930aaf9c5d3ce0f94d54ee28d450037f34a496d4e37a45581d1f084",
   "schema_version": 1,
   "tracking_since": "2026-10-28T22:09:31.582630+00:00"
 }
