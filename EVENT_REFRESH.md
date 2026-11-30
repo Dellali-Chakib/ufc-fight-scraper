@@ -228,3 +228,45 @@ sidecars and `report.json`). It validates the manifest, baseline, API schema and
 favorite-policy stability without network collection or publication. The main
 `output.csv` is not changed by this review layout. Hosted checks remain pending
 until an authenticated review-branch push succeeds.
+
+## Upcoming card feed for GitLab Pages
+
+The upcoming collector uses the same UFC source client as the scraper.
+It reads the official Upcoming listing, orders eligible events by their announced
+start times, and validates the selected event page and the versioned JSON
+snapshot separately from the roster and completed-event transaction.
+
+Run from a native Windows copy of the scraper repository with its installed
+Python environment:
+
+```powershell
+& "$env:USERPROFILE\venvs\ufc-fight-scraper\Scripts\python.exe" -m scripts.collect_upcoming --output upcoming-event.json --evidence upcoming-evidence
+if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+```
+
+A failed request or validation leaves the previous output in place. Review the
+source response archives and metadata in the evidence directory. The frontend labels a
+snapshot stale after 13 hours or after a failed refresh. It marks that the
+scheduled start has passed when the first announced section begins. It hides
+the card eight hours after the scheduled main-card start so an old snapshot
+cannot remain on the Upcoming Event page indefinitely.
+
+The separate **Refresh upcoming UFC card** workflow collects on Windows for
+relevant pull requests, on manual runs, and at 00:47, 06:47, 12:47, and 18:47
+UTC from the default branch. Collection-only runs provide snapshot and source
+artifacts for review. To publish, set `PUBLISH_UPCOMING_FEED` to `true` under
+repository **Settings → Secrets and variables → Actions → Variables**, then
+run **Refresh upcoming UFC card** from the default branch.
+
+The publisher validates the downloaded snapshot before touching the feed. A
+successful first publication initializes `upcoming-feed` with a one-file root
+commit. Later runs fast-forward that branch, or succeed without a commit when
+the snapshot bytes are unchanged. A newer fetch time is still published for an
+unchanged card so the frontend can report freshness. Repository rules must
+permit the workflow token to create or fast-forward the feed branch.
+
+The frontend defaults to the public raw GitHub URL on that branch. If another
+host serves the feed, set `VITE_UPCOMING_EVENT_URL` before building GitLab Pages.
+A cross-origin host must allow requests from the Pages origin. The JSON endpoint
+must be reachable by browsers without credentials. Further snapshots at the
+same URL are picked up at runtime.
