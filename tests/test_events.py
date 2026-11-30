@@ -22,8 +22,8 @@ from scraper.identity import reconcile
 from scraper.source import SourceError
 from scraper.stat_scraper import collect_profile
 from scripts.actions_refresh import allowed_publish, push_candidate
-from test_refresh import BASE, FIXTURES, Pages, fixture, terminal
-from test_runtime import response
+from tests.test_refresh import BASE, FIXTURES, Pages, fixture, terminal
+from tests.test_runtime import response
 from validate_export import validate
 
 EVENT='https://www.ufc.com/event/ufc-334'
@@ -181,7 +181,7 @@ class EventRefreshTests(unittest.TestCase):
 
     def test_fresh_checks_ignore_old_or_expired_current_profile_archives(self):
         from scraper.runtime import Runtime
-        from test_runtime import metadata
+        from tests.test_runtime import metadata
         for hours in (1,48):
             def runtime(*args,**kwargs):
                 client=Runtime(*args,**kwargs)
@@ -323,7 +323,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertFalse(any('rebase' in c or '--force' in c or '-A' in c for c in calls))
 
     def test_workflow_schedule_permissions_platform_and_no_bootstrap(self):
-        root=Path(__file__).parent/'.github/workflows'
+        root=Path(__file__).resolve().parents[1]/'.github/workflows'
         daily=(root/'update_data.yml').read_text();full=(root/'reconcile_ufc.yml').read_text();diag=(root/'diagnose_ufc.yml').read_text()
         self.assertIn("cron: '23 13 * * *'",daily)
         self.assertNotIn('schedule:',full)

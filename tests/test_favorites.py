@@ -76,7 +76,7 @@ class FavoriteAliasTests(unittest.TestCase):
         from scraper.identity import validate_favorite_aliases
         from scraper.contract import Fighter
         from scraper.stat_scraper import collect_profile
-        from test_refresh import Pages, terminal, fixture, TODAY
+        from tests.test_refresh import Pages, terminal, fixture, TODAY
         url=BASE+'kayla-harrison'
         fields,_=collect_profile(Pages({url:terminal(fixture('kayla-harrison'))}),url,TODAY)
         unsafe=Fighter.model_validate(dict(fields,fighter_id='ufc-136296',favorite_aliases='100 kayla-harrison'))

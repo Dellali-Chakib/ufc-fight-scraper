@@ -19,7 +19,7 @@ from scraper.directory import discover
 from scraper.fighter_stats import parse_profile
 from scraper.runtime import Archive, Cancelled, Limiter, Metrics, Runtime
 from scraper.source import Client, DIRECTORY, SourceError
-from test_refresh import BASE, FIXTURES, TODAY, fixture, terminal
+from tests.test_refresh import BASE, FIXTURES, TODAY, fixture, terminal
 from validate_export import validate
 
 
