@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-30T02:22:29.150078+00:00",
+  "fetchedAt": "2026-11-30T19:45:16.667377+00:00",
   "event": {
     "name": "UFC Fight Night",
     "headline": "Israel Adesanya vs Shara Magomedov",
@@ -45,18 +45,18 @@
             ]
           },
           {
-            "id": "13248",
-            "division": "Welterweight Bout",
+            "id": "13286",
+            "division": "Featherweight Bout",
             "fighters": [
               {
-                "name": "Levan Chokheli",
-                "url": "https://www.ufc.com/athlete/levan-chokheli",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/CHOKHELI_LEVAN_R_06-20.png?itok=ASP8_llp"
+                "name": "Luke Riley",
+                "url": "https://www.ufc.com/athlete/luke-riley",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/RILEY_LUKE_L_07-11.png?itok=YNH34DxG"
               },
               {
-                "name": "Islam Dulatov",
-                "url": "https://www.ufc.com/athlete/islam-dulatov",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/DULATOV_ISLAM_R_07-19.png?itok=-KhE0UjR"
+                "name": "Gabriel Santos",
+                "url": "https://www.ufc.com/athlete/gabriel-santos",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-02/SANTOS_GABRIEL_R_02-08.png?itok=a4oFa2AC"
               }
             ]
           },
@@ -73,6 +73,22 @@
                 "name": "Mario Pinto",
                 "url": "https://www.ufc.com/athlete/mario-pinto",
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/PINTO_MARIO_R_10-11.png?itok=dYjm2-Hv"
+              }
+            ]
+          },
+          {
+            "id": "13248",
+            "division": "Welterweight Bout",
+            "fighters": [
+              {
+                "name": "Levan Chokheli",
+                "url": "https://www.ufc.com/athlete/levan-chokheli",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/CHOKHELI_LEVAN_R_06-20.png?itok=ASP8_llp"
+              },
+              {
+                "name": "Islam Dulatov",
+                "url": "https://www.ufc.com/athlete/islam-dulatov",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/DULATOV_ISLAM_R_07-19.png?itok=-KhE0UjR"
               }
             ]
           },
@@ -107,22 +123,6 @@
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-05/CUTELABA_ION_R_05-10.png?itok=dpbaTwhv"
               }
             ]
-          },
-          {
-            "id": "13286",
-            "division": "Featherweight Bout",
-            "fighters": [
-              {
-                "name": "Luke Riley",
-                "url": "https://www.ufc.com/athlete/luke-riley",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/RILEY_LUKE_L_07-11.png?itok=YNH34DxG"
-              },
-              {
-                "name": "Gabriel Santos",
-                "url": "https://www.ufc.com/athlete/gabriel-santos",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-02/SANTOS_GABRIEL_R_02-08.png?itok=a4oFa2AC"
-              }
-            ]
           }
         ]
       },
@@ -131,22 +131,6 @@
         "name": "Prelims",
         "startsAt": "2026-12-05T15:00:00+00:00",
         "bouts": [
-          {
-            "id": "13251",
-            "division": "Flyweight Bout",
-            "fighters": [
-              {
-                "name": "Bruno Silva",
-                "url": "https://www.ufc.com/athlete/bruno-silva",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/SILVA_BRUNO_L_06-06.png?itok=lrpIw9Dw"
-              },
-              {
-                "name": "Jafel Filho",
-                "url": "https://www.ufc.com/athlete/jafel-filho",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-03/FILHO_JAFEL_R_03-18.png?itok=Kau6Y1dn"
-              }
-            ]
-          },
           {
             "id": "13252",
             "division": "Light Heavyweight Bout",
@@ -160,54 +144,6 @@
                 "name": "Ivan Gnizditskiy",
                 "url": "https://www.ufc.com/athlete/ivan-gnizditskiy",
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/image/fighter_images/SHADOW_Fighter_fullLength_BLUE.png?VersionId=1Jeml9w1QwZqmMUJDg8qTrTk7fFhqUra&itok=BgqHA24D"
-              }
-            ]
-          },
-          {
-            "id": "13253",
-            "division": "Middleweight Bout",
-            "fighters": [
-              {
-                "name": "Marco Tulio",
-                "url": "https://www.ufc.com/athlete/marco-tulio",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/12/TULIO_MARCO_L_01-11.png?itok=NdiJ7qdN"
-              },
-              {
-                "name": "JunYong Park",
-                "url": "https://www.ufc.com/athlete/jun-yong-park",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/PARK_JUNYONG_R_10-25.png?itok=EP89Vm8v"
-              }
-            ]
-          },
-          {
-            "id": "13254",
-            "division": "Bantamweight Bout",
-            "fighters": [
-              {
-                "name": "Pavel Andrusca",
-                "url": "https://www.ufc.com/athlete/pavel-andrusca",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/ANDRUSCA_PAVEL_R_09-05.png?itok=SB8FngIq"
-              },
-              {
-                "name": "Mahammadali Osmanli",
-                "url": "https://www.ufc.com/athlete/mahammadali-osmanli",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/OSMANLI_MAHAMMADALI_L_09-26.png?itok=bYG-PGhq"
-              }
-            ]
-          },
-          {
-            "id": "13255",
-            "division": "Middleweight Bout",
-            "fighters": [
-              {
-                "name": "Modestino Rodrigues",
-                "url": "https://www.ufc.com/athlete/modestino-rodrigues",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/RODRIGUES_MODESTINO_R_09-01.png?itok=BeHk6h5D"
-              },
-              {
-                "name": "Matthieu Duclos",
-                "url": "https://www.ufc.com/athlete/matthieu-letho-duclos",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/DUCLOS_MATTHIEU_L_09-05.png?itok=i3eeGT2N"
               }
             ]
           },
@@ -240,6 +176,86 @@
                 "name": "Elves Brener",
                 "url": "https://www.ufc.com/athlete/elves-brener",
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-08/BRENNER_ELVES_R_08-03.png?itok=nDoyeDiy"
+              }
+            ]
+          },
+          {
+            "id": "13255",
+            "division": "Middleweight Bout",
+            "fighters": [
+              {
+                "name": "Modestino Rodrigues",
+                "url": "https://www.ufc.com/athlete/modestino-rodrigues",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/RODRIGUES_MODESTINO_R_09-01.png?itok=BeHk6h5D"
+              },
+              {
+                "name": "Matthieu Duclos",
+                "url": "https://www.ufc.com/athlete/matthieu-letho-duclos",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/DUCLOS_MATTHIEU_L_09-05.png?itok=i3eeGT2N"
+              }
+            ]
+          },
+          {
+            "id": "13251",
+            "division": "Flyweight Bout",
+            "fighters": [
+              {
+                "name": "Bruno Silva",
+                "url": "https://www.ufc.com/athlete/bruno-silva",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/SILVA_BRUNO_L_06-06.png?itok=lrpIw9Dw"
+              },
+              {
+                "name": "Jafel Filho",
+                "url": "https://www.ufc.com/athlete/jafel-filho",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-03/FILHO_JAFEL_R_03-18.png?itok=Kau6Y1dn"
+              }
+            ]
+          },
+          {
+            "id": "13254",
+            "division": "Bantamweight Bout",
+            "fighters": [
+              {
+                "name": "Pavel Andrusca",
+                "url": "https://www.ufc.com/athlete/pavel-andrusca",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/ANDRUSCA_PAVEL_R_09-05.png?itok=SB8FngIq"
+              },
+              {
+                "name": "Mahammadali Osmanli",
+                "url": "https://www.ufc.com/athlete/mahammadali-osmanli",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/OSMANLI_MAHAMMADALI_L_09-26.png?itok=bYG-PGhq"
+              }
+            ]
+          },
+          {
+            "id": "13253",
+            "division": "Middleweight Bout",
+            "fighters": [
+              {
+                "name": "Marco Tulio",
+                "url": "https://www.ufc.com/athlete/marco-tulio",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/12/TULIO_MARCO_L_01-11.png?itok=NdiJ7qdN"
+              },
+              {
+                "name": "JunYong Park",
+                "url": "https://www.ufc.com/athlete/junyong-park",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/PARK_JUNYONG_R_10-25.png?itok=EP89Vm8v"
+              }
+            ]
+          },
+          {
+            "id": "13304",
+            "division": "Middleweight Bout",
+            "fighters": [
+              {
+                "name": "Anvarbek Daniyalbekov",
+                "url": "https://www.ufc.com/athlete/anvarbek-daniyalbekov",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/image/fighter_images/SHADOW_Fighter_fullLength_RED.png?VersionId=0NwYm4ow5ym9PWjgcpd05ObDBIC5pBtX&itok=CFBkG7gS"
+              },
+              {
+                "name": "Robert Bryczek",
+                "url": "https://www.ufc.com/athlete/robert-bryczek",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/BRYCZEK_ROBERT_R_09-26.png?itok=82Vjz925"
               }
             ]
           }
