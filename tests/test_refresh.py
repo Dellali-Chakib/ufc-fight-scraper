@@ -25,7 +25,7 @@ from scraper.identity import reconcile
 from scraper.source import DIRECTORY, Client, SourceError
 from validate_export import validate
 
-FIXTURES = Path(__file__).parent / "tests/fixtures"
+FIXTURES = Path(__file__).parent / "fixtures"
 TODAY = date(2026, 11, 24)
 BASE = "https://www.ufc.com/athlete/"
 

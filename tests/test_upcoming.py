@@ -12,7 +12,7 @@ from scripts.collect_upcoming import collect, parse_card, parse_upcoming
 from scripts.publish_upcoming import FILE, REF, publish
 from scripts.upcoming_snapshot import SnapshotError, validate_snapshot
 
-FIXTURES = Path(__file__).resolve().parent / 'tests/fixtures/events'
+FIXTURES = Path(__file__).resolve().parent / 'fixtures/events'
 CAPTURED = (FIXTURES / 'listing.html').read_text(encoding='utf-8')
 COMPLETED = (FIXTURES / 'ufc-334.html').read_text(encoding='utf-8')
 LIVE_URL = 'https://www.ufc.com/event/ufc-fight-night-december-05-2026'
