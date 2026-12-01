@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-30T19:45:16.667377+00:00",
+  "fetchedAt": "2026-12-01T16:41:20.047302+00:00",
   "event": {
     "name": "UFC Fight Night",
     "headline": "Israel Adesanya vs Shara Magomedov",
@@ -57,22 +57,6 @@
                 "name": "Gabriel Santos",
                 "url": "https://www.ufc.com/athlete/gabriel-santos",
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-02/SANTOS_GABRIEL_R_02-08.png?itok=a4oFa2AC"
-              }
-            ]
-          },
-          {
-            "id": "13247",
-            "division": "Heavyweight Bout",
-            "fighters": [
-              {
-                "name": "Serghei Spivac",
-                "url": "https://www.ufc.com/athlete/serghei-spivac",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/SPIVAC_SERGHEI_L_08-22.png?itok=4zTw1bbp"
-              },
-              {
-                "name": "Mario Pinto",
-                "url": "https://www.ufc.com/athlete/mario-pinto",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/PINTO_MARIO_R_10-11.png?itok=dYjm2-Hv"
               }
             ]
           },
