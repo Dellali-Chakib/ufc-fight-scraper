@@ -1,11 +1,11 @@
 {
   "aliases_hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
   "baseline": {
-    "collection-success.json": "795c3211b5bb3802a1ba324e40fc3570f7bf084c278d9e19bb6eddfcc6ca2551",
-    "event-refresh-state.json": "42cc09ccaa1ac378c0f3da41175563ed299fd65b730a285dfb602b73d8fd9513",
-    "fighter-source-times.json": "64d14592abc40535c575e818cec906708c9b0bb7f33a5ebf11fafa274a26813d",
-    "output.csv": "c6300faf97d69dcedf064e158c2a110130a439a3df2141437518aa79ab408245",
-    "ufc_fighters.db": "67624e6f6556d9943d778503cddaeed8f16266f5a91ddc4548b5a594bf8d0b03"
+    "collection-success.json": "1a6d07d4cc407c67baa735db51c738805417c26d55a215ae798801da7f72f994",
+    "event-refresh-state.json": "eda0719833104a92e716e775db0d2b42e9389bbc140fe148b2d1cc94f013ead6",
+    "fighter-source-times.json": "232f98c1a2d91050aef5d9ec894a229304e8046aae39c75754fe9ca25b87799e",
+    "output.csv": "6a490acfc1092b3bcb1d26d645e4fb579e6d127733dc04a32644b32705c3c82c",
+    "ufc_fighters.db": "4971fb6ce9c6382ecc6f89db6bc91e73bac97c66cc64d1cb1f22ddf48e2ff9e2"
   },
   "changes": {
     "added": [],
@@ -45,7 +45,7 @@
     "weight": 77,
     "weight_class": 78
   },
-  "completed": "2026-11-29T21:26:22.717706+00:00",
+  "completed": "2026-12-01T04:02:07.554363+00:00",
   "coverage": {
     "bad_sample": 1960,
     "dob": 3076,
@@ -86,1341 +86,1341 @@
   "failed": {},
   "fetch_provenance": {
     "https://www.ufc.com/athlete/amanda-nunes": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\dedee9e6a32c8a4c3aabf6e2aec9f72f89e09a4a8980246e14764d12f42c898b.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\dedee9e6a32c8a4c3aabf6e2aec9f72f89e09a4a8980246e14764d12f42c898b.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:02.815132+00:00"
+      "fetched_at": "2026-12-01T03:57:47.050103+00:00"
     },
     "https://www.ufc.com/athlete/amanda-nunes?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\b77e10e42ea72ba5aea0292b147fbc5d0dea4ea37c4b8ec2c3f7dd20dec16599.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\b77e10e42ea72ba5aea0292b147fbc5d0dea4ea37c4b8ec2c3f7dd20dec16599.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:05.504569+00:00"
+      "fetched_at": "2026-12-01T03:57:48.954276+00:00"
     },
     "https://www.ufc.com/athlete/amanda-nunes?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\81cb3028136816f7124f9f7bf34479aac0e57058df0a8cea31a3427a8bc31ebf.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\81cb3028136816f7124f9f7bf34479aac0e57058df0a8cea31a3427a8bc31ebf.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:07.590341+00:00"
+      "fetched_at": "2026-12-01T03:57:52.980452+00:00"
     },
     "https://www.ufc.com/athlete/amanda-nunes?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\ca5fecb036535601a30c38ce8d54fcc615f178a21911a3c02855695f311950f3.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\ca5fecb036535601a30c38ce8d54fcc615f178a21911a3c02855695f311950f3.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:09.739762+00:00"
+      "fetched_at": "2026-12-01T03:57:56.196590+00:00"
     },
     "https://www.ufc.com/athlete/amanda-nunes?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\77f657811bde4ba48dab6af7eba275e78f48c5c45b11b6a9c4e79e74abc393f1.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\77f657811bde4ba48dab6af7eba275e78f48c5c45b11b6a9c4e79e74abc393f1.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:13.589765+00:00"
+      "fetched_at": "2026-12-01T03:57:58.866313+00:00"
     },
     "https://www.ufc.com/athlete/amanda-nunes?page=5": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\2d027a1ef7be5ab2357e083f6f7a20832143eb552ca3d857e47c9a00363afb8f.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\2d027a1ef7be5ab2357e083f6f7a20832143eb552ca3d857e47c9a00363afb8f.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:18.754426+00:00"
+      "fetched_at": "2026-12-01T03:58:00.889027+00:00"
     },
     "https://www.ufc.com/athlete/amanda-nunes?page=6": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\5cbec44d947a8d72e000017c4700cc2b2aa0c93e4b995af12877000b33ed1ff8.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\5cbec44d947a8d72e000017c4700cc2b2aa0c93e4b995af12877000b33ed1ff8.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:20.577680+00:00"
+      "fetched_at": "2026-12-01T03:58:03.956712+00:00"
     },
     "https://www.ufc.com/athlete/andre-petroski": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\bfed6ca1ffb25a8adf2cf7e2324ff3d62b193b36b3486bac1a3f25175fe9636d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\bfed6ca1ffb25a8adf2cf7e2324ff3d62b193b36b3486bac1a3f25175fe9636d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:00.758284+00:00"
+      "fetched_at": "2026-12-01T03:57:46.108196+00:00"
     },
     "https://www.ufc.com/athlete/andre-petroski?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3051bd3a19862048d83459b7083bd2923a5d62093144b0fdb2c52abe69bd1804.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3051bd3a19862048d83459b7083bd2923a5d62093144b0fdb2c52abe69bd1804.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:02.744927+00:00"
+      "fetched_at": "2026-12-01T03:57:51.280925+00:00"
     },
     "https://www.ufc.com/athlete/andre-petroski?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\67c71e9c37d69a78dcbf3fbc8699ddcafdabf667a05d2e24002d4957884cc79e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\67c71e9c37d69a78dcbf3fbc8699ddcafdabf667a05d2e24002d4957884cc79e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:11.503957+00:00"
+      "fetched_at": "2026-12-01T03:57:54.883383+00:00"
     },
     "https://www.ufc.com/athlete/andre-petroski?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f74013b198d9d22850884d32a43ce161765cd26f9ffa2588f4b9bbdeb9a2c385.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f74013b198d9d22850884d32a43ce161765cd26f9ffa2588f4b9bbdeb9a2c385.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:21.320544+00:00"
+      "fetched_at": "2026-12-01T03:57:56.911871+00:00"
     },
     "https://www.ufc.com/athlete/andre-petroski?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\9397044c6b500d8bbb4f270213c2fea168c2191a02e33770385d62772099dcde.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\9397044c6b500d8bbb4f270213c2fea168c2191a02e33770385d62772099dcde.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:22.500678+00:00"
+      "fetched_at": "2026-12-01T03:57:58.104736+00:00"
     },
     "https://www.ufc.com/athlete/austin-bashi": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c8194a72a193d325f3c9e40edb20276530383907a1b6e3fed2f9b802f7fdf1ef.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c8194a72a193d325f3c9e40edb20276530383907a1b6e3fed2f9b802f7fdf1ef.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:03.752676+00:00"
+      "fetched_at": "2026-12-01T03:57:45.122617+00:00"
     },
     "https://www.ufc.com/athlete/austin-bashi?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\da781c08087802421c06ebeaa2c6f840025459b246009ad24e14091b9c37ea67.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\da781c08087802421c06ebeaa2c6f840025459b246009ad24e14091b9c37ea67.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:06.889069+00:00"
+      "fetched_at": "2026-12-01T03:57:49.685026+00:00"
     },
     "https://www.ufc.com/athlete/bia-mesquita": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\fc5ec190dada13bc84cbe2851e910e996c7a4707e221e0eda23b72960ad653f2.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\fc5ec190dada13bc84cbe2851e910e996c7a4707e221e0eda23b72960ad653f2.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:09.796879+00:00"
+      "fetched_at": "2026-12-01T03:57:53.155438+00:00"
     },
     "https://www.ufc.com/athlete/bia-mesquita?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\7817db0b5195e2a1b8b8148705d49bbfb8f5331423ba661700983c06e090151c.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\7817db0b5195e2a1b8b8148705d49bbfb8f5331423ba661700983c06e090151c.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:12.831257+00:00"
+      "fetched_at": "2026-12-01T03:58:00.342158+00:00"
     },
     "https://www.ufc.com/athlete/bilal-hasan": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\d37c3b34b8842c734403cdd9d4de58a35dcaf6ff0ac7c143fb2143da5a4ed26e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\d37c3b34b8842c734403cdd9d4de58a35dcaf6ff0ac7c143fb2143da5a4ed26e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:07.718981+00:00"
+      "fetched_at": "2026-12-01T03:57:50.105645+00:00"
     },
     "https://www.ufc.com/athlete/billy-elekana": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\b7310046c958cab5beb63e103a1a7075f231ee9d8cc8d6e2c9c6eebfef099a99.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\b7310046c958cab5beb63e103a1a7075f231ee9d8cc8d6e2c9c6eebfef099a99.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:15.744539+00:00"
+      "fetched_at": "2026-12-01T03:58:08.119539+00:00"
     },
     "https://www.ufc.com/athlete/billy-elekana?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\e758a0ce34b5c371f22fc9f520326a89afcf63fd3facbe0662dcea4f943c6cf2.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\e758a0ce34b5c371f22fc9f520326a89afcf63fd3facbe0662dcea4f943c6cf2.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:17.754723+00:00"
+      "fetched_at": "2026-12-01T03:58:14.175240+00:00"
     },
     "https://www.ufc.com/athlete/caio-borralho": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\00d1f32163ea671c265dc3b32b0a902a813a42a068a7abf5043900cf0f50ebae.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\00d1f32163ea671c265dc3b32b0a902a813a42a068a7abf5043900cf0f50ebae.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:13.716112+00:00"
+      "fetched_at": "2026-12-01T03:58:09.113323+00:00"
     },
     "https://www.ufc.com/athlete/caio-borralho?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c93e942c0150205cc4555a1d5734dabdb7c816e81cdc1b78b1d0059766f14ddb.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c93e942c0150205cc4555a1d5734dabdb7c816e81cdc1b78b1d0059766f14ddb.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:15.686872+00:00"
+      "fetched_at": "2026-12-01T03:58:13.076262+00:00"
     },
     "https://www.ufc.com/athlete/caio-borralho?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c1681fc38ec8e75445b1ce57dd6342114e1a01867e598464495118738e038f4f.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c1681fc38ec8e75445b1ce57dd6342114e1a01867e598464495118738e038f4f.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:27.781357+00:00"
+      "fetched_at": "2026-12-01T03:58:17.359837+00:00"
     },
     "https://www.ufc.com/athlete/caio-borralho?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\488dd523a776ef0300d3dc3d3bec0d96b1c88fe77f0816a21b3c3062db12ce68.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\488dd523a776ef0300d3dc3d3bec0d96b1c88fe77f0816a21b3c3062db12ce68.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:35.511624+00:00"
+      "fetched_at": "2026-12-01T03:58:21.991861+00:00"
     },
     "https://www.ufc.com/athlete/carlos-calderon": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\5815eebe179c9008febb69c875c11522254023e05a3e9425529336648accd34e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\5815eebe179c9008febb69c875c11522254023e05a3e9425529336648accd34e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:18.711660+00:00"
+      "fetched_at": "2026-12-01T03:58:01.096388+00:00"
     },
     "https://www.ufc.com/athlete/cesar-almeida": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\26c4e2c101a31ca68f921bfbc5e0b5aeec49a9da63a660f9b4daa39e56d50fbe.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\26c4e2c101a31ca68f921bfbc5e0b5aeec49a9da63a660f9b4daa39e56d50fbe.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:30.673054+00:00"
+      "fetched_at": "2026-12-01T03:58:02.096257+00:00"
     },
     "https://www.ufc.com/athlete/cesar-almeida?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\36bf0871a4a17c8a7b7d1030cb8973f89f310f7eae2c7d879ae6dfc5ee45d78e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\36bf0871a4a17c8a7b7d1030cb8973f89f310f7eae2c7d879ae6dfc5ee45d78e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:32.652454+00:00"
+      "fetched_at": "2026-12-01T03:58:10.817728+00:00"
     },
     "https://www.ufc.com/athlete/cesar-almeida?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\13c938dbe4fe1b3b5f6626c7e393ac2117b40f021a6ff38d842981a8d888bd2f.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\13c938dbe4fe1b3b5f6626c7e393ac2117b40f021a6ff38d842981a8d888bd2f.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:34.471875+00:00"
+      "fetched_at": "2026-12-01T03:58:14.770331+00:00"
     },
     "https://www.ufc.com/athlete/charles-radtke": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\b2c8053be48db5644a58bfd25e739262c20126b2cdd9ff9368821e3f52a2c920.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\b2c8053be48db5644a58bfd25e739262c20126b2cdd9ff9368821e3f52a2c920.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:22.669786+00:00"
+      "fetched_at": "2026-12-01T03:58:04.104618+00:00"
     },
     "https://www.ufc.com/athlete/charles-radtke?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\8315094fe7363d4223e88608d3b4c4e953d4b738d4a5226d32387220f7fe84ec.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\8315094fe7363d4223e88608d3b4c4e953d4b738d4a5226d32387220f7fe84ec.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:26.815067+00:00"
+      "fetched_at": "2026-12-01T03:58:05.250514+00:00"
     },
     "https://www.ufc.com/athlete/charles-radtke?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\573993b593ab70db5a6d64e4f3838bfc774c6c530206004523e0dfc8b05a64af.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\573993b593ab70db5a6d64e4f3838bfc774c6c530206004523e0dfc8b05a64af.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:29.360672+00:00"
+      "fetched_at": "2026-12-01T03:58:06.937337+00:00"
     },
     "https://www.ufc.com/athlete/chris-duncan": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\63ed037226344e5a91f9ec59309a75a27f770fb08fc05a2e65233ef6ffcd2d0d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\63ed037226344e5a91f9ec59309a75a27f770fb08fc05a2e65233ef6ffcd2d0d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:23.715813+00:00"
+      "fetched_at": "2026-12-01T03:58:07.107616+00:00"
     },
     "https://www.ufc.com/athlete/chris-duncan?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\de542a7e3044025d1aa64dc595b95de5b1bec11c8dac21495427c59a4c384121.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\de542a7e3044025d1aa64dc595b95de5b1bec11c8dac21495427c59a4c384121.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:25.889284+00:00"
+      "fetched_at": "2026-12-01T03:58:11.118980+00:00"
     },
     "https://www.ufc.com/athlete/chris-duncan?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\7e79bedd732e9ff053761042392c860fe5c88db0ffe7af007a581406a2996f3f.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\7e79bedd732e9ff053761042392c860fe5c88db0ffe7af007a581406a2996f3f.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:28.796740+00:00"
+      "fetched_at": "2026-12-01T03:58:20.763712+00:00"
     },
     "https://www.ufc.com/athlete/ciryl-gane": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f1534c42eafd6b54d308ff4be23477da0ca3e017624f98fd4f4aedfb70c53f41.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f1534c42eafd6b54d308ff4be23477da0ca3e017624f98fd4f4aedfb70c53f41.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:29.677414+00:00"
+      "fetched_at": "2026-12-01T03:58:15.129324+00:00"
     },
     "https://www.ufc.com/athlete/ciryl-gane?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\9ec9a61cf83958c35157228bff2c9f76cc3b97d971a510871af3425094c15f43.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\9ec9a61cf83958c35157228bff2c9f76cc3b97d971a510871af3425094c15f43.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:33.799472+00:00"
+      "fetched_at": "2026-12-01T03:58:19.050945+00:00"
     },
     "https://www.ufc.com/athlete/ciryl-gane?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\fd167ffe534582f2402bf1a089e1847f0ed538cc93936218838e35ba89ed852c.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\fd167ffe534582f2402bf1a089e1847f0ed538cc93936218838e35ba89ed852c.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:40.732307+00:00"
+      "fetched_at": "2026-12-01T03:58:24.304274+00:00"
     },
     "https://www.ufc.com/athlete/ciryl-gane?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\cc34fd8eb226c4a811e1a45a4d3d3774498e52e20d2a21a717fae6418edc4360.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\cc34fd8eb226c4a811e1a45a4d3d3774498e52e20d2a21a717fae6418edc4360.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:42.668467+00:00"
+      "fetched_at": "2026-12-01T03:58:30.083205+00:00"
     },
     "https://www.ufc.com/athlete/ciryl-gane?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\8651410b4c9884187fcf92ac0d35f308326df19e5ca1837498fc2ed58592dbde.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\8651410b4c9884187fcf92ac0d35f308326df19e5ca1837498fc2ed58592dbde.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:44.787024+00:00"
+      "fetched_at": "2026-12-01T03:58:32.306514+00:00"
     },
     "https://www.ufc.com/athlete/cody-durden": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\a8e1b1d6f819c0bde82745c815a6ece9362546858b46f5d3025f8733fe36e9a2.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\a8e1b1d6f819c0bde82745c815a6ece9362546858b46f5d3025f8733fe36e9a2.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:35.702723+00:00"
+      "fetched_at": "2026-12-01T03:58:16.121323+00:00"
     },
     "https://www.ufc.com/athlete/cody-durden?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3fe5652a35903989440bbc8f3bd962cc04791829cb2f8462e09b138a2709c8bd.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3fe5652a35903989440bbc8f3bd962cc04791829cb2f8462e09b138a2709c8bd.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:42.863992+00:00"
+      "fetched_at": "2026-12-01T03:58:20.190161+00:00"
     },
     "https://www.ufc.com/athlete/cody-durden?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\e6ca3571b9e89afd4c3f0f428eab98f10f6c2ff2ed4a287c9a931996af132e2e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\e6ca3571b9e89afd4c3f0f428eab98f10f6c2ff2ed4a287c9a931996af132e2e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:44.843313+00:00"
+      "fetched_at": "2026-12-01T03:58:27.129385+00:00"
     },
     "https://www.ufc.com/athlete/cody-durden?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\ffc470a8c990f81ec77bde1e9279cc14c0c416d4fef5fa25b1bef277fdf4d6a5.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\ffc470a8c990f81ec77bde1e9279cc14c0c416d4fef5fa25b1bef277fdf4d6a5.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:02.965630+00:00"
+      "fetched_at": "2026-12-01T03:58:36.963205+00:00"
     },
     "https://www.ufc.com/athlete/cody-durden?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\944997ecccb72bcb97b2fe6a6fb5a05443347f2726c62f9be1563c994d6cf49e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\944997ecccb72bcb97b2fe6a6fb5a05443347f2726c62f9be1563c994d6cf49e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:03.919670+00:00"
+      "fetched_at": "2026-12-01T03:58:37.839042+00:00"
     },
     "https://www.ufc.com/athlete/cody-durden?page=5": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\20ddb3d3cb429e91be3c6515fe9fa9e65dbceabbc3bfc74189f8edfd8f71a64b.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\20ddb3d3cb429e91be3c6515fe9fa9e65dbceabbc3bfc74189f8edfd8f71a64b.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:06.887675+00:00"
+      "fetched_at": "2026-12-01T03:58:46.150521+00:00"
     },
     "https://www.ufc.com/athlete/dakota-hope": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f1845c697bf7522a090cd8171371ed2798bcb042cf7f864bd39d370201aace9c.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f1845c697bf7522a090cd8171371ed2798bcb042cf7f864bd39d370201aace9c.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:37.686697+00:00"
+      "fetched_at": "2026-12-01T03:58:22.124433+00:00"
     },
     "https://www.ufc.com/athlete/davey-grant": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\18105fdbf18afcb29e2e820079d6b38e0bc0479d5e8625e15ec0af9776607760.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\18105fdbf18afcb29e2e820079d6b38e0bc0479d5e8625e15ec0af9776607760.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:36.773809+00:00"
+      "fetched_at": "2026-12-01T03:58:23.110065+00:00"
     },
     "https://www.ufc.com/athlete/davey-grant?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\edf360578c04b05a4d0f5a2d1caf6a41737fbe0b939909de67524e4739dbc0be.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\edf360578c04b05a4d0f5a2d1caf6a41737fbe0b939909de67524e4739dbc0be.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:41.643745+00:00"
+      "fetched_at": "2026-12-01T03:58:28.387123+00:00"
     },
     "https://www.ufc.com/athlete/davey-grant?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\bb6c2efc529cc1b5cae1c446556785e16a383ce69ce4dc029068eda5b62dc0c2.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\bb6c2efc529cc1b5cae1c446556785e16a383ce69ce4dc029068eda5b62dc0c2.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:49.413348+00:00"
+      "fetched_at": "2026-12-01T03:58:33.434976+00:00"
     },
     "https://www.ufc.com/athlete/davey-grant?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\37bc4d31330c92c22d61318633bfb6f2774a2500f3c573b4f74cc2c61881a07f.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\37bc4d31330c92c22d61318633bfb6f2774a2500f3c573b4f74cc2c61881a07f.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:50.494521+00:00"
+      "fetched_at": "2026-12-01T03:58:34.760069+00:00"
     },
     "https://www.ufc.com/athlete/davey-grant?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\699ac60cd8ca90628c34bd7c8163bf37b9e5998a2580eeb30c188f5f6aff3b94.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\699ac60cd8ca90628c34bd7c8163bf37b9e5998a2580eeb30c188f5f6aff3b94.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:54.275217+00:00"
+      "fetched_at": "2026-12-01T03:58:39.227130+00:00"
     },
     "https://www.ufc.com/athlete/davey-grant?page=5": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\ac4294391a6bcbe80dbf1fa94d4c1cb3481a4746033fb45dedefabe935c293f5.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\ac4294391a6bcbe80dbf1fa94d4c1cb3481a4746033fb45dedefabe935c293f5.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:54.777759+00:00"
+      "fetched_at": "2026-12-01T03:58:40.928852+00:00"
     },
     "https://www.ufc.com/athlete/donte-johnson": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\6e792b30534c85ccf6bd4c7ddfd8a4ac3493fa4e58520f5299fe4d8bce0c65f3.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\6e792b30534c85ccf6bd4c7ddfd8a4ac3493fa4e58520f5299fe4d8bce0c65f3.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:38.681008+00:00"
+      "fetched_at": "2026-12-01T03:58:25.121627+00:00"
     },
     "https://www.ufc.com/athlete/donte-johnson?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\e795fa97485ac8c17d769a554e5c85531b83e1e087db94542a14f203b300952d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\e795fa97485ac8c17d769a554e5c85531b83e1e087db94542a14f203b300952d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:46.254596+00:00"
+      "fetched_at": "2026-12-01T03:58:26.987272+00:00"
     },
     "https://www.ufc.com/athlete/drew-dober": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\8690270a4a5bac37ab0c2795618afcd33e8d03dbaccd6208c3b57e7c670f8af5.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\8690270a4a5bac37ab0c2795618afcd33e8d03dbaccd6208c3b57e7c670f8af5.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:47.675633+00:00"
+      "fetched_at": "2026-12-01T03:58:30.128548+00:00"
     },
     "https://www.ufc.com/athlete/drew-dober?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\b8104fc3528b5190ed6800d3c30f5db019ae67916f85ecf9a897913158fb7d3e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\b8104fc3528b5190ed6800d3c30f5db019ae67916f85ecf9a897913158fb7d3e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:51.425678+00:00"
+      "fetched_at": "2026-12-01T03:58:33.117298+00:00"
     },
     "https://www.ufc.com/athlete/drew-dober?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\37315c5e4730384fbf40dee96d128976d9506179b739accfc59ed29b0061b83a.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\37315c5e4730384fbf40dee96d128976d9506179b739accfc59ed29b0061b83a.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:52.621443+00:00"
+      "fetched_at": "2026-12-01T03:58:36.091357+00:00"
     },
     "https://www.ufc.com/athlete/drew-dober?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3ae38edec16fce1a113664b743bef4c5e0d065d41037921039e854cdaeb6b172.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3ae38edec16fce1a113664b743bef4c5e0d065d41037921039e854cdaeb6b172.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:56.906068+00:00"
+      "fetched_at": "2026-12-01T03:58:44.038002+00:00"
     },
     "https://www.ufc.com/athlete/drew-dober?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c35458b13fc6c4d0ac2549f985a3beadb86e3175f07ff15cb067e7112332c98a.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c35458b13fc6c4d0ac2549f985a3beadb86e3175f07ff15cb067e7112332c98a.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:58.457948+00:00"
+      "fetched_at": "2026-12-01T03:58:49.038986+00:00"
     },
     "https://www.ufc.com/athlete/drew-dober?page=5": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\5139226345c1b0b030295faead2d0568d37cc0f8184f1b64f2fe6f7a5595df23.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\5139226345c1b0b030295faead2d0568d37cc0f8184f1b64f2fe6f7a5595df23.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:02.549456+00:00"
+      "fetched_at": "2026-12-01T03:59:01.194917+00:00"
     },
     "https://www.ufc.com/athlete/drew-dober?page=6": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\a2d6d62e02c208175559d5949ac8fb21b905d34fbc819875c356c1a9fcd83a37.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\a2d6d62e02c208175559d5949ac8fb21b905d34fbc819875c356c1a9fcd83a37.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:05.478977+00:00"
+      "fetched_at": "2026-12-01T03:59:05.099384+00:00"
     },
     "https://www.ufc.com/athlete/drew-dober?page=7": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\e5d25008da261e268961f071dc9e461302f7789cd7afaad65f27c24743afd51e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\e5d25008da261e268961f071dc9e461302f7789cd7afaad65f27c24743afd51e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:06.764822+00:00"
+      "fetched_at": "2026-12-01T03:59:22.193235+00:00"
     },
     "https://www.ufc.com/athlete/drew-dober?page=8": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\74234502084f03e7489aa9828d97b601e8cd18aa963a8974053f711bab14007c.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\74234502084f03e7489aa9828d97b601e8cd18aa963a8974053f711bab14007c.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:11.460587+00:00"
+      "fetched_at": "2026-12-01T03:59:25.072227+00:00"
     },
     "https://www.ufc.com/athlete/drew-dober?page=9": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\2fc799d825c792f77326c4135a1bcdcb61b174499008b371010804d9c81a740a.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\2fc799d825c792f77326c4135a1bcdcb61b174499008b371010804d9c81a740a.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:11.728509+00:00"
+      "fetched_at": "2026-12-01T03:59:29.820252+00:00"
     },
     "https://www.ufc.com/athlete/elijah-smith": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\a628d3c396aca2fd13d249b6f65afe393993760e3c4d197fe6cc2cf7c3bf8b85.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\a628d3c396aca2fd13d249b6f65afe393993760e3c4d197fe6cc2cf7c3bf8b85.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:46.709563+00:00"
+      "fetched_at": "2026-12-01T03:58:39.121367+00:00"
     },
     "https://www.ufc.com/athlete/elijah-smith?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\bcf369c039c7f333f7cddc5d7a83b5e61a4bd189284f9c882fa5d7b4cc53e35f.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\bcf369c039c7f333f7cddc5d7a83b5e61a4bd189284f9c882fa5d7b4cc53e35f.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:53.593884+00:00"
+      "fetched_at": "2026-12-01T03:58:46.459937+00:00"
     },
     "https://www.ufc.com/athlete/evan-elder": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f2c4326a8f0863bd3716cb664ebdf8cfb54863e966bbfeeec510867f738ba16c.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f2c4326a8f0863bd3716cb664ebdf8cfb54863e966bbfeeec510867f738ba16c.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:59.762720+00:00"
+      "fetched_at": "2026-12-01T03:58:41.118262+00:00"
     },
     "https://www.ufc.com/athlete/evan-elder?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\926f1156ae68bf56dcef17c4908f0cabb0e9b6a35245a1671cf6f6713f828939.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\926f1156ae68bf56dcef17c4908f0cabb0e9b6a35245a1671cf6f6713f828939.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:01.373486+00:00"
+      "fetched_at": "2026-12-01T03:58:42.939092+00:00"
     },
     "https://www.ufc.com/athlete/farman-hasanov": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\20434b8ae0128fbf3ecd2ca157e46d62eafc8485b9c8a145555f910b8ed83074.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\20434b8ae0128fbf3ecd2ca157e46d62eafc8485b9c8a145555f910b8ed83074.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:55.743712+00:00"
+      "fetched_at": "2026-12-01T03:58:44.147942+00:00"
     },
     "https://www.ufc.com/athlete/francis-marshall": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\92d99d61c19fabaa721c6aced0249be660378cfc5eb2dd202779429037e2af39.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\92d99d61c19fabaa721c6aced0249be660378cfc5eb2dd202779429037e2af39.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:22:58.810207+00:00"
+      "fetched_at": "2026-12-01T03:58:50.146880+00:00"
     },
     "https://www.ufc.com/athlete/francis-marshall?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\afa5e2f84951e2e96b0f5c6dac72c001d068d1e57090e67cabb1fb661513ff33.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\afa5e2f84951e2e96b0f5c6dac72c001d068d1e57090e67cabb1fb661513ff33.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:09.547105+00:00"
+      "fetched_at": "2026-12-01T03:58:55.332758+00:00"
     },
     "https://www.ufc.com/athlete/francis-marshall?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f594eacbb3c631b28295ba68bf897a2597606399c55eef97a3b8038389da3a4d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f594eacbb3c631b28295ba68bf897a2597606399c55eef97a3b8038389da3a4d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:10.605214+00:00"
+      "fetched_at": "2026-12-01T03:58:56.997378+00:00"
     },
     "https://www.ufc.com/athlete/gabriel-lorenco": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\836acf930a1a15894c7675c69bfdfd5e8239405777082c4ff1dc11deba786e65.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\836acf930a1a15894c7675c69bfdfd5e8239405777082c4ff1dc11deba786e65.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:12.721915+00:00"
+      "fetched_at": "2026-12-01T03:58:47.152353+00:00"
     },
     "https://www.ufc.com/athlete/gabriella-fernandes": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\041f5156410b9ecf6501ac77490e0a6697faa6bdd0aa65624bb2c1de2f866699.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\041f5156410b9ecf6501ac77490e0a6697faa6bdd0aa65624bb2c1de2f866699.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:07.735144+00:00"
+      "fetched_at": "2026-12-01T03:58:49.151248+00:00"
     },
     "https://www.ufc.com/athlete/gabriella-fernandes?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\32bf09887bd356f6efad11a883422cd82a6a1f5d1f6030f2ef67bf4c09ee2ad2.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\32bf09887bd356f6efad11a883422cd82a6a1f5d1f6030f2ef67bf4c09ee2ad2.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:14.649690+00:00"
+      "fetched_at": "2026-12-01T03:59:04.355843+00:00"
     },
     "https://www.ufc.com/athlete/gabriella-fernandes?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\5055b978b771baaf90729b1baecca0efac4e8ab25528533bfe6e132f52bcb557.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\5055b978b771baaf90729b1baecca0efac4e8ab25528533bfe6e132f52bcb557.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:16.600751+00:00"
+      "fetched_at": "2026-12-01T03:59:07.978506+00:00"
     },
     "https://www.ufc.com/athlete/heili-alateng": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f838cf223ffd77ace6aeca81fbf37802b9806fa80a84c38ffb3ee3192644a700.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f838cf223ffd77ace6aeca81fbf37802b9806fa80a84c38ffb3ee3192644a700.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:16.745293+00:00"
+      "fetched_at": "2026-12-01T03:58:51.147805+00:00"
     },
     "https://www.ufc.com/athlete/heili-alateng?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\68a022a7d4566bea3176623846bcb9aebfc71444f6fb4465615ac934b0e67c2d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\68a022a7d4566bea3176623846bcb9aebfc71444f6fb4465615ac934b0e67c2d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:19.951739+00:00"
+      "fetched_at": "2026-12-01T03:58:52.901732+00:00"
     },
     "https://www.ufc.com/athlete/heili-alateng?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\185fc2924c8c9ccb93ca8d2df1f6598567f675057fe98cc89673c4579a2898fe.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\185fc2924c8c9ccb93ca8d2df1f6598567f675057fe98cc89673c4579a2898fe.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:22.540314+00:00"
+      "fetched_at": "2026-12-01T03:58:53.310852+00:00"
     },
     "https://www.ufc.com/athlete/heili-alateng?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\e0900143a0f35bb42d0865aa2a9625842ed7dec546c7c0250d8f28535fdbc9b1.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\e0900143a0f35bb42d0865aa2a9625842ed7dec546c7c0250d8f28535fdbc9b1.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:26.682288+00:00"
+      "fetched_at": "2026-12-01T03:58:54.961462+00:00"
     },
     "https://www.ufc.com/athlete/jacobe-smith": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\1742a0203039e909f2783c6079456de648a338bb7723a9077371dad3f2cbc428.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\1742a0203039e909f2783c6079456de648a338bb7723a9077371dad3f2cbc428.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:19.731602+00:00"
+      "fetched_at": "2026-12-01T03:58:57.087094+00:00"
     },
     "https://www.ufc.com/athlete/jacobe-smith?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\0e3203605eb6be801ac5bbc85212323ad30266164f61d31ccf56f699d78758be.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\0e3203605eb6be801ac5bbc85212323ad30266164f61d31ccf56f699d78758be.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:24.005530+00:00"
+      "fetched_at": "2026-12-01T03:58:59.180099+00:00"
     },
     "https://www.ufc.com/athlete/jared-gordon": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\ee9ae1fadc27a7e3ba8d2d3bf64e6bb04fc98cacd5f9b1624ff7615794aa13bf.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\ee9ae1fadc27a7e3ba8d2d3bf64e6bb04fc98cacd5f9b1624ff7615794aa13bf.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:14.767807+00:00"
+      "fetched_at": "2026-12-01T03:58:59.142668+00:00"
     },
     "https://www.ufc.com/athlete/jared-gordon?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\60575fc115b2674f7c5d604b00ccd72aa1dcadaf28a84e2394721dd84f1d0215.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\60575fc115b2674f7c5d604b00ccd72aa1dcadaf28a84e2394721dd84f1d0215.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:18.907359+00:00"
+      "fetched_at": "2026-12-01T03:59:03.152981+00:00"
     },
     "https://www.ufc.com/athlete/jared-gordon?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\a9967492930d8c220d58bdc51117f58d831c2d3f2a1e68f699fb4ad054bad036.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\a9967492930d8c220d58bdc51117f58d831c2d3f2a1e68f699fb4ad054bad036.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:21.673449+00:00"
+      "fetched_at": "2026-12-01T03:59:13.121336+00:00"
     },
     "https://www.ufc.com/athlete/jared-gordon?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\7dfa010b700c148a1599064fc8cafe16eab87302fe5b84c10132f066f4505f93.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\7dfa010b700c148a1599064fc8cafe16eab87302fe5b84c10132f066f4505f93.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:25.514168+00:00"
+      "fetched_at": "2026-12-01T03:59:15.312687+00:00"
     },
     "https://www.ufc.com/athlete/jared-gordon?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\89bce37935b7246aeca9052c89bc04d7bf22d2d7c1f97d8201238587ba9de75e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\89bce37935b7246aeca9052c89bc04d7bf22d2d7c1f97d8201238587ba9de75e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:32.761221+00:00"
+      "fetched_at": "2026-12-01T03:59:19.827173+00:00"
     },
     "https://www.ufc.com/athlete/jared-gordon?page=5": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3bb36a3e4c93d5999b02849ab7cb2e2a82c2709fc2db91e56afe14c7775516e6.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3bb36a3e4c93d5999b02849ab7cb2e2a82c2709fc2db91e56afe14c7775516e6.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:35.747658+00:00"
+      "fetched_at": "2026-12-01T03:59:20.982825+00:00"
     },
     "https://www.ufc.com/athlete/jared-gordon?page=6": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\77a9bbc0d5924f991e4eb45e067461d82d414c72395d8df3d4536e30451afaf2.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\77a9bbc0d5924f991e4eb45e067461d82d414c72395d8df3d4536e30451afaf2.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:43.665996+00:00"
+      "fetched_at": "2026-12-01T03:59:23.047306+00:00"
     },
     "https://www.ufc.com/athlete/jean-paul-lebosnoyani": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\1079f95c12a8c62ada4c124359960b0e03974e2e8cfd9d223c13d3a7e4748442.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\1079f95c12a8c62ada4c124359960b0e03974e2e8cfd9d223c13d3a7e4748442.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:22.839993+00:00"
+      "fetched_at": "2026-12-01T03:59:01.155382+00:00"
     },
     "https://www.ufc.com/athlete/jeongyeong-lee": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\7b98f3138e31dedef23785224b2dd9de975159655e24bd059bcd471a215da836.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\7b98f3138e31dedef23785224b2dd9de975159655e24bd059bcd471a215da836.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:26.936801+00:00"
+      "fetched_at": "2026-12-01T03:59:05.152433+00:00"
     },
     "https://www.ufc.com/athlete/jeongyeong-lee?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f090b40fe0f87bb8423721724dd9cddae84e7837e1760d13308fff1b23305618.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f090b40fe0f87bb8423721724dd9cddae84e7837e1760d13308fff1b23305618.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:36.520511+00:00"
+      "fetched_at": "2026-12-01T03:59:06.254014+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\81d4f7f5fbbeb9ef0a7d429f467ddb0bf1d905a83b6fa5a4a16b22ecb2c4ba23.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\81d4f7f5fbbeb9ef0a7d429f467ddb0bf1d905a83b6fa5a4a16b22ecb2c4ba23.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:27.803210+00:00"
+      "fetched_at": "2026-12-01T03:59:10.092534+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\12fa7cb7d943918867f4dd37b6b8230a4bd687e949843cee592dee9f96b2c7a6.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\12fa7cb7d943918867f4dd37b6b8230a4bd687e949843cee592dee9f96b2c7a6.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:29.642385+00:00"
+      "fetched_at": "2026-12-01T03:59:16.224692+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=10": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\0074e52f676906c910890548793b66481e28f9fceded20b00c98a649123b3c00.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\0074e52f676906c910890548793b66481e28f9fceded20b00c98a649123b3c00.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:01.807516+00:00"
+      "fetched_at": "2026-12-01T04:00:15.537198+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=11": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c2e204fbba9461fb97c357a54685d58ea4d5de9cea7b4ad0ee0b60ea6982c0f1.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c2e204fbba9461fb97c357a54685d58ea4d5de9cea7b4ad0ee0b60ea6982c0f1.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:05.820032+00:00"
+      "fetched_at": "2026-12-01T04:00:17.558317+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=12": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\5a2fda07b714d0275d04b878c0f643248714a3634798bd439dabd347904f8517.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\5a2fda07b714d0275d04b878c0f643248714a3634798bd439dabd347904f8517.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:08.108038+00:00"
+      "fetched_at": "2026-12-01T04:00:19.451956+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=13": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\20973bfe5448e07a0841ed01e2fad53f6454bd196ace6a40b8ed06f27659daf8.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\20973bfe5448e07a0841ed01e2fad53f6454bd196ace6a40b8ed06f27659daf8.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:09.927333+00:00"
+      "fetched_at": "2026-12-01T04:00:21.372997+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=14": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3d5245a33d1fa5feb2ed36cf6be39ae376f5e21a6be625d78f64e9d7136443a3.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3d5245a33d1fa5feb2ed36cf6be39ae376f5e21a6be625d78f64e9d7136443a3.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:12.955363+00:00"
+      "fetched_at": "2026-12-01T04:00:25.042917+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=15": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\261da008fd6bef0dadeed95dd9b58ce8f0485df6990055558124d81dd240858e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\261da008fd6bef0dadeed95dd9b58ce8f0485df6990055558124d81dd240858e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:15.871217+00:00"
+      "fetched_at": "2026-12-01T04:00:32.191694+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\0437f63945f339366f08772083791911fd3ac07dbd75a25f547c7eb543381d24.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\0437f63945f339366f08772083791911fd3ac07dbd75a25f547c7eb543381d24.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:30.855364+00:00"
+      "fetched_at": "2026-12-01T03:59:18.278122+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\a6d996f2d1eb5cc09559cfe878b322054786675db73908651aa93aaecb4776c7.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\a6d996f2d1eb5cc09559cfe878b322054786675db73908651aa93aaecb4776c7.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:33.892712+00:00"
+      "fetched_at": "2026-12-01T03:59:27.209787+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\cfcf1bb9ee2bf9ec69107b93f3cdf42ca46d974829b1f95d20df41872c7b11a3.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\cfcf1bb9ee2bf9ec69107b93f3cdf42ca46d974829b1f95d20df41872c7b11a3.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:42.892475+00:00"
+      "fetched_at": "2026-12-01T03:59:34.371678+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=5": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\135470fc94846d591149fd8e204fef5f943b259441377ffa39c1e67858e6b29d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\135470fc94846d591149fd8e204fef5f943b259441377ffa39c1e67858e6b29d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:47.772043+00:00"
+      "fetched_at": "2026-12-01T03:59:38.348898+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=6": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c00315b4ea5f9f38405a1399523fa9cde41021f0bd8c81fcf5c123194cba0403.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c00315b4ea5f9f38405a1399523fa9cde41021f0bd8c81fcf5c123194cba0403.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:50.783943+00:00"
+      "fetched_at": "2026-12-01T03:59:44.221792+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=7": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\8624909d1fbe94d8ee4733f48c0b5f1ecf072d6ad6fb6db0b9b1a8f0063b3eb9.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\8624909d1fbe94d8ee4733f48c0b5f1ecf072d6ad6fb6db0b9b1a8f0063b3eb9.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:54.087698+00:00"
+      "fetched_at": "2026-12-01T03:59:59.362891+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=8": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\4d51a0985fd51706f4c3df92cb6911aee2cb34e9223d974b614a61cac4544c22.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\4d51a0985fd51706f4c3df92cb6911aee2cb34e9223d974b614a61cac4544c22.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:57.181165+00:00"
+      "fetched_at": "2026-12-01T04:00:01.313022+00:00"
     },
     "https://www.ufc.com/athlete/jim-miller?page=9": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c524dd872c64e5f0c6136fed7b548e8daee21c8be1f0d5b4db4c9268717e3e57.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c524dd872c64e5f0c6136fed7b548e8daee21c8be1f0d5b4db4c9268717e3e57.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:00.235610+00:00"
+      "fetched_at": "2026-12-01T04:00:03.085474+00:00"
     },
     "https://www.ufc.com/athlete/johnny-walker": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\d48187f892f6ca4736ace4a2833870056c558ccdf5617303694af756db4a0e58.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\d48187f892f6ca4736ace4a2833870056c558ccdf5617303694af756db4a0e58.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:30.795496+00:00"
+      "fetched_at": "2026-12-01T03:59:08.150562+00:00"
     },
     "https://www.ufc.com/athlete/johnny-walker?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\20c53351a80c09d97c57a471cba0fb375bb203a3011cb8ace0fe2d215c93ef97.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\20c53351a80c09d97c57a471cba0fb375bb203a3011cb8ace0fe2d215c93ef97.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:35.088121+00:00"
+      "fetched_at": "2026-12-01T03:59:09.148719+00:00"
     },
     "https://www.ufc.com/athlete/johnny-walker?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f9d91ece4cb9d8d3ee2ee4d5b0270c5c2879b71c7a5daed3631d89c6680e802e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f9d91ece4cb9d8d3ee2ee4d5b0270c5c2879b71c7a5daed3631d89c6680e802e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:39.170606+00:00"
+      "fetched_at": "2026-12-01T03:59:12.462953+00:00"
     },
     "https://www.ufc.com/athlete/johnny-walker?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\31bd6b05b0c99005668189d2a8d47aa7bddda3681102b1f1910e768314f93c8d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\31bd6b05b0c99005668189d2a8d47aa7bddda3681102b1f1910e768314f93c8d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:41.191794+00:00"
+      "fetched_at": "2026-12-01T03:59:14.239027+00:00"
     },
     "https://www.ufc.com/athlete/johnny-walker?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f719bd3d37e441e1fbe10a57dcdd9a12ef4f016db723063d129060a86001bb17.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f719bd3d37e441e1fbe10a57dcdd9a12ef4f016db723063d129060a86001bb17.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:44.761682+00:00"
+      "fetched_at": "2026-12-01T03:59:17.285820+00:00"
     },
     "https://www.ufc.com/athlete/johnny-walker?page=5": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f5080a58002a057c053d28148005e83091f312faf83afd97866263a8133f2f29.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f5080a58002a057c053d28148005e83091f312faf83afd97866263a8133f2f29.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:49.117839+00:00"
+      "fetched_at": "2026-12-01T03:59:19.478308+00:00"
     },
     "https://www.ufc.com/athlete/jonny-parsons": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\895735f2dc0ce93dacd0404ace63fdcf2f53e55b17bd12343527ae9857fe29d2.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\895735f2dc0ce93dacd0404ace63fdcf2f53e55b17bd12343527ae9857fe29d2.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:36.881944+00:00"
+      "fetched_at": "2026-12-01T03:59:28.178119+00:00"
     },
     "https://www.ufc.com/athlete/jose-delano": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\ffc633fc090a0ed97aac5c8f277b35ea3670f292eb3fafb2e99e21a356d9d673.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\ffc633fc090a0ed97aac5c8f277b35ea3670f292eb3fafb2e99e21a356d9d673.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:38.885959+00:00"
+      "fetched_at": "2026-12-01T03:59:23.151258+00:00"
     },
     "https://www.ufc.com/athlete/jose-souza": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3490b5ddc99aca4ec4974955452d3bd068eb7bd682eaa48797d5b4e19488a1c1.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3490b5ddc99aca4ec4974955452d3bd068eb7bd682eaa48797d5b4e19488a1c1.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:39.875464+00:00"
+      "fetched_at": "2026-12-01T03:59:25.180850+00:00"
     },
     "https://www.ufc.com/athlete/joseph-kropschot": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\010b8c0b584aa25b8745d4cd4f3d04bc2a684fe7e85d79f74671354cb0df3728.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\010b8c0b584aa25b8745d4cd4f3d04bc2a684fe7e85d79f74671354cb0df3728.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:50.940299+00:00"
+      "fetched_at": "2026-12-01T03:59:27.182570+00:00"
     },
     "https://www.ufc.com/athlete/josh-hokit": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\bc69064339776ee45d22d8ce7bdd1459c5201a648dd14709d0ae0127550c7dc9.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\bc69064339776ee45d22d8ce7bdd1459c5201a648dd14709d0ae0127550c7dc9.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:44.860256+00:00"
+      "fetched_at": "2026-12-01T03:59:32.183534+00:00"
     },
     "https://www.ufc.com/athlete/josh-hokit?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\6f9d50e4d2dacf375a78ac57fdfe80aaf03036fbf2a160a79786458e287fbb3f.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\6f9d50e4d2dacf375a78ac57fdfe80aaf03036fbf2a160a79786458e287fbb3f.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:46.844677+00:00"
+      "fetched_at": "2026-12-01T03:59:37.214300+00:00"
     },
     "https://www.ufc.com/athlete/juan-diaz": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\365e369cb8ddb6a1b7ab49d58bbe8e72c27af09e762b35237e6f5e7168ab3cca.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\365e369cb8ddb6a1b7ab49d58bbe8e72c27af09e762b35237e6f5e7168ab3cca.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:48.926370+00:00"
+      "fetched_at": "2026-12-01T03:59:30.185832+00:00"
     },
     "https://www.ufc.com/athlete/julian-erosa": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\b52f08d97f52595bae112630356b35b92a660d96f2f69daa9083b151cb7dc01b.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\b52f08d97f52595bae112630356b35b92a660d96f2f69daa9083b151cb7dc01b.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:03.904555+00:00"
+      "fetched_at": "2026-12-01T03:59:34.178603+00:00"
     },
     "https://www.ufc.com/athlete/julian-erosa?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\0ef4c385815d1cb6118389a21f78556f23f13693761358a2e75c1c7c3ae8ff4f.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\0ef4c385815d1cb6118389a21f78556f23f13693761358a2e75c1c7c3ae8ff4f.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:06.897312+00:00"
+      "fetched_at": "2026-12-01T03:59:35.328531+00:00"
     },
     "https://www.ufc.com/athlete/julian-erosa?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\76e44bf376f79278baa1902e79bec86becf0cc6878ecee9ccc248cd4d1650359.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\76e44bf376f79278baa1902e79bec86becf0cc6878ecee9ccc248cd4d1650359.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:10.722593+00:00"
+      "fetched_at": "2026-12-01T03:59:39.087965+00:00"
     },
     "https://www.ufc.com/athlete/julian-erosa?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\0899897fdfe7bfb9139cd0a328ff693569073f12117016e870dcdb95956326d7.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\0899897fdfe7bfb9139cd0a328ff693569073f12117016e870dcdb95956326d7.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:11.665511+00:00"
+      "fetched_at": "2026-12-01T03:59:40.926035+00:00"
     },
     "https://www.ufc.com/athlete/julian-erosa?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\496c54bcb4d478804e0a33909280f4bd8eac2d9b7dba0233b1882db05aaec900.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\496c54bcb4d478804e0a33909280f4bd8eac2d9b7dba0233b1882db05aaec900.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:16.975502+00:00"
+      "fetched_at": "2026-12-01T03:59:45.956202+00:00"
     },
     "https://www.ufc.com/athlete/julian-erosa?page=5": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\9f330e6849b0427f7dbab4c6aada091a0add788e95d8b082703d0b2647f00364.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\9f330e6849b0427f7dbab4c6aada091a0add788e95d8b082703d0b2647f00364.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:18.581948+00:00"
+      "fetched_at": "2026-12-01T03:59:50.963109+00:00"
     },
     "https://www.ufc.com/athlete/julian-erosa?page=6": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\1597ba2a99a550136c9aac498a4232f74d2fbef2c371bd206586a61bfb20bbe0.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\1597ba2a99a550136c9aac498a4232f74d2fbef2c371bd206586a61bfb20bbe0.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:19.739359+00:00"
+      "fetched_at": "2026-12-01T03:59:54.864373+00:00"
     },
     "https://www.ufc.com/athlete/karine-silva": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\19f5cd598aedbd35625cf3ce31bfaaa30f76741f0ecf1ab92e0a4ced979bca90.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\19f5cd598aedbd35625cf3ce31bfaaa30f76741f0ecf1ab92e0a4ced979bca90.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:51.915147+00:00"
+      "fetched_at": "2026-12-01T03:59:31.183877+00:00"
     },
     "https://www.ufc.com/athlete/karine-silva?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\330528c95d6fd5805dd7aef5be5f8ffbe82730dfe29daac5897177d6c2fa9c5e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\330528c95d6fd5805dd7aef5be5f8ffbe82730dfe29daac5897177d6c2fa9c5e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:56.522445+00:00"
+      "fetched_at": "2026-12-01T03:59:40.549037+00:00"
     },
     "https://www.ufc.com/athlete/karine-silva?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\2040d03b8f853dd3f6fbf70b22c962fb6729d48330d9d1931d83435da930bbe7.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\2040d03b8f853dd3f6fbf70b22c962fb6729d48330d9d1931d83435da930bbe7.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:57.758760+00:00"
+      "fetched_at": "2026-12-01T03:59:42.382266+00:00"
     },
     "https://www.ufc.com/athlete/kayla-harrison": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\92240c7880e5a2b552ffddc0fa06b1d989d600b62915e428096c00e7c79c4fa1.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\92240c7880e5a2b552ffddc0fa06b1d989d600b62915e428096c00e7c79c4fa1.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:53.951272+00:00"
+      "fetched_at": "2026-12-01T03:59:42.120416+00:00"
     },
     "https://www.ufc.com/athlete/kayla-harrison?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\9c8b331121d12ea5d23d8068b2b474a4ca3b9171f19aeb993e87bb9690870ace.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\9c8b331121d12ea5d23d8068b2b474a4ca3b9171f19aeb993e87bb9690870ace.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:00.814950+00:00"
+      "fetched_at": "2026-12-01T03:59:45.130726+00:00"
     },
     "https://www.ufc.com/athlete/keiichiro-nakamura-0": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\1040959b987bf2d22050302928f5f535927f5af660e5193ce0d30bbcf8dd9d6d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\1040959b987bf2d22050302928f5f535927f5af660e5193ce0d30bbcf8dd9d6d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:23:57.950979+00:00"
+      "fetched_at": "2026-12-01T03:59:46.176716+00:00"
     },
     "https://www.ufc.com/athlete/kevin-holland": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\de5382dc7e32165cbdefe911bcf0a9ee920c8224b90e8459f4362ef93ec96456.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\de5382dc7e32165cbdefe911bcf0a9ee920c8224b90e8459f4362ef93ec96456.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:01.913961+00:00"
+      "fetched_at": "2026-12-01T03:59:48.182218+00:00"
     },
     "https://www.ufc.com/athlete/kevin-holland?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\fe8498b1321f07561501008867fdb947ca0a21cd53f37b0aa07023973ff646ba.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\fe8498b1321f07561501008867fdb947ca0a21cd53f37b0aa07023973ff646ba.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:04.124963+00:00"
+      "fetched_at": "2026-12-01T03:59:54.208755+00:00"
     },
     "https://www.ufc.com/athlete/kevin-holland?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\925c3d9baa8a6269018ae87664d4fb6692b53d7487aeb06fb751ed1857e6f419.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\925c3d9baa8a6269018ae87664d4fb6692b53d7487aeb06fb751ed1857e6f419.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:08.872085+00:00"
+      "fetched_at": "2026-12-01T03:59:56.459804+00:00"
     },
     "https://www.ufc.com/athlete/kevin-holland?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\e1fff87a58ffb6a88712ba2b899e70b479dabfb9f44aa3b6c788d03e7e72d454.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\e1fff87a58ffb6a88712ba2b899e70b479dabfb9f44aa3b6c788d03e7e72d454.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:13.811938+00:00"
+      "fetched_at": "2026-12-01T03:59:58.204141+00:00"
     },
     "https://www.ufc.com/athlete/kevin-holland?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\b95f26e89e334b08ffeaefe97924e045d670d9b553283da2a618d883a583653f.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\b95f26e89e334b08ffeaefe97924e045d670d9b553283da2a618d883a583653f.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:14.107079+00:00"
+      "fetched_at": "2026-12-01T04:00:02.432700+00:00"
     },
     "https://www.ufc.com/athlete/kevin-holland?page=5": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\98df28edf0fce4eeec2da8e5e775126fc8c1f661b17265fb6a9bdcf7a9b02ee2.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\98df28edf0fce4eeec2da8e5e775126fc8c1f661b17265fb6a9bdcf7a9b02ee2.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:22.038554+00:00"
+      "fetched_at": "2026-12-01T04:00:05.528794+00:00"
     },
     "https://www.ufc.com/athlete/kevin-holland?page=6": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\726902ce7c0fb6877621c86911ca1bdceac36214cd7977d854d3c37849554e86.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\726902ce7c0fb6877621c86911ca1bdceac36214cd7977d854d3c37849554e86.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:24.909530+00:00"
+      "fetched_at": "2026-12-01T04:00:07.071634+00:00"
     },
     "https://www.ufc.com/athlete/kevin-holland?page=7": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\b80a62c50f9b9a9b30e94984d4b9cfa6a2b5d3d0abfeb0f4bba92ca6405b56f3.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\b80a62c50f9b9a9b30e94984d4b9cfa6a2b5d3d0abfeb0f4bba92ca6405b56f3.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:31.733240+00:00"
+      "fetched_at": "2026-12-01T04:00:09.103320+00:00"
     },
     "https://www.ufc.com/athlete/kevin-holland?page=8": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\bfebb41d4a3c4e581537e16325a21b82ebf8ae7b0a240dd9a0fbdda23c0c1fa3.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\bfebb41d4a3c4e581537e16325a21b82ebf8ae7b0a240dd9a0fbdda23c0c1fa3.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:32.114727+00:00"
+      "fetched_at": "2026-12-01T04:00:11.270652+00:00"
     },
     "https://www.ufc.com/athlete/kevin-holland?page=9": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\81b4bb2025e8c28a7edb2973361209d216e4262d3500fde638e5b3ded2c87ef2.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\81b4bb2025e8c28a7edb2973361209d216e4262d3500fde638e5b3ded2c87ef2.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:35.632790+00:00"
+      "fetched_at": "2026-12-01T04:00:23.172244+00:00"
     },
     "https://www.ufc.com/athlete/luana-santos": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\220b775c586ea24482df989dc8fc45e934d6ba498b76df614962fab997524f46.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\220b775c586ea24482df989dc8fc45e934d6ba498b76df614962fab997524f46.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:16.917256+00:00"
+      "fetched_at": "2026-12-01T03:59:47.178126+00:00"
     },
     "https://www.ufc.com/athlete/luana-santos?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\167b7fa392e0f9d639e1c7ab76f8322e19351f850f8189d22470ea1bf1ebaee5.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\167b7fa392e0f9d639e1c7ab76f8322e19351f850f8189d22470ea1bf1ebaee5.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:21.001524+00:00"
+      "fetched_at": "2026-12-01T03:59:50.058840+00:00"
     },
     "https://www.ufc.com/athlete/luana-santos?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\d5c676ac92f12eb139ded2551bc9fc60577306400e71580af042f2593d016b63.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\d5c676ac92f12eb139ded2551bc9fc60577306400e71580af042f2593d016b63.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:22.887947+00:00"
+      "fetched_at": "2026-12-01T03:59:52.040701+00:00"
     },
     "https://www.ufc.com/athlete/lucas-fernando": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f6c3f3f1ad5ad73fc51b593b9120cd86a62deca455dc2cd0bf831c82b89905a9.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f6c3f3f1ad5ad73fc51b593b9120cd86a62deca455dc2cd0bf831c82b89905a9.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:22.942160+00:00"
+      "fetched_at": "2026-12-01T03:59:52.180223+00:00"
     },
     "https://www.ufc.com/athlete/lucia-szabova": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\bb80afd894e7c904f35458eaf183bef03940bbd2beca5c3cc231bdce939690d3.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\bb80afd894e7c904f35458eaf183bef03940bbd2beca5c3cc231bdce939690d3.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:25.960781+00:00"
+      "fetched_at": "2026-12-01T04:00:03.193785+00:00"
     },
     "https://www.ufc.com/athlete/luis-gurule": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\acc1839870fbfc07acf644639414c7ef03e5b020238c01ae75b4f56c3dfce164.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\acc1839870fbfc07acf644639414c7ef03e5b020238c01ae75b4f56c3dfce164.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:26.919892+00:00"
+      "fetched_at": "2026-12-01T03:59:56.186503+00:00"
     },
     "https://www.ufc.com/athlete/luis-gurule?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c11a1fcbc1f0c2e74e25ad45fd17b3608e49a5e61b253ab8268961301b1f8d6f.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c11a1fcbc1f0c2e74e25ad45fd17b3608e49a5e61b253ab8268961301b1f8d6f.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:28.068534+00:00"
+      "fetched_at": "2026-12-01T04:00:00.215046+00:00"
     },
     "https://www.ufc.com/athlete/macy-chiasson": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\caafea6bb2399bbe81cf26554365763b00163a84e93a71c7cd25f205564ac764.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\caafea6bb2399bbe81cf26554365763b00163a84e93a71c7cd25f205564ac764.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:24.988414+00:00"
+      "fetched_at": "2026-12-01T04:00:05.198476+00:00"
     },
     "https://www.ufc.com/athlete/macy-chiasson?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\9ef0def4b2c4bf74fe04f4799f7a0499d52cff52545a8344c86ab129f08b8d32.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\9ef0def4b2c4bf74fe04f4799f7a0499d52cff52545a8344c86ab129f08b8d32.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:30.223137+00:00"
+      "fetched_at": "2026-12-01T04:00:10.178898+00:00"
     },
     "https://www.ufc.com/athlete/macy-chiasson?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\b84e1ceb017032d018bbb8387f5d73d84f5e132fa0dde3d59b71be63801f6f49.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\b84e1ceb017032d018bbb8387f5d73d84f5e132fa0dde3d59b71be63801f6f49.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:44.219550+00:00"
+      "fetched_at": "2026-12-01T04:00:14.422856+00:00"
     },
     "https://www.ufc.com/athlete/macy-chiasson?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\438a415a2257a7e37bbaeba8819abb70b19eac391692d1f423aa9d9db19a23f5.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\438a415a2257a7e37bbaeba8819abb70b19eac391692d1f423aa9d9db19a23f5.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:48.218778+00:00"
+      "fetched_at": "2026-12-01T04:00:15.388841+00:00"
     },
     "https://www.ufc.com/athlete/macy-chiasson?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\7be6efbf99b97c5e0e8c357c7a9bbc123bc00bda869e0d90a1487bed020a195d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\7be6efbf99b97c5e0e8c357c7a9bbc123bc00bda869e0d90a1487bed020a195d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:50.990298+00:00"
+      "fetched_at": "2026-12-01T04:00:22.240689+00:00"
     },
     "https://www.ufc.com/athlete/mantas-kondratavicius": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\ded6dc553126486e72baa8d1799c7b903645ffb57808adc590c0fb6e16bd5b1b.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\ded6dc553126486e72baa8d1799c7b903645ffb57808adc590c0fb6e16bd5b1b.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:33.942898+00:00"
+      "fetched_at": "2026-12-01T04:00:07.198438+00:00"
     },
     "https://www.ufc.com/athlete/marcos-degli": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\b9a62d074d241634874113cec69b9a4eab7dfb9cf3ad8d98377c30150828c27c.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\b9a62d074d241634874113cec69b9a4eab7dfb9cf3ad8d98377c30150828c27c.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:29.931848+00:00"
+      "fetched_at": "2026-12-01T04:00:11.200019+00:00"
     },
     "https://www.ufc.com/athlete/melquizael-costa": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\de7a3f3d03c5af977592b578c0afc027df362664071ba328c6a0cd2dada8c1e1.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\de7a3f3d03c5af977592b578c0afc027df362664071ba328c6a0cd2dada8c1e1.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:32.939651+00:00"
+      "fetched_at": "2026-12-01T04:00:12.202064+00:00"
     },
     "https://www.ufc.com/athlete/melquizael-costa?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\de1510c684c48966d85632b99f6a40813b32bf2701f4d5d16fd57dc2ece99faf.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\de1510c684c48966d85632b99f6a40813b32bf2701f4d5d16fd57dc2ece99faf.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:38.141164+00:00"
+      "fetched_at": "2026-12-01T04:00:18.550188+00:00"
     },
     "https://www.ufc.com/athlete/melquizael-costa?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\fb91edcd017a696b5a86a41cdbcdfaa4486e063e33813f2de1df4d3a320ccd7e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\fb91edcd017a696b5a86a41cdbcdfaa4486e063e33813f2de1df4d3a320ccd7e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:40.910152+00:00"
+      "fetched_at": "2026-12-01T04:00:20.275984+00:00"
     },
     "https://www.ufc.com/athlete/melquizael-costa?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\0f96323909ac2bc56b48e19e88e7ecb3e07fa1204b48a376d7d2ab5e1eefde75.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\0f96323909ac2bc56b48e19e88e7ecb3e07fa1204b48a376d7d2ab5e1eefde75.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:42.828793+00:00"
+      "fetched_at": "2026-12-01T04:00:28.350785+00:00"
     },
     "https://www.ufc.com/athlete/mickey-gall": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\7acbe207eaed4c58e67028f48eb6dbf6a48c47006666c0a7c2bd5b00ea07ac1b.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\7acbe207eaed4c58e67028f48eb6dbf6a48c47006666c0a7c2bd5b00ea07ac1b.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:38.905570+00:00"
+      "fetched_at": "2026-12-01T04:00:23.209662+00:00"
     },
     "https://www.ufc.com/athlete/mickey-gall?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\d3dbab469b8184169ecdd678127af37ec2dd630974c98a1922345378f500c30d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\d3dbab469b8184169ecdd678127af37ec2dd630974c98a1922345378f500c30d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:44.045446+00:00"
+      "fetched_at": "2026-12-01T04:00:25.386773+00:00"
     },
     "https://www.ufc.com/athlete/mickey-gall?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\785cdcb180def9112abc0bd5a042005c4820e9574ce7d72413b80b125b30c430.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\785cdcb180def9112abc0bd5a042005c4820e9574ce7d72413b80b125b30c430.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:45.811036+00:00"
+      "fetched_at": "2026-12-01T04:00:26.351220+00:00"
     },
     "https://www.ufc.com/athlete/mickey-gall?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\bb4e8bd22a657f5cd358898f8ebacad9a13162b381e4bc76a67691db25b43911.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\bb4e8bd22a657f5cd358898f8ebacad9a13162b381e4bc76a67691db25b43911.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:49.101487+00:00"
+      "fetched_at": "2026-12-01T04:00:29.944154+00:00"
     },
     "https://www.ufc.com/athlete/mickey-gall?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\ebc3df4bcbcd26bd104d0a2cc6e662d4e9cd310c0fadb3f4082bf1ad2973410f.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\ebc3df4bcbcd26bd104d0a2cc6e662d4e9cd310c0fadb3f4082bf1ad2973410f.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:03.915449+00:00"
+      "fetched_at": "2026-12-01T04:00:30.908588+00:00"
     },
     "https://www.ufc.com/athlete/mitch-raposo": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\224c0b24b9464513f5d12df4244bf082e4851bd0592962686904b50cb81b46cd.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\224c0b24b9464513f5d12df4244bf082e4851bd0592962686904b50cb81b46cd.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:35.941871+00:00"
+      "fetched_at": "2026-12-01T04:00:28.202226+00:00"
     },
     "https://www.ufc.com/athlete/mitch-raposo?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\4998932ff044524ed768e36491a48e9a7f97e4415c43ca25575223a700437950.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\4998932ff044524ed768e36491a48e9a7f97e4415c43ca25575223a700437950.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:39.019230+00:00"
+      "fetched_at": "2026-12-01T04:00:39.410679+00:00"
     },
     "https://www.ufc.com/athlete/murtazali-magomedov": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\6f18c7d2a011b205c6ee03583ac1db92607e3e360da0bb8e321e3a84b7c19fdf.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\6f18c7d2a011b205c6ee03583ac1db92607e3e360da0bb8e321e3a84b7c19fdf.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:40.967128+00:00"
+      "fetched_at": "2026-12-01T04:00:35.207647+00:00"
     },
     "https://www.ufc.com/athlete/nick-klein": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\cd723c70a0df4f8b25fdcff5ebcc8e314c85009fc13d756e6ede46743aef751d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\cd723c70a0df4f8b25fdcff5ebcc8e314c85009fc13d756e6ede46743aef751d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:45.987894+00:00"
+      "fetched_at": "2026-12-01T04:00:32.229235+00:00"
     },
     "https://www.ufc.com/athlete/nina-milosevic": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\32ed49dd574157632a5b77852042686ab731518716b7a07655214abcb4e9d2fd.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\32ed49dd574157632a5b77852042686ab731518716b7a07655214abcb4e9d2fd.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:47.914205+00:00"
+      "fetched_at": "2026-12-01T04:00:33.211028+00:00"
     },
     "https://www.ufc.com/athlete/ode-osbourne": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\2c9df59648aaab167e03916649a6dfa719acb289c8687704e276addf01c64102.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\2c9df59648aaab167e03916649a6dfa719acb289c8687704e276addf01c64102.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:51.915659+00:00"
+      "fetched_at": "2026-12-01T04:00:34.203697+00:00"
     },
     "https://www.ufc.com/athlete/ode-osbourne?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\4bc19bb23d3c3d09ce254347a6edeae7a95e49ea303f92bfbb9e47d184f51082.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\4bc19bb23d3c3d09ce254347a6edeae7a95e49ea303f92bfbb9e47d184f51082.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:55.200509+00:00"
+      "fetched_at": "2026-12-01T04:00:41.365612+00:00"
     },
     "https://www.ufc.com/athlete/ode-osbourne?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\5cc5f25c71d4b32fd752561869e117f6badc93e79a69e9035efb7296becb2e2c.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\5cc5f25c71d4b32fd752561869e117f6badc93e79a69e9035efb7296becb2e2c.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:57.093437+00:00"
+      "fetched_at": "2026-12-01T04:00:45.033510+00:00"
     },
     "https://www.ufc.com/athlete/ode-osbourne?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\41786144c1fae13d6caf37da1ce611a451f373998189fe55704e9d499fdadf64.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\41786144c1fae13d6caf37da1ce611a451f373998189fe55704e9d499fdadf64.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:58.063020+00:00"
+      "fetched_at": "2026-12-01T04:00:48.006361+00:00"
     },
     "https://www.ufc.com/athlete/ode-osbourne?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\0a78f49f56647480e3328a377fc75f4548188e71782140c39df44ca4e7c5b171.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\0a78f49f56647480e3328a377fc75f4548188e71782140c39df44ca4e7c5b171.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:59.084182+00:00"
+      "fetched_at": "2026-12-01T04:00:50.269893+00:00"
     },
     "https://www.ufc.com/athlete/ollie-schmid": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\5c8788b1f2badbae9046b8777c738dfca0db72845650de0bd33c7a5dbf3af0f7.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\5c8788b1f2badbae9046b8777c738dfca0db72845650de0bd33c7a5dbf3af0f7.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:50.944725+00:00"
+      "fetched_at": "2026-12-01T04:00:36.202357+00:00"
     },
     "https://www.ufc.com/athlete/piera-rodriguez": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\9a035ee598f3fc46c0cc527a3e0f6572daab27cdd34d77b1d405364d769ea300.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\9a035ee598f3fc46c0cc527a3e0f6572daab27cdd34d77b1d405364d769ea300.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:52.928828+00:00"
+      "fetched_at": "2026-12-01T04:00:45.229075+00:00"
     },
     "https://www.ufc.com/athlete/piera-rodriguez?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\97fb3ee8b676f95198b430ca15bebd2adceed679fdc0dc8c5dc096e8c9fc51e6.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\97fb3ee8b676f95198b430ca15bebd2adceed679fdc0dc8c5dc096e8c9fc51e6.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:55.140461+00:00"
+      "fetched_at": "2026-12-01T04:00:49.337125+00:00"
     },
     "https://www.ufc.com/athlete/piera-rodriguez?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\65db1b9415333b05e63fa7d24f9145a1691118430a664fcc43d8d8e7a149637b.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\65db1b9415333b05e63fa7d24f9145a1691118430a664fcc43d8d8e7a149637b.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:00.361007+00:00"
+      "fetched_at": "2026-12-01T04:00:52.010118+00:00"
     },
     "https://www.ufc.com/athlete/priscila-cachoeira": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\24c121daa9451209e74746990ec95d0b3b285950b59f999b59015a710e053f7e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\24c121daa9451209e74746990ec95d0b3b285950b59f999b59015a710e053f7e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:24:55.971476+00:00"
+      "fetched_at": "2026-12-01T04:00:37.195771+00:00"
     },
     "https://www.ufc.com/athlete/priscila-cachoeira?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\9e8558a0ce0ef16d95d56078fdd7f291bf2a3515f8965df49f55f2fa242cca49.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\9e8558a0ce0ef16d95d56078fdd7f291bf2a3515f8965df49f55f2fa242cca49.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:04.926362+00:00"
+      "fetched_at": "2026-12-01T04:00:40.107538+00:00"
     },
     "https://www.ufc.com/athlete/priscila-cachoeira?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\ce70f45b11cfaa9574d84d86388308d26352fdd1ad7ca8b005b71690631d9b90.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\ce70f45b11cfaa9574d84d86388308d26352fdd1ad7ca8b005b71690631d9b90.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:08.736709+00:00"
+      "fetched_at": "2026-12-01T04:00:43.044313+00:00"
     },
     "https://www.ufc.com/athlete/priscila-cachoeira?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\9b69074955882a072d554d5cc1f40d1ae5f3659f5d009cd578c10037f3a99dfc.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\9b69074955882a072d554d5cc1f40d1ae5f3659f5d009cd578c10037f3a99dfc.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:13.981077+00:00"
+      "fetched_at": "2026-12-01T04:00:46.993006+00:00"
     },
     "https://www.ufc.com/athlete/priscila-cachoeira?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3fa320d9bf1667960952bf9e78f8cf0d01522568f1b32453bcad25711af2945e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3fa320d9bf1667960952bf9e78f8cf0d01522568f1b32453bcad25711af2945e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:15.778980+00:00"
+      "fetched_at": "2026-12-01T04:00:55.024598+00:00"
     },
     "https://www.ufc.com/athlete/randy-brown": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c0c3f0908011049cec1f3bcb973e59f7f112d028190120f4cbe74a0aaac0b9b3.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c0c3f0908011049cec1f3bcb973e59f7f112d028190120f4cbe74a0aaac0b9b3.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:00.911384+00:00"
+      "fetched_at": "2026-12-01T04:00:41.221673+00:00"
     },
     "https://www.ufc.com/athlete/randy-brown?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\1c042ae185f70e8feec067b93c25ad25ff7a3a78857a987a177739d0a9ada57e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\1c042ae185f70e8feec067b93c25ad25ff7a3a78857a987a177739d0a9ada57e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:06.077789+00:00"
+      "fetched_at": "2026-12-01T04:00:43.349980+00:00"
     },
     "https://www.ufc.com/athlete/randy-brown?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3e62db401fd6fae246900f1c2b28fd69ee93eeb071134ca13526bec28404440b.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3e62db401fd6fae246900f1c2b28fd69ee93eeb071134ca13526bec28404440b.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:09.067912+00:00"
+      "fetched_at": "2026-12-01T04:00:50.943798+00:00"
     },
     "https://www.ufc.com/athlete/randy-brown?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\754c03e44f55f03c2f5652e9a7cea83ab9c326b93cfd2fda42fb8ac453d4e860.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\754c03e44f55f03c2f5652e9a7cea83ab9c326b93cfd2fda42fb8ac453d4e860.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:10.132611+00:00"
+      "fetched_at": "2026-12-01T04:00:59.989113+00:00"
     },
     "https://www.ufc.com/athlete/randy-brown?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\bf1717849412b6f218bae121d5efa31790d5db321751373696a4d0a1521a5be9.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\bf1717849412b6f218bae121d5efa31790d5db321751373696a4d0a1521a5be9.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:11.130874+00:00"
+      "fetched_at": "2026-12-01T04:01:07.979211+00:00"
     },
     "https://www.ufc.com/athlete/randy-brown?page=5": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\37b51e109cd27f3cf957e8652548368a155495ce8bf22d74a2d31ea0d5a1f1cd.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\37b51e109cd27f3cf957e8652548368a155495ce8bf22d74a2d31ea0d5a1f1cd.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:12.104277+00:00"
+      "fetched_at": "2026-12-01T04:01:12.066910+00:00"
     },
     "https://www.ufc.com/athlete/randy-brown?page=6": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\854e0dfc9f9a9f414f34043608220f6894479dde4e17da7bf873895a50501671.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\854e0dfc9f9a9f414f34043608220f6894479dde4e17da7bf873895a50501671.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:14.183095+00:00"
+      "fetched_at": "2026-12-01T04:01:17.113674+00:00"
     },
     "https://www.ufc.com/athlete/randy-brown?page=7": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\0c18367162dacea191e32e69acb170cd9283bb34204a63cabfd494cda2c45284.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\0c18367162dacea191e32e69acb170cd9283bb34204a63cabfd494cda2c45284.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:17.142381+00:00"
+      "fetched_at": "2026-12-01T04:01:18.064424+00:00"
     },
     "https://www.ufc.com/athlete/renato-moicano": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\069bc033bf9215e74bcbc2f051eb5edc3ebae851eda35dbc456583b0a0696b55.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\069bc033bf9215e74bcbc2f051eb5edc3ebae851eda35dbc456583b0a0696b55.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:01.965970+00:00"
+      "fetched_at": "2026-12-01T04:00:55.233647+00:00"
     },
     "https://www.ufc.com/athlete/renato-moicano?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\26c66f3a16d39464c06861f542ce0cccb6c359d60a72bd7eeeb6a6ecd0363be2.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\26c66f3a16d39464c06861f542ce0cccb6c359d60a72bd7eeeb6a6ecd0363be2.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:08.228179+00:00"
+      "fetched_at": "2026-12-01T04:00:58.257560+00:00"
     },
     "https://www.ufc.com/athlete/renato-moicano?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\84521821d10de436c7d1997dfa3466c8de47e764d89e02f87b2c48896aaf57a5.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\84521821d10de436c7d1997dfa3466c8de47e764d89e02f87b2c48896aaf57a5.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:16.687018+00:00"
+      "fetched_at": "2026-12-01T04:01:01.138404+00:00"
     },
     "https://www.ufc.com/athlete/renato-moicano?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\737b90568934a2a2ec922e359d611c6c61fcc8ee958c704c34b0a4e680ad10d7.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\737b90568934a2a2ec922e359d611c6c61fcc8ee958c704c34b0a4e680ad10d7.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:21.239642+00:00"
+      "fetched_at": "2026-12-01T04:01:04.262175+00:00"
     },
     "https://www.ufc.com/athlete/renato-moicano?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\a7c4fd559514e0b756e35321d488f9f29fa2ad7923851394fbe3f0b0f781db45.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\a7c4fd559514e0b756e35321d488f9f29fa2ad7923851394fbe3f0b0f781db45.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:22.992982+00:00"
+      "fetched_at": "2026-12-01T04:01:11.115238+00:00"
     },
     "https://www.ufc.com/athlete/renato-moicano?page=5": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\2ae6741095cccb1aa53522624a14ece65bf0f9bb304c99e85b5fe02a1e580c09.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\2ae6741095cccb1aa53522624a14ece65bf0f9bb304c99e85b5fe02a1e580c09.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:24.905325+00:00"
+      "fetched_at": "2026-12-01T04:01:14.450432+00:00"
     },
     "https://www.ufc.com/athlete/renato-moicano?page=6": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\575c24ac3b96ac54c1bbe413ab80838546d0f1d56fc2970fb102a3858067d2d4.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\575c24ac3b96ac54c1bbe413ab80838546d0f1d56fc2970fb102a3858067d2d4.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:27.866489+00:00"
+      "fetched_at": "2026-12-01T04:01:21.281531+00:00"
     },
     "https://www.ufc.com/athlete/rodrigo-sezinando": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3f83a6e5a87801cccfc4118508d2c0a599cc654fe5a3a8538dc7e4c4f8b50522.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3f83a6e5a87801cccfc4118508d2c0a599cc654fe5a3a8538dc7e4c4f8b50522.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:04.983632+00:00"
+      "fetched_at": "2026-12-01T04:00:52.234620+00:00"
     },
     "https://www.ufc.com/athlete/samuel-sanches": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\5bdc262d3e346043533fb11b5513ed681f713ba83f2fd5f74c76ffec267f79f5.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\5bdc262d3e346043533fb11b5513ed681f713ba83f2fd5f74c76ffec267f79f5.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:17.937899+00:00"
+      "fetched_at": "2026-12-01T04:00:53.225587+00:00"
     },
     "https://www.ufc.com/athlete/seokhyeon-ko": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\100cca9db28312cc8abc7a8cb943bbbb70bd767d80e1d04213b2b229b9cd02c7.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\100cca9db28312cc8abc7a8cb943bbbb70bd767d80e1d04213b2b229b9cd02c7.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:24.961514+00:00"
+      "fetched_at": "2026-12-01T04:00:58.224905+00:00"
     },
     "https://www.ufc.com/athlete/seokhyeon-ko?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\34fbf71bab8b4e8af8054eebe25679fa8cc4b0dda4d90f41923f602b7a3c354a.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\34fbf71bab8b4e8af8054eebe25679fa8cc4b0dda4d90f41923f602b7a3c354a.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:26.772949+00:00"
+      "fetched_at": "2026-12-01T04:01:03.283884+00:00"
     },
     "https://www.ufc.com/athlete/stephen-thompson": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\0a0d9ed421e5b24280eb9ba943a89338a9b6665b76f50065b5d23a5cdd143819.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\0a0d9ed421e5b24280eb9ba943a89338a9b6665b76f50065b5d23a5cdd143819.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:18.977541+00:00"
+      "fetched_at": "2026-12-01T04:00:56.235789+00:00"
     },
     "https://www.ufc.com/athlete/stephen-thompson?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\e68cdc89dacb0301bf8442c04df0ed25a47426e93d7a84dee2ef3ea39b3f2303.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\e68cdc89dacb0301bf8442c04df0ed25a47426e93d7a84dee2ef3ea39b3f2303.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:21.743654+00:00"
+      "fetched_at": "2026-12-01T04:01:01.618706+00:00"
     },
     "https://www.ufc.com/athlete/stephen-thompson?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\a5b4a304641de102f5b90ff3321a7584e4ea3f66f26657fea429a386204e33c7.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\a5b4a304641de102f5b90ff3321a7584e4ea3f66f26657fea429a386204e33c7.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:30.945406+00:00"
+      "fetched_at": "2026-12-01T04:01:04.990727+00:00"
     },
     "https://www.ufc.com/athlete/stephen-thompson?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\b044697863c0b72f353301b87ad832763636d4741cc9d511c04ce5bb44cb0968.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\b044697863c0b72f353301b87ad832763636d4741cc9d511c04ce5bb44cb0968.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:33.006306+00:00"
+      "fetched_at": "2026-12-01T04:01:07.268790+00:00"
     },
     "https://www.ufc.com/athlete/stephen-thompson?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\816f25b20fff438fd7acccf6cc87e1717064816130372857d0c5fb56cf7d65ec.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\816f25b20fff438fd7acccf6cc87e1717064816130372857d0c5fb56cf7d65ec.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:40.879823+00:00"
+      "fetched_at": "2026-12-01T04:01:10.295142+00:00"
     },
     "https://www.ufc.com/athlete/stephen-thompson?page=5": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\ae10729bffa440065aa38daa4144067ff547c1eec7ffa70d66a01f753215a278.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\ae10729bffa440065aa38daa4144067ff547c1eec7ffa70d66a01f753215a278.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:42.872638+00:00"
+      "fetched_at": "2026-12-01T04:01:15.070098+00:00"
     },
     "https://www.ufc.com/athlete/stephen-thompson?page=6": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\dc7e961385a4b31a9cdc9cf7a59f2d04a636cf26e9bed35588fa02b1a00eb65a.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\dc7e961385a4b31a9cdc9cf7a59f2d04a636cf26e9bed35588fa02b1a00eb65a.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:44.843468+00:00"
+      "fetched_at": "2026-12-01T04:01:26.219754+00:00"
     },
     "https://www.ufc.com/athlete/stephen-thompson?page=7": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\65f3a667193171329bf8957949efa6d22984d7825bd3ddaec71aaecde6639cda.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\65f3a667193171329bf8957949efa6d22984d7825bd3ddaec71aaecde6639cda.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:53.716521+00:00"
+      "fetched_at": "2026-12-01T04:01:31.314314+00:00"
     },
     "https://www.ufc.com/athlete/tainara-lisboa": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\a77b9d1fa2f54c2efa2c57c381d251afc73e010630877c88300afb3b7638925e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\a77b9d1fa2f54c2efa2c57c381d251afc73e010630877c88300afb3b7638925e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:22.939430+00:00"
+      "fetched_at": "2026-12-01T04:01:05.244099+00:00"
     },
     "https://www.ufc.com/athlete/tainara-lisboa?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\af7273ff4827dadbd2388b9feb42c6a94e394ea7f99a7f863288db792a5d36d3.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\af7273ff4827dadbd2388b9feb42c6a94e394ea7f99a7f863288db792a5d36d3.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:29.903845+00:00"
+      "fetched_at": "2026-12-01T04:01:08.944191+00:00"
     },
     "https://www.ufc.com/athlete/talita-alencar": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\5a984f39ee7c1a29c48c8945210ca688d6e37b82ab09e6c8d34502cf96f9bec0.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\5a984f39ee7c1a29c48c8945210ca688d6e37b82ab09e6c8d34502cf96f9bec0.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:27.955278+00:00"
+      "fetched_at": "2026-12-01T04:01:12.244684+00:00"
     },
     "https://www.ufc.com/athlete/talita-alencar?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c409b41ed12f9bd1ea1e2d627e7a57b8a89188358fb8229ccc30424b4f787153.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c409b41ed12f9bd1ea1e2d627e7a57b8a89188358fb8229ccc30424b4f787153.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:35.117060+00:00"
+      "fetched_at": "2026-12-01T04:01:16.742540+00:00"
     },
     "https://www.ufc.com/athlete/tatiana-suarez": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\bd26c9cc3097cfc5caa3916aba53530ce9aba3d8fe95ba872f9a44b90397da10.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\bd26c9cc3097cfc5caa3916aba53530ce9aba3d8fe95ba872f9a44b90397da10.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:31.035963+00:00"
+      "fetched_at": "2026-12-01T04:01:18.246678+00:00"
     },
     "https://www.ufc.com/athlete/tatiana-suarez?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\fd0a602ef9649e2cd1aa197008b1c0fa9d81423263d4e8618d2c6eeb7be640c1.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\fd0a602ef9649e2cd1aa197008b1c0fa9d81423263d4e8618d2c6eeb7be640c1.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:34.677830+00:00"
+      "fetched_at": "2026-12-01T04:01:20.932703+00:00"
     },
     "https://www.ufc.com/athlete/tatiana-suarez?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\699297cfa109b204b11c6c6904b3be3f8d16060b77a2aacc4dc85e3959aae226.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\699297cfa109b204b11c6c6904b3be3f8d16060b77a2aacc4dc85e3959aae226.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:40.025026+00:00"
+      "fetched_at": "2026-12-01T04:01:22.194186+00:00"
     },
     "https://www.ufc.com/athlete/tatiana-suarez?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\6bdc8453fed5a53fa4d67636606cd6918fc8ef6441c558e2134c626e3f994a76.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\6bdc8453fed5a53fa4d67636606cd6918fc8ef6441c558e2134c626e3f994a76.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:44.089633+00:00"
+      "fetched_at": "2026-12-01T04:01:24.384321+00:00"
     },
     "https://www.ufc.com/athlete/terrance-mckinney": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\d5cde9819f03ea152970ee6601c7b785f2b828001b53b2d421bebc48a5f300ea.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\d5cde9819f03ea152970ee6601c7b785f2b828001b53b2d421bebc48a5f300ea.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:35.024041+00:00"
+      "fetched_at": "2026-12-01T04:01:24.242564+00:00"
     },
     "https://www.ufc.com/athlete/terrance-mckinney?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\43533e0cfc938e23d9427b15271b1f3bf4beac3e86d6a48f8fe9d03762b570f7.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\43533e0cfc938e23d9427b15271b1f3bf4beac3e86d6a48f8fe9d03762b570f7.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:46.267782+00:00"
+      "fetched_at": "2026-12-01T04:01:27.331799+00:00"
     },
     "https://www.ufc.com/athlete/terrance-mckinney?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\8773c892738082e3121562a8b2abec151fe6ef4e1966401ab0ea83d6842a6b62.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\8773c892738082e3121562a8b2abec151fe6ef4e1966401ab0ea83d6842a6b62.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:47.915132+00:00"
+      "fetched_at": "2026-12-01T04:01:31.622207+00:00"
     },
     "https://www.ufc.com/athlete/terrance-mckinney?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\388b134c8570401c3d600ec694148bb6b1ddaf9c06be8d3e145b9617b670ecaa.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\388b134c8570401c3d600ec694148bb6b1ddaf9c06be8d3e145b9617b670ecaa.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:52.902322+00:00"
+      "fetched_at": "2026-12-01T04:01:33.360778+00:00"
     },
     "https://www.ufc.com/athlete/terrance-mckinney?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\5f933ee684b27b78a244a772801c8d36519b9c869648fec950b147fe91d83a4e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\5f933ee684b27b78a244a772801c8d36519b9c869648fec950b147fe91d83a4e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:58.981567+00:00"
+      "fetched_at": "2026-12-01T04:01:36.370959+00:00"
     },
     "https://www.ufc.com/athlete/theodor-berggren": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\fdbe39484039fc417f65e0e894b6f812be08cd382a4342e9a52a9e3c79e1d1a4.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\fdbe39484039fc417f65e0e894b6f812be08cd382a4342e9a52a9e3c79e1d1a4.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:35.996481+00:00"
+      "fetched_at": "2026-12-01T04:01:22.247372+00:00"
     },
     "https://www.ufc.com/athlete/thomas-petersen": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\0c4800d15ff6a7c2b8a52e1d134085985774dc197c42fe15f3567c7b5f15cd5d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\0c4800d15ff6a7c2b8a52e1d134085985774dc197c42fe15f3567c7b5f15cd5d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:37.057013+00:00"
+      "fetched_at": "2026-12-01T04:01:29.275254+00:00"
     },
     "https://www.ufc.com/athlete/thomas-petersen?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\7d4edc2642343198ff7fd049528564f64d3cecc0c997c7d8076136457033bdbd.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\7d4edc2642343198ff7fd049528564f64d3cecc0c997c7d8076136457033bdbd.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:39.043600+00:00"
+      "fetched_at": "2026-12-01T04:01:35.368614+00:00"
     },
     "https://www.ufc.com/athlete/thomas-petersen?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3eabf63b4490da90ee1a7722935c2fe4425deb43e2e35923f0d4d97275523a92.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3eabf63b4490da90ee1a7722935c2fe4425deb43e2e35923f0d4d97275523a92.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:41.922644+00:00"
+      "fetched_at": "2026-12-01T04:01:42.374737+00:00"
     },
     "https://www.ufc.com/athlete/tom-nolan": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3b394bb35c09e4d7a3e416fb261babe1176e0e9aec888b4cc144b74e6fb3bca7.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3b394bb35c09e4d7a3e416fb261babe1176e0e9aec888b4cc144b74e6fb3bca7.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:46.104675+00:00"
+      "fetched_at": "2026-12-01T04:01:27.192224+00:00"
     },
     "https://www.ufc.com/athlete/tom-nolan?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\031d5ebd8d2010bfa0aa85a23e516188cae40e8aab5d67f916b397fc2c65256c.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\031d5ebd8d2010bfa0aa85a23e516188cae40e8aab5d67f916b397fc2c65256c.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:51.205345+00:00"
+      "fetched_at": "2026-12-01T04:01:29.236869+00:00"
     },
     "https://www.ufc.com/athlete/tom-nolan?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\40f961b372a0e2e62f91432c2d82e1a32a1fa714d884b8a057f0b916b72c52d1.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\40f961b372a0e2e62f91432c2d82e1a32a1fa714d884b8a057f0b916b72c52d1.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:59.922356+00:00"
+      "fetched_at": "2026-12-01T04:01:43.243053+00:00"
     },
     "https://www.ufc.com/athlete/uros-medic": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\916c20dc42da282a0697135340791de627adb1ad80573e6ed9fd7b6442c959b0.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\916c20dc42da282a0697135340791de627adb1ad80573e6ed9fd7b6442c959b0.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:48.010209+00:00"
+      "fetched_at": "2026-12-01T04:01:32.253013+00:00"
     },
     "https://www.ufc.com/athlete/uros-medic?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\a235e7573b93f229303f9944ae442bbfd80db696b4919aaba411684bafc12b92.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\a235e7573b93f229303f9944ae442bbfd80db696b4919aaba411684bafc12b92.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:50.139138+00:00"
+      "fetched_at": "2026-12-01T04:01:36.547029+00:00"
     },
     "https://www.ufc.com/athlete/uros-medic?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\bc7739f5854b46908755d84b21e1a81ad28742e05faa8598dda2ea17e67d8d31.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\bc7739f5854b46908755d84b21e1a81ad28742e05faa8598dda2ea17e67d8d31.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:52.045485+00:00"
+      "fetched_at": "2026-12-01T04:01:38.228771+00:00"
     },
     "https://www.ufc.com/athlete/uros-medic?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f0c4d2d4f49898328a35c58f1e70d98179e7f1725e5c6f19641fccf02816ae59.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f0c4d2d4f49898328a35c58f1e70d98179e7f1725e5c6f19641fccf02816ae59.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:54.780483+00:00"
+      "fetched_at": "2026-12-01T04:01:40.373693+00:00"
     },
     "https://www.ufc.com/athlete/virna-jandiroba": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\0a3ab96b430b5bf053c4806f39c10ead3c1f56216f9fc9eab5b4b781ad3d258e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\0a3ab96b430b5bf053c4806f39c10ead3c1f56216f9fc9eab5b4b781ad3d258e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:56.024246+00:00"
+      "fetched_at": "2026-12-01T04:01:38.383812+00:00"
     },
     "https://www.ufc.com/athlete/virna-jandiroba?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\584a8bc92321384f74992c04708fdb84efd46a2a3c91d03644eb0a1267d26b5c.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\584a8bc92321384f74992c04708fdb84efd46a2a3c91d03644eb0a1267d26b5c.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:07.114678+00:00"
+      "fetched_at": "2026-12-01T04:01:41.573910+00:00"
     },
     "https://www.ufc.com/athlete/virna-jandiroba?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\2d948fda37ba820253de6491f80ed6135cbcf43fb66a671ec81aba5ac6ad355a.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\2d948fda37ba820253de6491f80ed6135cbcf43fb66a671ec81aba5ac6ad355a.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:08.999885+00:00"
+      "fetched_at": "2026-12-01T04:01:44.513336+00:00"
     },
     "https://www.ufc.com/athlete/virna-jandiroba?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\1c30ad537fe92e6d1d3ac290a3bbd90135f810d1aecac19baf4c43e657116271.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\1c30ad537fe92e6d1d3ac290a3bbd90135f810d1aecac19baf4c43e657116271.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:11.110641+00:00"
+      "fetched_at": "2026-12-01T04:01:49.356649+00:00"
     },
     "https://www.ufc.com/athlete/virna-jandiroba?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\430479720f673d39eeeb4dd73e3c95bb5604549bf6deac220055720b4743e841.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\430479720f673d39eeeb4dd73e3c95bb5604549bf6deac220055720b4743e841.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:15.279449+00:00"
+      "fetched_at": "2026-12-01T04:01:58.505520+00:00"
     },
     "https://www.ufc.com/athlete/waldo-cortes-acosta": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\5dcca7c26e928d3c5596d75fb19ef58a45028dc08ad995c7dcd82f01392c159e.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\5dcca7c26e928d3c5596d75fb19ef58a45028dc08ad995c7dcd82f01392c159e.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:55.009400+00:00"
+      "fetched_at": "2026-12-01T04:01:56.265083+00:00"
     },
     "https://www.ufc.com/athlete/waldo-cortes-acosta?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\572a328c39eedc3f41ce53cc54999248035562a369943ca00d96828622cb0e2b.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\572a328c39eedc3f41ce53cc54999248035562a369943ca00d96828622cb0e2b.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:25:58.599267+00:00"
+      "fetched_at": "2026-12-01T04:02:01.452268+00:00"
     },
     "https://www.ufc.com/athlete/waldo-cortes-acosta?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\d28817baa27a45557ea5c35661cab7ad4c43a75e1467f80ba9cf068568e67284.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\d28817baa27a45557ea5c35661cab7ad4c43a75e1467f80ba9cf068568e67284.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:01.972926+00:00"
+      "fetched_at": "2026-12-01T04:02:04.587047+00:00"
     },
     "https://www.ufc.com/athlete/waldo-cortes-acosta?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c41fb1b2aeb6e791fd5088cd1ef06c63e89c7866f2bc2ef28f8a783c218841eb.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c41fb1b2aeb6e791fd5088cd1ef06c63e89c7866f2bc2ef28f8a783c218841eb.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:04.240344+00:00"
+      "fetched_at": "2026-12-01T04:02:05.697734+00:00"
     },
     "https://www.ufc.com/athlete/waldo-cortes-acosta?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\fa2f36c0688753c03dd51b7c8c684c6f608f0a6b2c75e1adbf5fcca2c15e6430.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\fa2f36c0688753c03dd51b7c8c684c6f608f0a6b2c75e1adbf5fcca2c15e6430.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:17.379748+00:00"
+      "fetched_at": "2026-12-01T04:02:06.812071+00:00"
     },
     "https://www.ufc.com/athlete/wellington-turman": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\4d49af7baf0bc6664efd0f294fdc22a1bbb8692f9d577b8eea4c1fd540915a2f.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\4d49af7baf0bc6664efd0f294fdc22a1bbb8692f9d577b8eea4c1fd540915a2f.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:00.035217+00:00"
+      "fetched_at": "2026-12-01T04:01:44.242681+00:00"
     },
     "https://www.ufc.com/athlete/wellington-turman?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c8dd7082790a435af26777e06df85ad2648614ac061134a8b0ec9051551b65e8.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c8dd7082790a435af26777e06df85ad2648614ac061134a8b0ec9051551b65e8.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:05.087150+00:00"
+      "fetched_at": "2026-12-01T04:01:45.981488+00:00"
     },
     "https://www.ufc.com/athlete/wellington-turman?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\d5f379a7c4c1beca4c210b0df48fd9e59bd1de047b8e35719095e8f4662c8010.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\d5f379a7c4c1beca4c210b0df48fd9e59bd1de047b8e35719095e8f4662c8010.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:11.199103+00:00"
+      "fetched_at": "2026-12-01T04:01:48.090423+00:00"
     },
     "https://www.ufc.com/athlete/wellington-turman?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\48ea5b7267ddfa37eb51453e391cef37313a5dd534a9c30e7633b5a34ba1a5af.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\48ea5b7267ddfa37eb51453e391cef37313a5dd534a9c30e7633b5a34ba1a5af.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:12.706475+00:00"
+      "fetched_at": "2026-12-01T04:01:50.363198+00:00"
     },
     "https://www.ufc.com/athlete/yana-santos": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\1240dcc452f0c176223e2d325e2c40c9abcb87592e8416090070f3042aaa916c.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\1240dcc452f0c176223e2d325e2c40c9abcb87592e8416090070f3042aaa916c.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:02.030066+00:00"
+      "fetched_at": "2026-12-01T04:01:46.256084+00:00"
     },
     "https://www.ufc.com/athlete/yana-santos?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\f74594c4b8dfed18e73c31c3b2825404f914044c9a3f9d0abd71719b4ffdca8b.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\f74594c4b8dfed18e73c31c3b2825404f914044c9a3f9d0abd71719b4ffdca8b.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:05.027870+00:00"
+      "fetched_at": "2026-12-01T04:01:51.310080+00:00"
     },
     "https://www.ufc.com/athlete/yana-santos?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\2c25a2c6d092fcd6749c8d9ebc8e574e5ab9956094d62de5724a9ea3e42510eb.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\2c25a2c6d092fcd6749c8d9ebc8e574e5ab9956094d62de5724a9ea3e42510eb.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:07.853166+00:00"
+      "fetched_at": "2026-12-01T04:01:53.396896+00:00"
     },
     "https://www.ufc.com/athlete/yana-santos?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\ddce5ac4b9b300ca5b5cb1fede2fa78565460575c4021fa085bc897cfc067983.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\ddce5ac4b9b300ca5b5cb1fede2fa78565460575c4021fa085bc897cfc067983.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:10.083877+00:00"
+      "fetched_at": "2026-12-01T04:01:54.255445+00:00"
     },
     "https://www.ufc.com/athlete/yana-santos?page=4": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\6d6f58f072af90d22b88c3e79bdb1652cfaa1e7ec7b991e7ad001fcef0821702.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\6d6f58f072af90d22b88c3e79bdb1652cfaa1e7ec7b991e7ad001fcef0821702.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:15.814735+00:00"
+      "fetched_at": "2026-12-01T04:02:00.169914+00:00"
     },
     "https://www.ufc.com/athlete/yousri-belgaroui": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\5978bb56e093a07af55a3f21dc390e891581cc5e9c9544d853cc472212732f30.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\5978bb56e093a07af55a3f21dc390e891581cc5e9c9544d853cc472212732f30.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:13.031434+00:00"
+      "fetched_at": "2026-12-01T04:01:51.269207+00:00"
     },
     "https://www.ufc.com/athlete/yousri-belgaroui?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3681b78babd9d277a7472b04beb05aa4f07893dc7eafcbf57a995be751f2884d.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3681b78babd9d277a7472b04beb05aa4f07893dc7eafcbf57a995be751f2884d.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:16.903402+00:00"
+      "fetched_at": "2026-12-01T04:01:52.395757+00:00"
     },
     "https://www.ufc.com/athlete/zachary-reese": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\2eb818d7a3b4896f4d9e991ae8bfd8d71481677b70bb984329234a49fa6952f9.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\2eb818d7a3b4896f4d9e991ae8bfd8d71481677b70bb984329234a49fa6952f9.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:18.040176+00:00"
+      "fetched_at": "2026-12-01T04:01:55.266099+00:00"
     },
     "https://www.ufc.com/athlete/zachary-reese?page=1": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\9bbce54b1154b3162a977ad94a5e5fde5e124bdb4329ed55fb468619c9c254fb.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\9bbce54b1154b3162a977ad94a5e5fde5e124bdb4329ed55fb468619c9c254fb.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:19.038087+00:00"
+      "fetched_at": "2026-12-01T04:01:59.043136+00:00"
     },
     "https://www.ufc.com/athlete/zachary-reese?page=2": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\1f718bfea1ed11bb24a255e33172401f7c86bb64a380071a4595b4f1b590d473.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\1f718bfea1ed11bb24a255e33172401f7c86bb64a380071a4595b4f1b590d473.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:20.707833+00:00"
+      "fetched_at": "2026-12-01T04:02:01.297574+00:00"
     },
     "https://www.ufc.com/athlete/zachary-reese?page=3": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\63dc21566de0d960337f4c346e07bcdb09c7ea66098608c678e64387b7173833.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\63dc21566de0d960337f4c346e07bcdb09c7ea66098608c678e64387b7173833.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:26:21.702987+00:00"
+      "fetched_at": "2026-12-01T04:02:02.978489+00:00"
     },
     "https://www.ufc.com/event/ufc-334": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\c1af443321356daca9e14592e018072ed95ac955e2db3161e7703d1fcc47e43c.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\c1af443321356daca9e14592e018072ed95ac955e2db3161e7703d1fcc47e43c.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:21:56.664010+00:00"
+      "fetched_at": "2026-12-01T03:57:41.020945+00:00"
     },
     "https://www.ufc.com/event/ufc-fight-night-november-07-2026": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\37fd7c0431a21232710fd3eca3a6b45a1001092503386eab0c4c943640fda294.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\37fd7c0431a21232710fd3eca3a6b45a1001092503386eab0c4c943640fda294.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:21:57.655771+00:00"
+      "fetched_at": "2026-12-01T03:57:42.013593+00:00"
     },
     "https://www.ufc.com/event/ufc-fight-night-november-21-2026": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\3b1b5062d9d7b37710d47b7ef79867dcf07c9bc9c8b0d8949505a67cf3709767.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\3b1b5062d9d7b37710d47b7ef79867dcf07c9bc9c8b0d8949505a67cf3709767.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:21:58.654699+00:00"
+      "fetched_at": "2026-12-01T03:57:43.011311+00:00"
     },
     "https://www.ufc.com/event/ufc-fight-night-october-31-2026": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\8550f4a12e1ee135a8c7e5cf55c440610a8a1a23aed6fae33b5eb1888c119a6b.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\8550f4a12e1ee135a8c7e5cf55c440610a8a1a23aed6fae33b5eb1888c119a6b.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:21:59.684872+00:00"
+      "fetched_at": "2026-12-01T03:57:44.011003+00:00"
     },
     "https://www.ufc.com/events": {
-      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-coe79kzs\\responses\\9b4afca519837952b62a24c059496a56ec2c2aa91f95269ba617158efe7a07a6.json",
+      "archive": "D:\\a\\ufc-fight-scraper\\ufc-fight-scraper\\candidates\\event-gcpwo_hy\\responses\\9b4afca519837952b62a24c059496a56ec2c2aa91f95269ba617158efe7a07a6.json",
       "cached": false,
-      "fetched_at": "2026-11-29T21:21:55.820178+00:00"
+      "fetched_at": "2026-12-01T03:57:40.450570+00:00"
     }
   },
   "freshness": "Per-fighter timestamps are authoritative; unchanged values do not prove event incorporation",
-  "generation": "ad2a038733706e65d2db5ff1f225643b686df465dc1306649db6786a979aba25",
+  "generation": "4927d970e56514895edff6510345f8b60040f2f8a81ec1f6222afba702070963",
   "hashes": {
-    "output.csv": "6a490acfc1092b3bcb1d26d645e4fb579e6d127733dc04a32644b32705c3c82c",
-    "ufc_fighters.db": "4971fb6ce9c6382ecc6f89db6bc91e73bac97c66cc64d1cb1f22ddf48e2ff9e2"
+    "output.csv": "6c7a96da095abe43173f77481b9fd5ce3189d5b0c9a3567c427aba367fd1e648",
+    "ufc_fighters.db": "ecd8184bf97acab4562498e76bd450abc5db8286469760daaace1661c36908b9"
   },
   "history_pages": {
     "https://www.ufc.com/athlete/amanda-nunes": [
@@ -6567,61 +6567,52 @@
   },
   "mode": "event",
   "pending": {
-    "https://www.ufc.com/event/ufc-334": [
-      "48h"
-    ],
-    "https://www.ufc.com/event/ufc-fight-night-november-07-2026": [
-      "48h"
-    ],
     "https://www.ufc.com/event/ufc-fight-night-november-21-2026": [
       "initial",
       "24h",
       "48h"
-    ],
-    "https://www.ufc.com/event/ufc-fight-night-october-31-2026": [
-      "48h"
     ]
   },
-  "publication_checked": "2026-11-29T21:26:24.500092+00:00",
+  "publication_checked": "2026-12-01T04:02:09.114928+00:00",
   "published": true,
   "published_hashes": {
-    "output.csv": "6a490acfc1092b3bcb1d26d645e4fb579e6d127733dc04a32644b32705c3c82c",
-    "ufc_fighters.db": "4971fb6ce9c6382ecc6f89db6bc91e73bac97c66cc64d1cb1f22ddf48e2ff9e2"
+    "output.csv": "6c7a96da095abe43173f77481b9fd5ce3189d5b0c9a3567c427aba367fd1e648",
+    "ufc_fighters.db": "ecd8184bf97acab4562498e76bd450abc5db8286469760daaace1661c36908b9"
   },
   "reason": "validated event candidate",
   "runtime": {
-    "cache_read_seconds": 0.005776200000099152,
+    "cache_read_seconds": 0.006346700000506189,
     "duplicate_network_urls": {},
-    "elapsed_seconds": 267.4728497,
+    "elapsed_seconds": 267.8175826,
     "event_requests": 5,
-    "evidence_write_seconds": 0.8493671000004497,
+    "evidence_write_seconds": 0.7013990000002082,
     "history_requests": 183,
-    "html_parse_seconds": 8.192915200000328,
+    "html_parse_seconds": 5.973193499999468,
     "http_200": 266,
     "inflight": 0,
     "live_requests": 266,
-    "network_seconds": 168.41781240000006,
-    "pacing_backoff_wait_seconds": 852.9555667000003,
+    "network_seconds": 179.10292109999983,
+    "pacing_backoff_wait_seconds": 846.7734472999998,
     "peak_inflight": 2,
-    "profile_parse_seconds": 6.236161900000241,
+    "profile_parse_seconds": 3.719489699999656,
     "profile_requests": 78,
-    "report_write_seconds": 0.13134669999996618,
+    "report_write_seconds": 0.0609428000002481,
     "response_latency": {
       "count": 266,
-      "mean_seconds": 0.6331496706766919,
-      "p50_seconds": 0.8101795999999695,
-      "p95_seconds": 1.2696068000000196
+      "mean_seconds": 0.6733192522556385,
+      "p50_seconds": 0.8597389999999905,
+      "p95_seconds": 1.3583366999999953
     }
   },
   "schema_version": 2,
   "sidecar_hashes": {
-    "event-refresh-state.json": "eda0719833104a92e716e775db0d2b42e9389bbc140fe148b2d1cc94f013ead6",
-    "fighter-source-times.json": "232f98c1a2d91050aef5d9ec894a229304e8046aae39c75754fe9ca25b87799e"
+    "event-refresh-state.json": "1d51b7d9384237270deb7c587c7d967064664af233da8e42f7a58374bf0259c5",
+    "fighter-source-times.json": "a9a4686219bf6eddfd204016d8d81ad547cc5a25a35ac36e39c51c03c1a87201"
   },
   "source": "UFC.com",
   "source_fetch_range": {
-    "newest": "2026-11-29T21:26:21.702987+00:00",
-    "oldest": "2026-11-29T21:21:55.820178+00:00"
+    "newest": "2026-12-01T04:02:06.812071+00:00",
+    "oldest": "2026-12-01T03:57:40.450570+00:00"
   },
   "source_warnings": {
     "https://www.ufc.com/athlete/amanda-nunes": [
@@ -7375,7 +7366,7 @@
       }
     ]
   },
-  "started": "2026-11-29T21:21:55.295344+00:00",
+  "started": "2026-12-01T03:57:39.782302+00:00",
   "successful": 78,
   "target_ids": [
     "07a74004d964c7f4",
@@ -7460,15 +7451,15 @@
   "total_fighters": 3241,
   "work": [
     {
-      "check": "24h",
+      "check": "48h",
       "event": "https://www.ufc.com/event/ufc-fight-night-october-31-2026"
     },
     {
-      "check": "24h",
+      "check": "48h",
       "event": "https://www.ufc.com/event/ufc-fight-night-november-07-2026"
     },
     {
-      "check": "24h",
+      "check": "48h",
       "event": "https://www.ufc.com/event/ufc-334"
     }
   ]
