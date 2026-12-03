@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-02T15:20:47.657787+00:00",
+  "fetchedAt": "2026-12-03T19:59:48.100520+00:00",
   "event": {
     "name": "UFC Fight Night",
-    "headline": "Israel Adesanya vs Shara Magomedov",
+    "headline": "Israel Adesanya vs Roman Kopylov",
     "venue": "The Venue, Riyadh Saudi Arabia",
     "url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
     "sections": [
@@ -13,18 +13,18 @@
         "startsAt": "2026-12-05T18:00:00+00:00",
         "bouts": [
           {
-            "id": "13245",
+            "id": "13307",
             "division": "Middleweight Bout",
             "fighters": [
               {
                 "name": "Israel Adesanya",
                 "url": "https://www.ufc.com/athlete/israel-adesanya",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/ADESANYA_ISRAEL_L_03-28.png?itok=aIr9nof4"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/ADESANYA_ISRAEL_L_12-05.png?itok=F331Wud5"
               },
               {
-                "name": "Shara Magomedov",
-                "url": "https://www.ufc.com/athlete/shara-magomedov",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/MAGOMEDOV_SHARA_R_06-22.png?itok=7FqoiXhr"
+                "name": "Roman Kopylov",
+                "url": "https://www.ufc.com/athlete/roman-kopylov",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/KOPYLOV_ROMAN_R_12-05.png?itok=-btLr5Hf"
               }
             ]
           },
@@ -35,12 +35,12 @@
               {
                 "name": "Ian Machado Garry",
                 "url": "https://www.ufc.com/athlete/ian-machado-garry",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-04/MACHADO_GARRY_IAN_L_04-26.png?itok=vunlHb77"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/MACHADO_GARRY_IAN_L_12-05.png?itok=yXjU0g3Z"
               },
               {
                 "name": "Yaroslav Amosov",
                 "url": "https://www.ufc.com/athlete/yaroslav-amosov",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-12/AMOSOV_YAROSLAV_R_12-13.png?itok=D_Y7w3-g"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/AMOSOV_YAROSLAV_R_12-05.png?itok=UDldYkvz"
               }
             ]
           },
@@ -51,12 +51,12 @@
               {
                 "name": "Luke Riley",
                 "url": "https://www.ufc.com/athlete/luke-riley",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/RILEY_LUKE_L_07-11.png?itok=YNH34DxG"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/RILEY_LUKE_L_12-05.png?itok=afScPVO7"
               },
               {
                 "name": "Gabriel Santos",
                 "url": "https://www.ufc.com/athlete/gabriel-santos",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-02/SANTOS_GABRIEL_R_02-08.png?itok=a4oFa2AC"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/SANTOS_GABRIEL_R_12-05.png?itok=XISIbYou"
               }
             ]
           },
@@ -67,12 +67,12 @@
               {
                 "name": "Levan Chokheli",
                 "url": "https://www.ufc.com/athlete/levan-chokheli",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/CHOKHELI_LEVAN_R_06-20.png?itok=ASP8_llp"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/CHOKHELI_LEVAN_L_12-05.png?itok=XIbiv34F"
               },
               {
                 "name": "Islam Dulatov",
                 "url": "https://www.ufc.com/athlete/islam-dulatov",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/DULATOV_ISLAM_R_07-19.png?itok=-KhE0UjR"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/DULATOV_ISLAM_R_12-05.png?itok=9pYo0XbQ"
               }
             ]
           },
@@ -83,12 +83,12 @@
               {
                 "name": "Mairon Santos",
                 "url": "https://www.ufc.com/athlete/mairon-santos-alves",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/SANTOS_MAIRON_L_03-08.png?itok=KKCT8q9C"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/SANTOS_MAIRON_L_12-05.png?itok=-O64WBRy"
               },
               {
                 "name": "Akbar Abdullaev",
                 "url": "https://www.ufc.com/athlete/akbar-abdullaev",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/ABDULLAEV_AKBAR_R_09-15.png?itok=fpJyCKCG"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/ABDULLAEV_AKBAR_R_12-05.png?itok=fkzpDFOK"
               }
             ]
           },
@@ -99,12 +99,12 @@
               {
                 "name": "Magomed Tuchalov",
                 "url": "https://www.ufc.com/athlete/magomed-tuchalov",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/TUCHALOV_MAGOMED_L_07-25.png?itok=ZHCZx9ac"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/TUCHALOV_MAGOMED_L_12-05.png?itok=FMlsP_y9"
               },
               {
                 "name": "Ion Cutelaba",
                 "url": "https://www.ufc.com/athlete/ion-cutelaba",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-05/CUTELABA_ION_R_05-10.png?itok=dpbaTwhv"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/CUTELABA_ION_R_12-05.png?itok=1d295lcT"
               }
             ]
           }
@@ -122,12 +122,12 @@
               {
                 "name": "Uran Satybaldiev",
                 "url": "https://www.ufc.com/athlete/uran-satybaldiev",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-08/SATYBALDIEV_URAN_L_08-23.png?itok=eFKEGOyx"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/SATYBALDIEV_URAN_L_12-05.png?itok=9_NU3v_m"
               },
               {
                 "name": "Ivan Gnizditskiy",
                 "url": "https://www.ufc.com/athlete/ivan-gnizditskiy",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/image/fighter_images/SHADOW_Fighter_fullLength_BLUE.png?VersionId=1Jeml9w1QwZqmMUJDg8qTrTk7fFhqUra&itok=BgqHA24D"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/GNIZDITSKIY_IVAN_R_12-05.png?itok=hU7WMFq5"
               }
             ]
           },
@@ -138,12 +138,12 @@
               {
                 "name": "Abdul Hussein",
                 "url": "https://www.ufc.com/athlete/abdul-hussein",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/HUSSEIN_ABDUL_R_07-25.png?itok=0_Xa-0Bf"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/HUSSEIN_ABDUL_L_12-05.png?itok=I8nwHKlv"
               },
               {
                 "name": "Hecher Sosa",
                 "url": "https://www.ufc.com/athlete/hecher-sosa",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/SOSA_HECHER_R_03-14.png?itok=idjegzqh"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/SOSA_HECHER_R_12-05.png?itok=mrJyVQ1u"
               }
             ]
           },
@@ -154,12 +154,12 @@
               {
                 "name": "Mateusz Rębecki",
                 "url": "https://www.ufc.com/athlete/mateusz-rebecki",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/REBECKI_MATEUSZ_L_08-01.png?itok=Veah7Sla"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/REBECKI_MATEUSZ_L_12-05.png?itok=vvubdoY-"
               },
               {
                 "name": "Elves Brener",
                 "url": "https://www.ufc.com/athlete/elves-brener",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-08/BRENNER_ELVES_R_08-03.png?itok=nDoyeDiy"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/BRENER_ELVES_R_12-05.png?itok=e3LaoKul"
               }
             ]
           },
@@ -170,12 +170,12 @@
               {
                 "name": "Modestino Rodrigues",
                 "url": "https://www.ufc.com/athlete/modestino-rodrigues",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/RODRIGUES_MODESTINO_R_09-01.png?itok=BeHk6h5D"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/RODRIGUES_MODESTINO_L_12-05.png?itok=aX5Xg_Qr"
               },
               {
                 "name": "Matthieu Duclos",
                 "url": "https://www.ufc.com/athlete/matthieu-letho-duclos",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/DUCLOS_MATTHIEU_L_09-05.png?itok=i3eeGT2N"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/LETHO-DUCLOS_MATTHIEU_R_12-05.png?itok=FWIQHOXS"
               }
             ]
           },
@@ -186,12 +186,12 @@
               {
                 "name": "Bruno Silva",
                 "url": "https://www.ufc.com/athlete/bruno-silva",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/SILVA_BRUNO_L_06-06.png?itok=lrpIw9Dw"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/SILVA_BRUNO_L_12-05.png?itok=s0oWxWsG"
               },
               {
                 "name": "Jafel Filho",
                 "url": "https://www.ufc.com/athlete/jafel-filho",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2023-03/FILHO_JAFEL_R_03-18.png?itok=Kau6Y1dn"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/FILHO_JAFEL_R_12-05.png?itok=BR9sNqg0"
               }
             ]
           },
@@ -202,12 +202,12 @@
               {
                 "name": "Pavel Andrusca",
                 "url": "https://www.ufc.com/athlete/pavel-andrusca",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/ANDRUSCA_PAVEL_R_09-05.png?itok=SB8FngIq"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/ANDRUSCA_PAVEL_L_12-05.png?itok=KG8cd_QK"
               },
               {
                 "name": "Mahammadali Osmanli",
                 "url": "https://www.ufc.com/athlete/mahammadali-osmanli",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/OSMANLI_MAHAMMADALI_L_09-26.png?itok=bYG-PGhq"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/OSMANLI_MAHAMMADALI_R_12-05.png?itok=0UHDysIb"
               }
             ]
           },
@@ -218,12 +218,12 @@
               {
                 "name": "Marco Tulio",
                 "url": "https://www.ufc.com/athlete/marco-tulio",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/12/TULIO_MARCO_L_01-11.png?itok=NdiJ7qdN"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/TULIO_MARCO_L_12-05.png?itok=5gigR_0L"
               },
               {
                 "name": "JunYong Park",
                 "url": "https://www.ufc.com/athlete/junyong-park",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/PARK_JUNYONG_R_10-25.png?itok=EP89Vm8v"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PARK_JUNYONG_R_12-05.png?itok=KNd4nD1D"
               }
             ]
           },
@@ -234,12 +234,12 @@
               {
                 "name": "Anvarbek Daniyalbekov",
                 "url": "https://www.ufc.com/athlete/anvarbek-daniyalbekov",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/image/fighter_images/SHADOW_Fighter_fullLength_RED.png?VersionId=0NwYm4ow5ym9PWjgcpd05ObDBIC5pBtX&itok=CFBkG7gS"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/DANIYALBEKOV_ANVARBEK_L_12-05.png?itok=vg1e5yB2"
               },
               {
                 "name": "Robert Bryczek",
                 "url": "https://www.ufc.com/athlete/robert-bryczek",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/BRYCZEK_ROBERT_R_09-26.png?itok=82Vjz925"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/BRYCZEK_ROBERT_R_12-05.png?itok=cOa_9hgd"
               }
             ]
           }
