@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-07T08:59:04.380134+00:00",
+  "fetchedAt": "2026-12-08T02:37:10.458662+00:00",
   "event": {
     "name": "UFC 335",
     "headline": "Charles Oliveira vs Diego Lopes",
@@ -61,6 +61,22 @@
             ]
           },
           {
+            "id": "13311",
+            "division": "Catchweight Bout",
+            "fighters": [
+              {
+                "name": "King Green",
+                "url": "https://www.ufc.com/athlete/king-green",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/GREEN_KING_L_10-03.png?itok=eq_58ylU"
+              },
+              {
+                "name": "Jared Gordon",
+                "url": "https://www.ufc.com/athlete/jared-gordon",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/GORDON_JARED_R_05-09.png?itok=lo5-sjLn"
+              }
+            ]
+          },
+          {
             "id": "13308",
             "division": "Light Heavyweight Bout",
             "fighters": [
@@ -75,7 +91,14 @@
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/EWERT_CHRIS_L_08-12.png?itok=h7yM_zyT"
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "id": "prelims-card",
+        "name": "Prelims",
+        "startsAt": "2026-12-13T00:00:00+00:00",
+        "bouts": [
           {
             "id": "13269",
             "division": "Bantamweight Bout",
@@ -91,14 +114,7 @@
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/EWING_ETHYN_R_11-15.png?itok=Oggk8fu6"
               }
             ]
-          }
-        ]
-      },
-      {
-        "id": "prelims-card",
-        "name": "Prelims",
-        "startsAt": "2026-12-13T00:00:00+00:00",
-        "bouts": [
+          },
           {
             "id": "13305",
             "division": "Lightweight Bout",
@@ -130,14 +146,7 @@
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/HADDON_CODY_R_05-30.png?itok=Kqbc3bNY"
               }
             ]
-          }
-        ]
-      },
-      {
-        "id": "early-prelims",
-        "name": "Early Prelims",
-        "startsAt": "2026-12-12T22:00:00+00:00",
-        "bouts": [
+          },
           {
             "id": "13223",
             "division": "Light Heavyweight Bout",
@@ -153,7 +162,14 @@
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/TAFA_JUNIOR_R_06-06.png?itok=O41jc27J"
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "id": "early-prelims",
+        "name": "Early Prelims",
+        "startsAt": "2026-12-12T22:00:00+00:00",
+        "bouts": [
           {
             "id": "13288",
             "division": "Women's Bantamweight Bout",
@@ -167,6 +183,38 @@
                 "name": "Michelle Montague",
                 "url": "https://www.ufc.com/athlete/michelle-montague",
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/MONTAGUE_MICHELLE_R_04-25.png?itok=vhILTJM0"
+              }
+            ]
+          },
+          {
+            "id": "13309",
+            "division": "Featherweight Bout",
+            "fighters": [
+              {
+                "name": "Malcolm Wellmaker",
+                "url": "https://www.ufc.com/athlete/malcolm-wellmaker",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/WELLMAKER_MALCOM_L_10-10.png?itok=l6yncBbG"
+              },
+              {
+                "name": "John Yannis",
+                "url": "https://www.ufc.com/athlete/john-yannis",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/YANNIS_JOHN_R_06-06.png?itok=JnB7fomQ"
+              }
+            ]
+          },
+          {
+            "id": "13310",
+            "division": "Women's Strawweight Bout",
+            "fighters": [
+              {
+                "name": "Angela Hill",
+                "url": "https://www.ufc.com/athlete/angela-hill",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/HILL_ANGELA_L_05-30.png?itok=yWTz2auw"
+              },
+              {
+                "name": "Shanelle Dyer",
+                "url": "https://www.ufc.com/athlete/shanelle-dyer",
+                "imageUrl": null
               }
             ]
           },
