@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-08T02:37:10.458662+00:00",
+  "fetchedAt": "2026-12-08T19:06:54.965263+00:00",
   "event": {
     "name": "UFC 335",
     "headline": "Charles Oliveira vs Diego Lopes",
@@ -214,7 +214,7 @@
               {
                 "name": "Shanelle Dyer",
                 "url": "https://www.ufc.com/athlete/shanelle-dyer",
-                "imageUrl": null
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/DYER_SHANELLE_L_08-22.png?itok=c4ZpN9Sc"
               }
             ]
           },
