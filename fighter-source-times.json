@@ -2290,33 +2290,33 @@
     "1338e2c7480bdf9e": {
       "history": [
         {
-          "fetched_at": "2026-11-27T05:54:47.444625+00:00",
+          "fetched_at": "2026-12-09T00:10:24.967766+00:00",
           "url": "https://www.ufc.com/athlete/israel-adesanya?page=1"
         },
         {
-          "fetched_at": "2026-11-27T05:54:51.448510+00:00",
+          "fetched_at": "2026-12-09T00:10:26.915355+00:00",
           "url": "https://www.ufc.com/athlete/israel-adesanya?page=2"
         },
         {
-          "fetched_at": "2026-11-27T05:54:52.598545+00:00",
+          "fetched_at": "2026-12-09T00:10:32.880528+00:00",
           "url": "https://www.ufc.com/athlete/israel-adesanya?page=3"
         },
         {
-          "fetched_at": "2026-11-27T05:54:57.623642+00:00",
+          "fetched_at": "2026-12-09T00:10:36.886583+00:00",
           "url": "https://www.ufc.com/athlete/israel-adesanya?page=4"
         },
         {
-          "fetched_at": "2026-11-27T05:55:06.723563+00:00",
+          "fetched_at": "2026-12-09T00:10:37.882348+00:00",
           "url": "https://www.ufc.com/athlete/israel-adesanya?page=5"
         },
         {
-          "fetched_at": "2026-11-27T05:55:08.713096+00:00",
+          "fetched_at": "2026-12-09T00:10:45.879462+00:00",
           "url": "https://www.ufc.com/athlete/israel-adesanya?page=6"
         }
       ],
       "history_status": "incomplete",
       "profile": {
-        "fetched_at": "2026-11-27T05:54:42.413830+00:00",
+        "fetched_at": "2026-12-09T00:10:16.863386+00:00",
         "url": "https://www.ufc.com/athlete/israel-adesanya"
       }
     },
@@ -4677,21 +4677,25 @@
     "294aa73dbf37d281": {
       "history": [
         {
-          "fetched_at": "2026-11-27T04:35:29.644184+00:00",
+          "fetched_at": "2026-12-09T00:10:08.977711+00:00",
           "url": "https://www.ufc.com/athlete/bruno-silva?page=1"
         },
         {
-          "fetched_at": "2026-11-27T04:35:30.712937+00:00",
+          "fetched_at": "2026-12-09T00:10:11.362732+00:00",
           "url": "https://www.ufc.com/athlete/bruno-silva?page=2"
         },
         {
-          "fetched_at": "2026-11-27T04:35:31.935320+00:00",
+          "fetched_at": "2026-12-09T00:10:15.086560+00:00",
           "url": "https://www.ufc.com/athlete/bruno-silva?page=3"
+        },
+        {
+          "fetched_at": "2026-12-09T00:10:16.691179+00:00",
+          "url": "https://www.ufc.com/athlete/bruno-silva?page=4"
         }
       ],
       "history_status": "incomplete",
       "profile": {
-        "fetched_at": "2026-11-27T04:35:27.600273+00:00",
+        "fetched_at": "2026-12-09T00:10:05.879655+00:00",
         "url": "https://www.ufc.com/athlete/bruno-silva"
       }
     },
@@ -8089,21 +8093,25 @@
     "442c9011034ae1fd": {
       "history": [
         {
-          "fetched_at": "2026-11-27T05:53:17.021860+00:00",
+          "fetched_at": "2026-12-09T00:10:13.961226+00:00",
           "url": "https://www.ufc.com/athlete/ian-machado-garry?page=1"
         },
         {
-          "fetched_at": "2026-11-27T05:53:21.028437+00:00",
+          "fetched_at": "2026-12-09T00:10:20.741256+00:00",
           "url": "https://www.ufc.com/athlete/ian-machado-garry?page=2"
         },
         {
-          "fetched_at": "2026-11-27T05:53:27.274734+00:00",
+          "fetched_at": "2026-12-09T00:10:23.047898+00:00",
           "url": "https://www.ufc.com/athlete/ian-machado-garry?page=3"
+        },
+        {
+          "fetched_at": "2026-12-09T00:10:26.252233+00:00",
+          "url": "https://www.ufc.com/athlete/ian-machado-garry?page=4"
         }
       ],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T05:53:08.996868+00:00",
+        "fetched_at": "2026-12-09T00:10:08.835241+00:00",
         "url": "https://www.ufc.com/athlete/ian-machado-garry"
       }
     },
@@ -8563,13 +8571,13 @@
     "480779d7f9a424d3": {
       "history": [
         {
-          "fetched_at": "2026-11-27T06:21:41.117470+00:00",
+          "fetched_at": "2026-12-09T00:10:50.136090+00:00",
           "url": "https://www.ufc.com/athlete/mairon-santos-alves?page=1"
         }
       ],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T06:21:35.029177+00:00",
+        "fetched_at": "2026-12-09T00:10:42.885388+00:00",
         "url": "https://www.ufc.com/athlete/mairon-santos-alves"
       }
     },
@@ -8639,17 +8647,17 @@
     "48a9a128784d53d1": {
       "history": [
         {
-          "fetched_at": "2026-11-27T05:43:23.274341+00:00",
+          "fetched_at": "2026-12-09T00:10:04.775888+00:00",
           "url": "https://www.ufc.com/athlete/elves-brener?page=1"
         },
         {
-          "fetched_at": "2026-11-27T05:43:27.249759+00:00",
+          "fetched_at": "2026-12-09T00:10:13.087922+00:00",
           "url": "https://www.ufc.com/athlete/elves-brener?page=2"
         }
       ],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T05:43:21.070104+00:00",
+        "fetched_at": "2026-12-09T00:10:01.834336+00:00",
         "url": "https://www.ufc.com/athlete/elves-brener"
       }
     },
@@ -12012,13 +12020,17 @@
     "65adf3856c4d9256": {
       "history": [
         {
-          "fetched_at": "2026-11-27T05:56:02.944103+00:00",
+          "fetched_at": "2026-12-09T00:10:32.833427+00:00",
           "url": "https://www.ufc.com/athlete/jafel-filho?page=1"
+        },
+        {
+          "fetched_at": "2026-12-09T00:10:34.699498+00:00",
+          "url": "https://www.ufc.com/athlete/jafel-filho?page=2"
         }
       ],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T05:55:57.654386+00:00",
+        "fetched_at": "2026-12-09T00:10:30.835638+00:00",
         "url": "https://www.ufc.com/athlete/jafel-filho"
       }
     },
@@ -17828,13 +17840,13 @@
     "9384e71bca6c409d": {
       "history": [
         {
-          "fetched_at": "2026-11-27T06:23:11.122369+00:00",
+          "fetched_at": "2026-12-09T00:10:45.841660+00:00",
           "url": "https://www.ufc.com/athlete/marco-tulio?page=1"
         }
       ],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T06:23:09.541493+00:00",
+        "fetched_at": "2026-12-09T00:10:43.835594+00:00",
         "url": "https://www.ufc.com/athlete/marco-tulio"
       }
     },
@@ -18965,25 +18977,25 @@
     "9d83f6da776ff7d6": {
       "history": [
         {
-          "fetched_at": "2026-11-27T06:48:15.577760+00:00",
+          "fetched_at": "2026-12-09T00:10:57.782930+00:00",
           "url": "https://www.ufc.com/athlete/roman-kopylov?page=1"
         },
         {
-          "fetched_at": "2026-11-27T06:48:17.421408+00:00",
+          "fetched_at": "2026-12-09T00:10:58.837310+00:00",
           "url": "https://www.ufc.com/athlete/roman-kopylov?page=2"
         },
         {
-          "fetched_at": "2026-11-27T06:48:24.012113+00:00",
+          "fetched_at": "2026-12-09T00:11:00.565029+00:00",
           "url": "https://www.ufc.com/athlete/roman-kopylov?page=3"
         },
         {
-          "fetched_at": "2026-11-27T06:48:27.173439+00:00",
+          "fetched_at": "2026-12-09T00:11:01.584088+00:00",
           "url": "https://www.ufc.com/athlete/roman-kopylov?page=4"
         }
       ],
       "history_status": "incomplete",
       "profile": {
-        "fetched_at": "2026-11-27T06:48:13.440148+00:00",
+        "fetched_at": "2026-12-09T00:10:55.891671+00:00",
         "url": "https://www.ufc.com/athlete/roman-kopylov"
       }
     },
@@ -24718,33 +24730,33 @@
     "cd13728ae1151f46": {
       "history": [
         {
-          "fetched_at": "2026-11-27T05:54:07.455101+00:00",
+          "fetched_at": "2026-12-09T00:10:10.903947+00:00",
           "url": "https://www.ufc.com/athlete/ion-cutelaba?page=1"
         },
         {
-          "fetched_at": "2026-11-27T05:54:11.495621+00:00",
+          "fetched_at": "2026-12-09T00:10:14.838512+00:00",
           "url": "https://www.ufc.com/athlete/ion-cutelaba?page=2"
         },
         {
-          "fetched_at": "2026-11-27T05:54:13.430029+00:00",
+          "fetched_at": "2026-12-09T00:10:18.648915+00:00",
           "url": "https://www.ufc.com/athlete/ion-cutelaba?page=3"
         },
         {
-          "fetched_at": "2026-11-27T05:54:14.452148+00:00",
+          "fetched_at": "2026-12-09T00:10:19.606964+00:00",
           "url": "https://www.ufc.com/athlete/ion-cutelaba?page=4"
         },
         {
-          "fetched_at": "2026-11-27T05:54:15.439915+00:00",
+          "fetched_at": "2026-12-09T00:10:23.951850+00:00",
           "url": "https://www.ufc.com/athlete/ion-cutelaba?page=5"
         },
         {
-          "fetched_at": "2026-11-27T05:54:17.462724+00:00",
+          "fetched_at": "2026-12-09T00:10:28.274045+00:00",
           "url": "https://www.ufc.com/athlete/ion-cutelaba?page=6"
         }
       ],
       "history_status": "incomplete",
       "profile": {
-        "fetched_at": "2026-11-27T05:53:58.219686+00:00",
+        "fetched_at": "2026-12-09T00:10:06.827774+00:00",
         "url": "https://www.ufc.com/athlete/ion-cutelaba"
       }
     },
@@ -29414,13 +29426,13 @@
     "f2f140ce7532e327": {
       "history": [
         {
-          "fetched_at": "2026-11-27T05:47:47.384106+00:00",
+          "fetched_at": "2026-12-09T00:10:05.647659+00:00",
           "url": "https://www.ufc.com/athlete/gabriel-santos?page=1"
         }
       ],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T05:47:41.225492+00:00",
+        "fetched_at": "2026-12-09T00:10:00.833472+00:00",
         "url": "https://www.ufc.com/athlete/gabriel-santos"
       }
     },
@@ -30023,13 +30035,13 @@
     "f96856f9d69fd7e4": {
       "history": [
         {
-          "fetched_at": "2026-11-27T06:47:06.177390+00:00",
+          "fetched_at": "2026-12-09T00:11:04.526029+00:00",
           "url": "https://www.ufc.com/athlete/robert-bryczek?page=1"
         }
       ],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T06:47:03.366261+00:00",
+        "fetched_at": "2026-12-09T00:10:58.838038+00:00",
         "url": "https://www.ufc.com/athlete/robert-bryczek"
       }
     },
@@ -32874,17 +32886,21 @@
     "ufc-119540": {
       "history": [
         {
-          "fetched_at": "2026-11-27T06:26:09.388439+00:00",
+          "fetched_at": "2026-12-09T00:10:48.568596+00:00",
           "url": "https://www.ufc.com/athlete/mateusz-rebecki?page=1"
         },
         {
-          "fetched_at": "2026-11-27T06:26:13.850100+00:00",
+          "fetched_at": "2026-12-09T00:10:55.101097+00:00",
           "url": "https://www.ufc.com/athlete/mateusz-rebecki?page=2"
+        },
+        {
+          "fetched_at": "2026-12-09T00:11:06.021015+00:00",
+          "url": "https://www.ufc.com/athlete/mateusz-rebecki?page=3"
         }
       ],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T06:26:05.608817+00:00",
+        "fetched_at": "2026-12-09T00:10:46.824584+00:00",
         "url": "https://www.ufc.com/athlete/mateusz-rebecki"
       }
     },
@@ -34369,7 +34385,7 @@
       "history": [],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T05:54:30.357194+00:00",
+        "fetched_at": "2026-12-09T00:10:20.825539+00:00",
         "url": "https://www.ufc.com/athlete/islam-dulatov"
       }
     },
@@ -34520,7 +34536,7 @@
       "history": [],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T07:05:34.659382+00:00",
+        "fetched_at": "2026-12-09T00:11:02.850767+00:00",
         "url": "https://www.ufc.com/athlete/uran-satybaldiev"
       }
     },
@@ -34700,10 +34716,15 @@
       }
     },
     "ufc-150245": {
-      "history": [],
+      "history": [
+        {
+          "fetched_at": "2026-12-09T00:10:42.089810+00:00",
+          "url": "https://www.ufc.com/athlete/luke-riley?page=1"
+        }
+      ],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T06:20:38.675453+00:00",
+        "fetched_at": "2026-12-09T00:10:35.834386+00:00",
         "url": "https://www.ufc.com/athlete/luke-riley"
       }
     },
@@ -34936,7 +34957,7 @@
       "history": [],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T05:51:51.651621+00:00",
+        "fetched_at": "2026-12-09T00:10:02.850247+00:00",
         "url": "https://www.ufc.com/athlete/hecher-sosa"
       }
     },
@@ -35184,7 +35205,7 @@
       "history": [],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T07:09:54.743853+00:00",
+        "fetched_at": "2026-12-09T00:11:01.834539+00:00",
         "url": "https://www.ufc.com/athlete/yaroslav-amosov"
       }
     },
@@ -35408,7 +35429,7 @@
       "history": [],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T06:21:24.557066+00:00",
+        "fetched_at": "2026-12-09T00:10:38.828275+00:00",
         "url": "https://www.ufc.com/athlete/magomed-tuchalov"
       }
     },
@@ -35416,7 +35437,7 @@
       "history": [],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T04:17:21.392470+00:00",
+        "fetched_at": "2026-12-09T00:09:57.874601+00:00",
         "url": "https://www.ufc.com/athlete/abdul-hussein"
       }
     },
@@ -35440,7 +35461,7 @@
       "history": [],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T06:18:14.056448+00:00",
+        "fetched_at": "2026-12-09T00:10:29.830918+00:00",
         "url": "https://www.ufc.com/athlete/levan-chokheli"
       }
     },
@@ -35544,7 +35565,7 @@
       "history": [],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T06:27:40.868697+00:00",
+        "fetched_at": "2026-12-09T00:10:53.843648+00:00",
         "url": "https://www.ufc.com/athlete/matthieu-letho-duclos"
       }
     },
@@ -35824,7 +35845,7 @@
       "history": [],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T06:21:32.820518+00:00",
+        "fetched_at": "2026-12-09T00:10:41.823576+00:00",
         "url": "https://www.ufc.com/athlete/mahammadali-osmanli"
       }
     },
@@ -35832,7 +35853,7 @@
       "history": [],
       "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T06:39:58.311701+00:00",
+        "fetched_at": "2026-12-09T00:10:52.846080+00:00",
         "url": "https://www.ufc.com/athlete/pavel-andrusca"
       }
     },
@@ -35902,9 +35923,9 @@
     },
     "ufc-159807": {
       "history": [],
-      "history_status": "unknown",
+      "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T06:32:58.618329+00:00",
+        "fetched_at": "2026-12-09T00:10:51.869646+00:00",
         "url": "https://www.ufc.com/athlete/modestino-rodrigues"
       }
     },
@@ -35998,9 +36019,9 @@
     },
     "ufc-160163": {
       "history": [],
-      "history_status": "unknown",
+      "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T04:18:35.777988+00:00",
+        "fetched_at": "2026-12-09T00:09:59.892701+00:00",
         "url": "https://www.ufc.com/athlete/akbar-abdullaev"
       }
     },
@@ -36174,9 +36195,9 @@
     },
     "ufc-161120": {
       "history": [],
-      "history_status": "unknown",
+      "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T05:54:54.446830+00:00",
+        "fetched_at": "2026-12-09T00:10:27.835371+00:00",
         "url": "https://www.ufc.com/athlete/ivan-gnizditskiy"
       }
     },
@@ -36222,9 +36243,9 @@
     },
     "ufc-162264": {
       "history": [],
-      "history_status": "unknown",
+      "history_status": "complete",
       "profile": {
-        "fetched_at": "2026-11-27T04:28:14.679686+00:00",
+        "fetched_at": "2026-12-09T00:09:58.894464+00:00",
         "url": "https://www.ufc.com/athlete/anvarbek-daniyalbekov"
       }
     },
@@ -44103,26 +44124,26 @@
     "ufc-93502": {
       "history": [
         {
-          "fetched_at": "2026-11-27T06:10:07.517072+00:00",
-          "url": "https://www.ufc.com/athlete/jun-yong-park?page=1"
+          "fetched_at": "2026-12-09T00:10:35.951069+00:00",
+          "url": "https://www.ufc.com/athlete/junyong-park?page=1"
         },
         {
-          "fetched_at": "2026-11-27T06:10:11.453905+00:00",
-          "url": "https://www.ufc.com/athlete/jun-yong-park?page=2"
+          "fetched_at": "2026-12-09T00:10:40.671329+00:00",
+          "url": "https://www.ufc.com/athlete/junyong-park?page=2"
         },
         {
-          "fetched_at": "2026-11-27T06:10:12.605420+00:00",
-          "url": "https://www.ufc.com/athlete/jun-yong-park?page=3"
+          "fetched_at": "2026-12-09T00:10:50.658952+00:00",
+          "url": "https://www.ufc.com/athlete/junyong-park?page=3"
         },
         {
-          "fetched_at": "2026-11-27T06:10:13.591883+00:00",
-          "url": "https://www.ufc.com/athlete/jun-yong-park?page=4"
+          "fetched_at": "2026-12-09T00:10:51.790449+00:00",
+          "url": "https://www.ufc.com/athlete/junyong-park?page=4"
         }
       ],
       "history_status": "incomplete",
       "profile": {
-        "fetched_at": "2026-11-27T06:09:58.732282+00:00",
-        "url": "https://www.ufc.com/athlete/jun-yong-park"
+        "fetched_at": "2026-12-09T00:10:28.829837+00:00",
+        "url": "https://www.ufc.com/athlete/junyong-park"
       }
     },
     "ufc-94360": {
@@ -44340,6 +44361,6 @@
       }
     }
   },
-  "generation": "74b5d42e437474cd4bd182bccbd7504ca9fc949ed99f2d9a778a24043a475bfe",
+  "generation": "7910a999da8ea8bea0d107c5dbec806c7f611c15b34113331ac046112e0df7d0",
   "schema_version": 1
 }
