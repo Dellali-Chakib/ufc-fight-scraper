@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-08T19:06:54.965263+00:00",
+  "fetchedAt": "2026-12-09T12:00:43.101498+00:00",
   "event": {
     "name": "UFC 335",
     "headline": "Charles Oliveira vs Diego Lopes",
@@ -223,7 +223,7 @@
             "division": "Flyweight Bout",
             "fighters": [
               {
-                "name": "Roque Conceicao",
+                "name": "Roque Conceição",
                 "url": "https://www.ufc.com/athlete/roque-conceicao",
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/CONCEICAO_ROQUE_L.png?itok=Ltofzd50"
               },
