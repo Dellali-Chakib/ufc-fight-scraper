@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-10T03:42:26.214111+00:00",
+  "fetchedAt": "2026-12-10T23:35:27.214790+00:00",
   "event": {
     "name": "UFC 335",
     "headline": "Charles Oliveira vs Diego Lopes",
@@ -19,12 +19,12 @@
               {
                 "name": "Charles Oliveira",
                 "url": "https://www.ufc.com/athlete/charles-oliveira",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/OLIVEIRA_CHARLES_L_BMFMOCK.png?itok=ZzbBba4A"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/OLIVEIRA_CHARLES_L_BELT_12-12.png?itok=CspbRiYu"
               },
               {
                 "name": "Diego Lopes",
                 "url": "https://www.ufc.com/athlete/diego-lopes",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/LOPES_DIEGO_R_01-31.png?itok=EB0y4HHj"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/LOPES_DIEGO_R_12-12.png?itok=gUVbOryK"
               }
             ]
           },
@@ -40,7 +40,7 @@
               {
                 "name": "Sergei Pavlovich",
                 "url": "https://www.ufc.com/athlete/sergei-pavlovich",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PAVLOVICH_SERGEI_R_06-22.png?itok=ud2uD1Tl"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PAVLOVICH_SERGEI_R_12-12.png?itok=csuu45ih"
               }
             ]
           },
@@ -51,12 +51,12 @@
               {
                 "name": "Brandon Moreno",
                 "url": "https://www.ufc.com/athlete/brandon-moreno",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/MORENO_BRANDON_L_09-12.png?itok=ot9Qm8dd"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/MORENO_BRANDON_L_12-12.png?itok=swGzhYGs"
               },
               {
                 "name": "Charles Johnson",
                 "url": "https://www.ufc.com/athlete/charles-johnson",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/JOHNSON_CHARLES_R_01-24.png?itok=lctx4p36"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/JOHNSON_CHARLES_R_12-12.png?itok=g_RUmUBI"
               }
             ]
           },
@@ -67,12 +67,12 @@
               {
                 "name": "King Green",
                 "url": "https://www.ufc.com/athlete/king-green",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/GREEN_KING_L_10-03.png?itok=eq_58ylU"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/GREEN_KING_L_12-12.png?itok=-3gsKg4C"
               },
               {
                 "name": "Jared Gordon",
                 "url": "https://www.ufc.com/athlete/jared-gordon",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/GORDON_JARED_R_05-09.png?itok=lo5-sjLn"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/GORDON_JARED_R_12-12.png?itok=tkPzvclL"
               }
             ]
           },
@@ -83,12 +83,12 @@
               {
                 "name": "Damian Pinas",
                 "url": "https://www.ufc.com/athlete/damian-pinas",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/PINAS_DAMIAN_L_10-03.png?itok=t4l_JJGI"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PINAS_DAMIAN_L_12-12.png?itok=9yDxLCd1"
               },
               {
                 "name": "Chris Ewert",
                 "url": "https://www.ufc.com/athlete/christopher-ewert",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/EWERT_CHRIS_L_08-12.png?itok=h7yM_zyT"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/EWERT_CHRIS_R_12-12.png?itok=X_J0R1Nn"
               }
             ]
           }
@@ -106,12 +106,12 @@
               {
                 "name": "Kyler Phillips",
                 "url": "https://www.ufc.com/athlete/kyler-phillips",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/PHILLIPS_KYLER_L_04-18.png?itok=_NHWnCe-"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PHILLIPS_KYLER_L_12-12.png?itok=8evdmdCe"
               },
               {
                 "name": "Ethyn Ewing",
                 "url": "https://www.ufc.com/athlete/ethyn-ewing",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/EWING_ETHYN_R_11-15.png?itok=Oggk8fu6"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/EWING_ETHYN_R_12-12.png?itok=7iZO8NRS"
               }
             ]
           },
@@ -122,12 +122,12 @@
               {
                 "name": "Chase Hooper",
                 "url": "https://www.ufc.com/athlete/chase-hooper",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/HOOPER_CHASE_L_07-18.png?itok=epxlGnIj"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/HOOPER_CHASE_L_12-12.png?itok=KwT9rR-s"
               },
               {
                 "name": "Chris Padilla",
                 "url": "https://www.ufc.com/athlete/chris-padilla",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/PADILLA_CHRIS_R_03-22.png?itok=2FGqZbSQ"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PADILLA_CHRIS_R_12-12.png?itok=Zpfst7iz"
               }
             ]
           },
@@ -138,12 +138,12 @@
               {
                 "name": "Chris Gutierrez",
                 "url": "https://www.ufc.com/athlete/chris-gutierrez",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/GUTIERREZ_CHRIS_L_10-04.png?itok=eU_Snufo"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/GUTIERREZ_CHRIS_L_12-12.png?itok=Hmyd4T0v"
               },
               {
                 "name": "Cody Haddon",
                 "url": "https://www.ufc.com/athlete/cody-haddon",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/HADDON_CODY_R_05-30.png?itok=Kqbc3bNY"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/HADDON_CODY_R_12-12.png?itok=Th7kWtdq"
               }
             ]
           },
@@ -154,12 +154,12 @@
               {
                 "name": "Quentin Pasley",
                 "url": "https://www.ufc.com/athlete/quentin-pasley",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/PASLEY_QUENTEN_L_09-08.png?itok=zn-OfZXx"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PASLEY_QUENTIN_L_12-12.png?itok=_e5pUJod"
               },
               {
                 "name": "Junior Tafa",
                 "url": "https://www.ufc.com/athlete/junior-tafa",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/TAFA_JUNIOR_R_06-06.png?itok=O41jc27J"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/TAFA_JUNIOR_R_12-12.png?itok=f93UEm5Q"
               }
             ]
           }
@@ -177,7 +177,7 @@
               {
                 "name": "Jacqueline Cavalcanti",
                 "url": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/CAVALCANTI_JACQUELINE_L_08-24.png?itok=rK0zJEmM"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/CAVALCANTI_JACQUELINE_L_12-12.png?itok=SYC3rrZC"
               },
               {
                 "name": "Michelle Montague",
@@ -193,12 +193,12 @@
               {
                 "name": "Malcolm Wellmaker",
                 "url": "https://www.ufc.com/athlete/malcolm-wellmaker",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/WELLMAKER_MALCOM_L_10-10.png?itok=l6yncBbG"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/WELLMAKER_MALCOM_L_12-12.png?itok=qSV7a2P1"
               },
               {
                 "name": "John Yannis",
                 "url": "https://www.ufc.com/athlete/john-yannis",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/YANNIS_JOHN_R_06-06.png?itok=JnB7fomQ"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/YANNIS_JOHN_R_12-12.png?itok=y8C0i1mm"
               }
             ]
           },
@@ -209,12 +209,12 @@
               {
                 "name": "Angela Hill",
                 "url": "https://www.ufc.com/athlete/angela-hill",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/HILL_ANGELA_L_05-30.png?itok=yWTz2auw"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/HILL_ANGELA_L_12-12.png?itok=FQe-OpZI"
               },
               {
                 "name": "Shanelle Dyer",
                 "url": "https://www.ufc.com/athlete/shanelle-dyer",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/DYER_SHANELLE_L_08-22.png?itok=c4ZpN9Sc"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/DYER_SHANELLE_R_12-12.png?itok=tnvqX5Lc"
               }
             ]
           },
@@ -225,12 +225,12 @@
               {
                 "name": "Roque Conceição",
                 "url": "https://www.ufc.com/athlete/roque-conceicao",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/CONCEICAO_ROQUE_L.png?itok=Ltofzd50"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/CONCEICAO_ROQUE_L_12-12.png?itok=d3B3JyDa"
               },
               {
                 "name": "Nilson Rojas",
                 "url": "https://www.ufc.com/athlete/nilson-rojas",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/ROJAS_NILSON_R_08-29.png?itok=FLmg-vOX"
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/ROJAS_NILSON_R_12-12.png?itok=LPX8C6K0"
               }
             ]
           }
