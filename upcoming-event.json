@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-11T15:50:39.539551+00:00",
+  "fetchedAt": "2026-12-12T09:56:22.106877+00:00",
   "event": {
     "name": "UFC 335",
     "headline": "Charles Oliveira vs Diego Lopes",
@@ -149,7 +149,7 @@
           },
           {
             "id": "13223",
-            "division": "Light Heavyweight Bout",
+            "division": "Catchweight Bout",
             "fighters": [
               {
                 "name": "Quentin Pasley",
