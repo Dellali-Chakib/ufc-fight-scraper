@@ -1,9 +1,9 @@
 {
   "dataset_hashes": {
-    "output.csv": "09a520e1371a214cc7c709f8d3f49b1abf29ffeedabdafbdd78b082ccfb861c3",
-    "ufc_fighters.db": "b6c2c72abe99c869171ad838883ebc69a95b68aab06033df4f5d272e7f393808"
+    "output.csv": "a514da4e61b93079ebd5ed41393edf3f7d764b4d3d01af9194f3e1d6496dda4a",
+    "ufc_fighters.db": "917c50315f6fe6b96fd6c9ed40b6fd31a95abaef8cc12d2fe6d3aea86d023cef"
   },
-  "discovered_through": "2026-12-11T06:40:09.940384+00:00",
+  "discovered_through": "2026-12-12T06:37:13.617654+00:00",
   "events": {
     "https://www.ufc.com/event/ufc-334": {
       "bouts": [
@@ -1022,6 +1022,137 @@
           ],
           "upstream_incorporation": "unverified; a fresh response or unchanged statistics does not prove event incorporation"
         },
+        "48h": {
+          "checked_at": "2026-12-12T06:38:23.858729+00:00",
+          "profiles": {
+            "https://www.ufc.com/athlete/abdul-hussein": {
+              "fetched_at": "2026-12-12T06:37:16.081917+00:00",
+              "url": "https://www.ufc.com/athlete/abdul-hussein"
+            },
+            "https://www.ufc.com/athlete/akbar-abdullaev": {
+              "fetched_at": "2026-12-12T06:37:19.043177+00:00",
+              "url": "https://www.ufc.com/athlete/akbar-abdullaev"
+            },
+            "https://www.ufc.com/athlete/anvarbek-daniyalbekov": {
+              "fetched_at": "2026-12-12T06:37:17.034498+00:00",
+              "url": "https://www.ufc.com/athlete/anvarbek-daniyalbekov"
+            },
+            "https://www.ufc.com/athlete/bruno-silva": {
+              "fetched_at": "2026-12-12T06:37:18.036102+00:00",
+              "url": "https://www.ufc.com/athlete/bruno-silva"
+            },
+            "https://www.ufc.com/athlete/elves-brener": {
+              "fetched_at": "2026-12-12T06:37:20.012772+00:00",
+              "url": "https://www.ufc.com/athlete/elves-brener"
+            },
+            "https://www.ufc.com/athlete/gabriel-santos": {
+              "fetched_at": "2026-12-12T06:37:22.999569+00:00",
+              "url": "https://www.ufc.com/athlete/gabriel-santos"
+            },
+            "https://www.ufc.com/athlete/hecher-sosa": {
+              "fetched_at": "2026-12-12T06:37:21.010535+00:00",
+              "url": "https://www.ufc.com/athlete/hecher-sosa"
+            },
+            "https://www.ufc.com/athlete/ian-machado-garry": {
+              "fetched_at": "2026-12-12T06:37:29.005591+00:00",
+              "url": "https://www.ufc.com/athlete/ian-machado-garry"
+            },
+            "https://www.ufc.com/athlete/ion-cutelaba": {
+              "fetched_at": "2026-12-12T06:37:27.994234+00:00",
+              "url": "https://www.ufc.com/athlete/ion-cutelaba"
+            },
+            "https://www.ufc.com/athlete/islam-dulatov": {
+              "fetched_at": "2026-12-12T06:37:30.004887+00:00",
+              "url": "https://www.ufc.com/athlete/islam-dulatov"
+            },
+            "https://www.ufc.com/athlete/israel-adesanya": {
+              "fetched_at": "2026-12-12T06:37:32.002944+00:00",
+              "url": "https://www.ufc.com/athlete/israel-adesanya"
+            },
+            "https://www.ufc.com/athlete/ivan-gnizditskiy": {
+              "fetched_at": "2026-12-12T06:37:49.010556+00:00",
+              "url": "https://www.ufc.com/athlete/ivan-gnizditskiy"
+            },
+            "https://www.ufc.com/athlete/jafel-filho": {
+              "fetched_at": "2026-12-12T06:37:45.005163+00:00",
+              "url": "https://www.ufc.com/athlete/jafel-filho"
+            },
+            "https://www.ufc.com/athlete/junyong-park": {
+              "fetched_at": "2026-12-12T06:37:50.003002+00:00",
+              "url": "https://www.ufc.com/athlete/junyong-park"
+            },
+            "https://www.ufc.com/athlete/levan-chokheli": {
+              "fetched_at": "2026-12-12T06:37:56.014380+00:00",
+              "url": "https://www.ufc.com/athlete/levan-chokheli"
+            },
+            "https://www.ufc.com/athlete/luke-riley": {
+              "fetched_at": "2026-12-12T06:37:54.012472+00:00",
+              "url": "https://www.ufc.com/athlete/luke-riley"
+            },
+            "https://www.ufc.com/athlete/magomed-tuchalov": {
+              "fetched_at": "2026-12-12T06:37:57.001110+00:00",
+              "url": "https://www.ufc.com/athlete/magomed-tuchalov"
+            },
+            "https://www.ufc.com/athlete/mahammadali-osmanli": {
+              "fetched_at": "2026-12-12T06:38:05.004241+00:00",
+              "url": "https://www.ufc.com/athlete/mahammadali-osmanli"
+            },
+            "https://www.ufc.com/athlete/mairon-santos-alves": {
+              "fetched_at": "2026-12-12T06:38:03.004804+00:00",
+              "url": "https://www.ufc.com/athlete/mairon-santos-alves"
+            },
+            "https://www.ufc.com/athlete/marco-tulio": {
+              "fetched_at": "2026-12-12T06:38:00.001240+00:00",
+              "url": "https://www.ufc.com/athlete/marco-tulio"
+            },
+            "https://www.ufc.com/athlete/mateusz-rebecki": {
+              "fetched_at": "2026-12-12T06:38:19.030203+00:00",
+              "url": "https://www.ufc.com/athlete/mateusz-rebecki"
+            },
+            "https://www.ufc.com/athlete/matthieu-letho-duclos": {
+              "fetched_at": "2026-12-12T06:38:08.006880+00:00",
+              "url": "https://www.ufc.com/athlete/matthieu-letho-duclos"
+            },
+            "https://www.ufc.com/athlete/modestino-rodrigues": {
+              "fetched_at": "2026-12-12T06:38:07.018124+00:00",
+              "url": "https://www.ufc.com/athlete/modestino-rodrigues"
+            },
+            "https://www.ufc.com/athlete/pavel-andrusca": {
+              "fetched_at": "2026-12-12T06:38:11.996879+00:00",
+              "url": "https://www.ufc.com/athlete/pavel-andrusca"
+            },
+            "https://www.ufc.com/athlete/robert-bryczek": {
+              "fetched_at": "2026-12-12T06:38:09.000814+00:00",
+              "url": "https://www.ufc.com/athlete/robert-bryczek"
+            },
+            "https://www.ufc.com/athlete/roman-kopylov": {
+              "fetched_at": "2026-12-12T06:38:11.007919+00:00",
+              "url": "https://www.ufc.com/athlete/roman-kopylov"
+            },
+            "https://www.ufc.com/athlete/uran-satybaldiev": {
+              "fetched_at": "2026-12-12T06:38:13.001024+00:00",
+              "url": "https://www.ufc.com/athlete/uran-satybaldiev"
+            },
+            "https://www.ufc.com/athlete/yaroslav-amosov": {
+              "fetched_at": "2026-12-12T06:38:16.072129+00:00",
+              "url": "https://www.ufc.com/athlete/yaroslav-amosov"
+            }
+          },
+          "results_evidence": {
+            "fetched_at": "2026-12-12T06:37:15.014302+00:00",
+            "sha256": "b9b56a9618241715e35b98f87eac4b96ba0e3b71d470cfb3df6c02d1d6558732",
+            "status": 200,
+            "url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
+          },
+          "unchanged_fighters": [
+            "1338e2c7480bdf9e",
+            "294aa73dbf37d281",
+            "9d83f6da776ff7d6",
+            "cd13728ae1151f46",
+            "ufc-93502"
+          ],
+          "upstream_incorporation": "unverified; a fresh response or unchanged statistics does not prove event incorporation"
+        },
         "initial": {
           "checked_at": "2026-12-09T00:11:06.134148+00:00",
           "profiles": {
@@ -1322,8 +1453,8 @@
         "https://www.ufc.com/athlete/yaroslav-amosov"
       ],
       "results_evidence": {
-        "fetched_at": "2026-12-11T06:40:11.184773+00:00",
-        "sha256": "458d7140f88e3c7fe8caa1facc3babe20961bd7cce514f81e89d1ef4709b0651",
+        "fetched_at": "2026-12-12T06:37:15.014302+00:00",
+        "sha256": "b9b56a9618241715e35b98f87eac4b96ba0e3b71d470cfb3df6c02d1d6558732",
         "status": 200,
         "url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
       },
@@ -3397,7 +3528,7 @@
       "url": "https://www.ufc.com/event/ufc-fight-night-october-31-2026"
     }
   },
-  "generation": "c42e2cea309023b8d5f08a9410f450ea405295285cad421f2967e0e9522c19b0",
+  "generation": "1b36919640f2829521a665dd16832e2148c628e4006dfe6b1de3b0873cc1d7e7",
   "schema_version": 1,
   "tracking_since": "2026-10-28T22:09:31.582630+00:00"
 }
