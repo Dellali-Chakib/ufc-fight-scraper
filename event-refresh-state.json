@@ -1,9 +1,9 @@
 {
   "dataset_hashes": {
-    "output.csv": "a514da4e61b93079ebd5ed41393edf3f7d764b4d3d01af9194f3e1d6496dda4a",
-    "ufc_fighters.db": "917c50315f6fe6b96fd6c9ed40b6fd31a95abaef8cc12d2fe6d3aea86d023cef"
+    "output.csv": "cf34a4e36f8992315d198d3d96c64be8ef7cac361b8673d2023ce8421c2d8d65",
+    "ufc_fighters.db": "bc27b0bd37c15f9e7d409c8a94a15b4653db16a99fa4dafe2c50d9abf70c9bda"
   },
-  "discovered_through": "2026-12-12T06:37:13.617654+00:00",
+  "discovered_through": "2026-12-14T04:27:56.848992+00:00",
   "events": {
     "https://www.ufc.com/event/ufc-334": {
       "bouts": [
@@ -718,6 +718,456 @@
       "status": "complete",
       "title": "Polymarket UFC 334",
       "url": "https://www.ufc.com/event/ufc-334"
+    },
+    "https://www.ufc.com/event/ufc-335": {
+      "bouts": [
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/charles-oliveira",
+            "https://www.ufc.com/athlete/diego-lopes"
+          ],
+          "id": "13207",
+          "outcomes": [
+            "loss",
+            "win"
+          ],
+          "status": "complete"
+        },
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/alex-pereira",
+            "https://www.ufc.com/athlete/sergei-pavlovich"
+          ],
+          "id": "13208",
+          "outcomes": [
+            "win",
+            "loss"
+          ],
+          "status": "complete"
+        },
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/brandon-moreno",
+            "https://www.ufc.com/athlete/charles-johnson"
+          ],
+          "id": "13219",
+          "outcomes": [
+            "win",
+            "loss"
+          ],
+          "status": "complete"
+        },
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/king-green",
+            "https://www.ufc.com/athlete/jared-gordon"
+          ],
+          "id": "13311",
+          "outcomes": [
+            "loss",
+            "win"
+          ],
+          "status": "complete"
+        },
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/damian-pinas",
+            "https://www.ufc.com/athlete/christopher-ewert"
+          ],
+          "id": "13308",
+          "outcomes": [
+            "win",
+            "loss"
+          ],
+          "status": "complete"
+        },
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/kyler-phillips",
+            "https://www.ufc.com/athlete/ethyn-ewing"
+          ],
+          "id": "13269",
+          "outcomes": [
+            "loss",
+            "win"
+          ],
+          "status": "complete"
+        },
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/chase-hooper",
+            "https://www.ufc.com/athlete/chris-padilla"
+          ],
+          "id": "13305",
+          "outcomes": [
+            "no contest",
+            "no contest"
+          ],
+          "status": "complete"
+        },
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/chris-gutierrez",
+            "https://www.ufc.com/athlete/cody-haddon"
+          ],
+          "id": "13306",
+          "outcomes": [
+            "loss",
+            "win"
+          ],
+          "status": "complete"
+        },
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/quentin-pasley",
+            "https://www.ufc.com/athlete/junior-tafa"
+          ],
+          "id": "13223",
+          "outcomes": [
+            "loss",
+            "win"
+          ],
+          "status": "complete"
+        },
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/jacqueline-cavalcanti",
+            "https://www.ufc.com/athlete/michelle-montague"
+          ],
+          "id": "13288",
+          "outcomes": [
+            "loss",
+            "win"
+          ],
+          "status": "complete"
+        },
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/malcolm-wellmaker",
+            "https://www.ufc.com/athlete/john-yannis"
+          ],
+          "id": "13309",
+          "outcomes": [
+            "loss",
+            "win"
+          ],
+          "status": "complete"
+        },
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/angela-hill",
+            "https://www.ufc.com/athlete/shanelle-dyer"
+          ],
+          "id": "13310",
+          "outcomes": [
+            "win",
+            "loss"
+          ],
+          "status": "complete"
+        },
+        {
+          "athletes": [
+            "https://www.ufc.com/athlete/roque-conceicao",
+            "https://www.ufc.com/athlete/nilson-rojas"
+          ],
+          "id": "13289",
+          "outcomes": [
+            "win",
+            "loss"
+          ],
+          "status": "complete"
+        }
+      ],
+      "checks": {
+        "initial": {
+          "checked_at": "2026-12-14T04:29:50.100714+00:00",
+          "profiles": {
+            "https://www.ufc.com/athlete/alex-pereira": {
+              "fetched_at": "2026-12-14T04:28:01.265779+00:00",
+              "url": "https://www.ufc.com/athlete/alex-pereira"
+            },
+            "https://www.ufc.com/athlete/angela-hill": {
+              "fetched_at": "2026-12-14T04:28:04.312211+00:00",
+              "url": "https://www.ufc.com/athlete/angela-hill"
+            },
+            "https://www.ufc.com/athlete/brandon-moreno": {
+              "fetched_at": "2026-12-14T04:28:00.333966+00:00",
+              "url": "https://www.ufc.com/athlete/brandon-moreno"
+            },
+            "https://www.ufc.com/athlete/charles-johnson": {
+              "fetched_at": "2026-12-14T04:27:59.268577+00:00",
+              "url": "https://www.ufc.com/athlete/charles-johnson"
+            },
+            "https://www.ufc.com/athlete/charles-oliveira": {
+              "fetched_at": "2026-12-14T04:28:17.249656+00:00",
+              "url": "https://www.ufc.com/athlete/charles-oliveira"
+            },
+            "https://www.ufc.com/athlete/chase-hooper": {
+              "fetched_at": "2026-12-14T04:28:30.270278+00:00",
+              "url": "https://www.ufc.com/athlete/chase-hooper"
+            },
+            "https://www.ufc.com/athlete/chris-gutierrez": {
+              "fetched_at": "2026-12-14T04:28:38.295055+00:00",
+              "url": "https://www.ufc.com/athlete/chris-gutierrez"
+            },
+            "https://www.ufc.com/athlete/chris-padilla": {
+              "fetched_at": "2026-12-14T04:28:41.318226+00:00",
+              "url": "https://www.ufc.com/athlete/chris-padilla"
+            },
+            "https://www.ufc.com/athlete/christopher-ewert": {
+              "fetched_at": "2026-12-14T04:28:52.288666+00:00",
+              "url": "https://www.ufc.com/athlete/christopher-ewert"
+            },
+            "https://www.ufc.com/athlete/cody-haddon": {
+              "fetched_at": "2026-12-14T04:28:53.284732+00:00",
+              "url": "https://www.ufc.com/athlete/cody-haddon"
+            },
+            "https://www.ufc.com/athlete/damian-pinas": {
+              "fetched_at": "2026-12-14T04:28:56.335907+00:00",
+              "url": "https://www.ufc.com/athlete/damian-pinas"
+            },
+            "https://www.ufc.com/athlete/diego-lopes": {
+              "fetched_at": "2026-12-14T04:29:00.289649+00:00",
+              "url": "https://www.ufc.com/athlete/diego-lopes"
+            },
+            "https://www.ufc.com/athlete/ethyn-ewing": {
+              "fetched_at": "2026-12-14T04:28:59.296014+00:00",
+              "url": "https://www.ufc.com/athlete/ethyn-ewing"
+            },
+            "https://www.ufc.com/athlete/jacqueline-cavalcanti": {
+              "fetched_at": "2026-12-14T04:29:01.347645+00:00",
+              "url": "https://www.ufc.com/athlete/jacqueline-cavalcanti"
+            },
+            "https://www.ufc.com/athlete/jared-gordon": {
+              "fetched_at": "2026-12-14T04:29:05.315224+00:00",
+              "url": "https://www.ufc.com/athlete/jared-gordon"
+            },
+            "https://www.ufc.com/athlete/john-yannis": {
+              "fetched_at": "2026-12-14T04:29:10.365469+00:00",
+              "url": "https://www.ufc.com/athlete/john-yannis"
+            },
+            "https://www.ufc.com/athlete/junior-tafa": {
+              "fetched_at": "2026-12-14T04:29:06.349708+00:00",
+              "url": "https://www.ufc.com/athlete/junior-tafa"
+            },
+            "https://www.ufc.com/athlete/king-green": {
+              "fetched_at": "2026-12-14T04:29:17.307712+00:00",
+              "url": "https://www.ufc.com/athlete/king-green"
+            },
+            "https://www.ufc.com/athlete/kyler-phillips": {
+              "fetched_at": "2026-12-14T04:29:20.318639+00:00",
+              "url": "https://www.ufc.com/athlete/kyler-phillips"
+            },
+            "https://www.ufc.com/athlete/malcolm-wellmaker": {
+              "fetched_at": "2026-12-14T04:29:34.363800+00:00",
+              "url": "https://www.ufc.com/athlete/malcolm-wellmaker"
+            },
+            "https://www.ufc.com/athlete/michelle-montague": {
+              "fetched_at": "2026-12-14T04:29:31.349805+00:00",
+              "url": "https://www.ufc.com/athlete/michelle-montague"
+            },
+            "https://www.ufc.com/athlete/nilson-rojas": {
+              "fetched_at": "2026-12-14T04:29:33.318590+00:00",
+              "url": "https://www.ufc.com/athlete/nilson-rojas"
+            },
+            "https://www.ufc.com/athlete/quentin-pasley": {
+              "fetched_at": "2026-12-14T04:29:41.361269+00:00",
+              "url": "https://www.ufc.com/athlete/quentin-pasley"
+            },
+            "https://www.ufc.com/athlete/roque-conceicao": {
+              "fetched_at": "2026-12-14T04:29:35.364157+00:00",
+              "url": "https://www.ufc.com/athlete/roque-conceicao"
+            },
+            "https://www.ufc.com/athlete/sergei-pavlovich": {
+              "fetched_at": "2026-12-14T04:29:36.345651+00:00",
+              "url": "https://www.ufc.com/athlete/sergei-pavlovich"
+            },
+            "https://www.ufc.com/athlete/shanelle-dyer": {
+              "fetched_at": "2026-12-14T04:29:43.344276+00:00",
+              "url": "https://www.ufc.com/athlete/shanelle-dyer"
+            }
+          },
+          "results_evidence": {
+            "fetched_at": "2026-12-14T04:27:58.252368+00:00",
+            "sha256": "b3bf72d7ff87d5854fe189c799c108fabcccbaaee2255ef6bb560f8b4915fcb1",
+            "status": 200,
+            "url": "https://www.ufc.com/event/ufc-335"
+          },
+          "unchanged_fighters": [],
+          "upstream_incorporation": "unverified; a fresh response or unchanged statistics does not prove event incorporation"
+        }
+      },
+      "id": "https://www.ufc.com/event/ufc-335",
+      "participant_identities": {
+        "https://www.ufc.com/athlete/alex-pereira": {
+          "canonical_url": "https://www.ufc.com/athlete/alex-pereira",
+          "fighter_id": "e5549c82bfb5582d",
+          "source_id": "113563"
+        },
+        "https://www.ufc.com/athlete/angela-hill": {
+          "canonical_url": "https://www.ufc.com/athlete/angela-hill",
+          "fighter_id": "f0feeb2192937424",
+          "source_id": "28200"
+        },
+        "https://www.ufc.com/athlete/brandon-moreno": {
+          "canonical_url": "https://www.ufc.com/athlete/brandon-moreno",
+          "fighter_id": "792be9a24df82ed6",
+          "source_id": "28470"
+        },
+        "https://www.ufc.com/athlete/charles-johnson": {
+          "canonical_url": "https://www.ufc.com/athlete/charles-johnson",
+          "fighter_id": "814e5233e2acf2ee",
+          "source_id": "118303"
+        },
+        "https://www.ufc.com/athlete/charles-oliveira": {
+          "canonical_url": "https://www.ufc.com/athlete/charles-oliveira",
+          "fighter_id": "07225ba28ae309b6",
+          "source_id": "27468"
+        },
+        "https://www.ufc.com/athlete/chase-hooper": {
+          "canonical_url": "https://www.ufc.com/athlete/chase-hooper",
+          "fighter_id": "971246648e162f0d",
+          "source_id": "28776"
+        },
+        "https://www.ufc.com/athlete/chris-gutierrez": {
+          "canonical_url": "https://www.ufc.com/athlete/chris-gutierrez",
+          "fighter_id": "45f0cc9d18f35137",
+          "source_id": "90658"
+        },
+        "https://www.ufc.com/athlete/chris-padilla": {
+          "canonical_url": "https://www.ufc.com/athlete/chris-padilla",
+          "fighter_id": "06626b6287e1ae1e",
+          "source_id": "138600"
+        },
+        "https://www.ufc.com/athlete/christopher-ewert": {
+          "canonical_url": "https://www.ufc.com/athlete/christopher-ewert",
+          "fighter_id": "ufc-149023",
+          "source_id": "149023"
+        },
+        "https://www.ufc.com/athlete/cody-haddon": {
+          "canonical_url": "https://www.ufc.com/athlete/cody-haddon",
+          "fighter_id": "ufc-141734",
+          "source_id": "141734"
+        },
+        "https://www.ufc.com/athlete/damian-pinas": {
+          "canonical_url": "https://www.ufc.com/athlete/damian-pinas",
+          "fighter_id": "ufc-151332",
+          "source_id": "151332"
+        },
+        "https://www.ufc.com/athlete/diego-lopes": {
+          "canonical_url": "https://www.ufc.com/athlete/diego-lopes",
+          "fighter_id": "f166e93d04a8c274",
+          "source_id": "113286"
+        },
+        "https://www.ufc.com/athlete/ethyn-ewing": {
+          "canonical_url": "https://www.ufc.com/athlete/ethyn-ewing",
+          "fighter_id": "ufc-152613",
+          "source_id": "152613"
+        },
+        "https://www.ufc.com/athlete/jacqueline-cavalcanti": {
+          "canonical_url": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
+          "fighter_id": "e3964ece586e0635",
+          "source_id": "130921"
+        },
+        "https://www.ufc.com/athlete/jared-gordon": {
+          "canonical_url": "https://www.ufc.com/athlete/jared-gordon",
+          "fighter_id": "7026eca45f65377b",
+          "source_id": "28528"
+        },
+        "https://www.ufc.com/athlete/john-yannis": {
+          "canonical_url": "https://www.ufc.com/athlete/john-yannis",
+          "fighter_id": "ufc-149875",
+          "source_id": "149875"
+        },
+        "https://www.ufc.com/athlete/junior-tafa": {
+          "canonical_url": "https://www.ufc.com/athlete/junior-tafa",
+          "fighter_id": "c15fa95b9a12fde4",
+          "source_id": "110926"
+        },
+        "https://www.ufc.com/athlete/king-green": {
+          "canonical_url": "https://www.ufc.com/athlete/king-green",
+          "fighter_id": "887961364be5ceb3",
+          "source_id": "27725"
+        },
+        "https://www.ufc.com/athlete/kyler-phillips": {
+          "canonical_url": "https://www.ufc.com/athlete/kyler-phillips",
+          "fighter_id": "60425d07ef4b91a7",
+          "source_id": "28581"
+        },
+        "https://www.ufc.com/athlete/malcolm-wellmaker": {
+          "canonical_url": "https://www.ufc.com/athlete/malcolm-wellmaker",
+          "fighter_id": "2e45d08b3f2f02c8",
+          "source_id": "146079"
+        },
+        "https://www.ufc.com/athlete/michelle-montague": {
+          "canonical_url": "https://www.ufc.com/athlete/michelle-montague",
+          "fighter_id": "ufc-149673",
+          "source_id": "149673"
+        },
+        "https://www.ufc.com/athlete/nilson-rojas": {
+          "canonical_url": "https://www.ufc.com/athlete/nilson-rojas",
+          "fighter_id": "ufc-159172",
+          "source_id": "159172"
+        },
+        "https://www.ufc.com/athlete/quentin-pasley": {
+          "canonical_url": "https://www.ufc.com/athlete/quentin-pasley",
+          "fighter_id": "ufc-159957",
+          "source_id": "159957"
+        },
+        "https://www.ufc.com/athlete/roque-conceicao": {
+          "canonical_url": "https://www.ufc.com/athlete/roque-conceicao",
+          "fighter_id": "ufc-160908",
+          "source_id": "160908"
+        },
+        "https://www.ufc.com/athlete/sergei-pavlovich": {
+          "canonical_url": "https://www.ufc.com/athlete/sergei-pavlovich",
+          "fighter_id": "f14cf73e51b29254",
+          "source_id": "89811"
+        },
+        "https://www.ufc.com/athlete/shanelle-dyer": {
+          "canonical_url": "https://www.ufc.com/athlete/shanelle-dyer",
+          "fighter_id": "ufc-150858",
+          "source_id": "150858"
+        }
+      },
+      "participants": [
+        "https://www.ufc.com/athlete/alex-pereira",
+        "https://www.ufc.com/athlete/angela-hill",
+        "https://www.ufc.com/athlete/brandon-moreno",
+        "https://www.ufc.com/athlete/charles-johnson",
+        "https://www.ufc.com/athlete/charles-oliveira",
+        "https://www.ufc.com/athlete/chase-hooper",
+        "https://www.ufc.com/athlete/chris-gutierrez",
+        "https://www.ufc.com/athlete/chris-padilla",
+        "https://www.ufc.com/athlete/christopher-ewert",
+        "https://www.ufc.com/athlete/cody-haddon",
+        "https://www.ufc.com/athlete/damian-pinas",
+        "https://www.ufc.com/athlete/diego-lopes",
+        "https://www.ufc.com/athlete/ethyn-ewing",
+        "https://www.ufc.com/athlete/jacqueline-cavalcanti",
+        "https://www.ufc.com/athlete/jared-gordon",
+        "https://www.ufc.com/athlete/john-yannis",
+        "https://www.ufc.com/athlete/junior-tafa",
+        "https://www.ufc.com/athlete/king-green",
+        "https://www.ufc.com/athlete/kyler-phillips",
+        "https://www.ufc.com/athlete/malcolm-wellmaker",
+        "https://www.ufc.com/athlete/michelle-montague",
+        "https://www.ufc.com/athlete/nilson-rojas",
+        "https://www.ufc.com/athlete/quentin-pasley",
+        "https://www.ufc.com/athlete/roque-conceicao",
+        "https://www.ufc.com/athlete/sergei-pavlovich",
+        "https://www.ufc.com/athlete/shanelle-dyer"
+      ],
+      "results_evidence": {
+        "fetched_at": "2026-12-14T04:27:58.252368+00:00",
+        "sha256": "b3bf72d7ff87d5854fe189c799c108fabcccbaaee2255ef6bb560f8b4915fcb1",
+        "status": 200,
+        "url": "https://www.ufc.com/event/ufc-335"
+      },
+      "starts_at": "2026-12-13T02:00:00+00:00",
+      "status": "complete",
+      "title": "UFC 335",
+      "url": "https://www.ufc.com/event/ufc-335"
     },
     "https://www.ufc.com/event/ufc-fight-night-december-05-2026": {
       "bouts": [
@@ -3528,7 +3978,7 @@
       "url": "https://www.ufc.com/event/ufc-fight-night-october-31-2026"
     }
   },
-  "generation": "1b36919640f2829521a665dd16832e2148c628e4006dfe6b1de3b0873cc1d7e7",
+  "generation": "859fd2de68b58c765f7cc4403fad8031a04ea00d4e3ae44cce42a69545c3f21d",
   "schema_version": 1,
   "tracking_since": "2026-10-28T22:09:31.582630+00:00"
 }
