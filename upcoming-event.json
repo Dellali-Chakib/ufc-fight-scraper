@@ -1,94 +1,110 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-13T04:55:52.735679+00:00",
+  "fetchedAt": "2026-12-15T14:28:05.489850+00:00",
   "event": {
-    "name": "UFC 335",
-    "headline": "Charles Oliveira vs Diego Lopes",
-    "venue": "T-Mobile Arena, Las Vegas United States",
-    "url": "https://www.ufc.com/event/ufc-335",
+    "name": "UFC Fight Night",
+    "headline": "Yair Rodriguez vs Steve Garcia",
+    "venue": "American Airlines Center, Dallas United States",
+    "url": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
     "sections": [
       {
         "id": "main-card",
         "name": "Main Card",
-        "startsAt": "2026-12-13T02:00:00+00:00",
+        "startsAt": "2027-01-17T01:00:00+00:00",
         "bouts": [
           {
-            "id": "13207",
+            "id": "13266",
+            "division": "Featherweight Bout",
+            "fighters": [
+              {
+                "name": "Yair Rodriguez",
+                "url": "https://www.ufc.com/athlete/yair-rodriguez",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-04/RODRIGUEZ_YAIR_L_04-12.png?itok=JqQb9kBd"
+              },
+              {
+                "name": "Steve Garcia",
+                "url": "https://www.ufc.com/athlete/steve-garcia",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/GARCIA_STEVE_R_06-14.png?itok=6FhRuQJa"
+              }
+            ]
+          },
+          {
+            "id": "13267",
+            "division": "Welterweight Bout",
+            "fighters": [
+              {
+                "name": "Daniel Rodriguez",
+                "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-10/RODRIGUEZ_DANIEL_L_10-12.png?itok=Rs-3pge1"
+              },
+              {
+                "name": "Roberto Soldić",
+                "url": "https://www.ufc.com/athlete/roberto-soldic",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/SOLDIC_ROBERTO_L_10-03.png?itok=zMMnGKXc"
+              }
+            ]
+          },
+          {
+            "id": "13276",
+            "division": "Welterweight Bout",
+            "fighters": [
+              {
+                "name": "Geoff Neal",
+                "url": "https://www.ufc.com/athlete/geoff-neal",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-02/NEAL_GEOFF_L_02-21.png?itok=897uHteu"
+              },
+              {
+                "name": "Chris Curtis",
+                "url": "https://www.ufc.com/athlete/chris-curtis",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/CURTIS_CHRIS_R_07-12.png?itok=pig__BmJ"
+              }
+            ]
+          },
+          {
+            "id": "13268",
+            "division": "Welterweight Bout",
+            "fighters": [
+              {
+                "name": "Chidi Njokuani",
+                "url": "https://www.ufc.com/athlete/chidi-njokuani",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/NJOKUANI_CHIDI_L_08-15.png?itok=gkjvf1XA"
+              },
+              {
+                "name": "Ignacio Bahamondes",
+                "url": "https://www.ufc.com/athlete/ignacio-bahamondes",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-06/BAHAMONDES_IGNACIO_R_06-21.png?itok=esmpCFCf"
+              }
+            ]
+          },
+          {
+            "id": "13281",
             "division": "Lightweight Bout",
             "fighters": [
               {
-                "name": "Charles Oliveira",
-                "url": "https://www.ufc.com/athlete/charles-oliveira",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/OLIVEIRA_CHARLES_L_BELT_12-12.png?itok=CspbRiYu"
+                "name": "Diego Ferreira",
+                "url": "https://www.ufc.com/athlete/diego-ferreira",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/FERREIRA_DIEGO_L_08-08.png?itok=VaC_3lFI"
               },
               {
-                "name": "Diego Lopes",
-                "url": "https://www.ufc.com/athlete/diego-lopes",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/LOPES_DIEGO_R_12-12.png?itok=gUVbOryK"
+                "name": "MarQuel Mederos",
+                "url": "https://www.ufc.com/athlete/marquel-mederos",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/MEDEROS_MARQUEL_R_04-11.png?itok=HESMG1Zj"
               }
             ]
           },
           {
-            "id": "13208",
-            "division": "Heavyweight Bout",
+            "id": "13282",
+            "division": "Lightweight Bout",
             "fighters": [
               {
-                "name": "Alex Pereira",
-                "url": "https://www.ufc.com/athlete/alex-pereira",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/PEREIRA_ALEX_L.png?itok=40KEyjeK"
+                "name": "Magomed Zaynukov",
+                "url": "https://www.ufc.com/athlete/magomed-zaynukov",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/ZAYNUKOV_MAGOMED_L_07-25.png?itok=jpaCrWn8"
               },
               {
-                "name": "Sergei Pavlovich",
-                "url": "https://www.ufc.com/athlete/sergei-pavlovich",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PAVLOVICH_SERGEI_R_12-12.png?itok=csuu45ih"
-              }
-            ]
-          },
-          {
-            "id": "13219",
-            "division": "Flyweight Bout",
-            "fighters": [
-              {
-                "name": "Brandon Moreno",
-                "url": "https://www.ufc.com/athlete/brandon-moreno",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/MORENO_BRANDON_L_12-12.png?itok=swGzhYGs"
-              },
-              {
-                "name": "Charles Johnson",
-                "url": "https://www.ufc.com/athlete/charles-johnson",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/JOHNSON_CHARLES_R_12-12.png?itok=g_RUmUBI"
-              }
-            ]
-          },
-          {
-            "id": "13311",
-            "division": "Catchweight Bout",
-            "fighters": [
-              {
-                "name": "King Green",
-                "url": "https://www.ufc.com/athlete/king-green",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/GREEN_KING_L_12-12.png?itok=-3gsKg4C"
-              },
-              {
-                "name": "Jared Gordon",
-                "url": "https://www.ufc.com/athlete/jared-gordon",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/GORDON_JARED_R_12-12.png?itok=tkPzvclL"
-              }
-            ]
-          },
-          {
-            "id": "13308",
-            "division": "Light Heavyweight Bout",
-            "fighters": [
-              {
-                "name": "Damian Pinas",
-                "url": "https://www.ufc.com/athlete/damian-pinas",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PINAS_DAMIAN_L_12-12.png?itok=9yDxLCd1"
-              },
-              {
-                "name": "Chris Ewert",
-                "url": "https://www.ufc.com/athlete/christopher-ewert",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/EWERT_CHRIS_R_12-12.png?itok=X_J0R1Nn"
+                "name": "Piero Guaylupo",
+                "url": "https://www.ufc.com/athlete/piero-guaylupo",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/GUAYLUPO_PIERO_R_09-22.png?itok=mlxhvkCZ"
               }
             ]
           }
@@ -97,69 +113,117 @@
       {
         "id": "prelims-card",
         "name": "Prelims",
-        "startsAt": "2026-12-13T00:00:00+00:00",
+        "startsAt": "2027-01-16T22:00:00+00:00",
         "bouts": [
           {
-            "id": "13269",
+            "id": "13277",
+            "division": "Heavyweight Bout",
+            "fighters": [
+              {
+                "name": "Ryan Spann",
+                "url": "https://www.ufc.com/athlete/ryan-spann",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-07/SPANN_RYAN_L_07-19.png?itok=MFNmAqFo"
+              },
+              {
+                "name": "Louie Sutherland",
+                "url": "https://www.ufc.com/athlete/louie-sutherland",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/SUTHERLAND_LOUIE_R_05-02.png?itok=2WrWN3D0"
+              }
+            ]
+          },
+          {
+            "id": "13278",
+            "division": "Heavyweight Bout",
+            "fighters": [
+              {
+                "name": "Kennedy Nzechukwu",
+                "url": "https://www.ufc.com/athlete/kennedy-nzechukwu",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/NZECHUKWU_KENNEDY_L_08-22.png?itok=SlzyDcmM"
+              },
+              {
+                "name": "Elisha Ellison",
+                "url": "https://www.ufc.com/athlete/elisha-ellison",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/ELLISON_ELISHA_R_07-11.png?itok=RZifvGjl"
+              }
+            ]
+          },
+          {
+            "id": "13279",
+            "division": "Middleweight Bout",
+            "fighters": [
+              {
+                "name": "Gilbert Urbina",
+                "url": "https://www.ufc.com/athlete/gilbert-urbina",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-02/URBINA_GILBERT_L_02-03.png?itok=ObjLiUvE"
+              },
+              {
+                "name": "Robert Valentin",
+                "url": "https://www.ufc.com/athlete/robert-valentin-frey",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/VALENTIN_ROBERT_R_08-01.png?itok=-0xSNlnc"
+              }
+            ]
+          },
+          {
+            "id": "13280",
+            "division": "Flyweight Bout",
+            "fighters": [
+              {
+                "name": "Alden Coria",
+                "url": "https://www.ufc.com/athlete/alden-coria",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/CORIA_ALDEN_L_07-18.png?itok=THZEMzKS"
+              },
+              {
+                "name": "Michael Aljarouj",
+                "url": "https://www.ufc.com/athlete/michael-aljarouj",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/ALJAROUJ_MICHAEL_L_09-05.png?itok=6eoA2RZH"
+              }
+            ]
+          },
+          {
+            "id": "13283",
             "division": "Bantamweight Bout",
             "fighters": [
               {
-                "name": "Kyler Phillips",
-                "url": "https://www.ufc.com/athlete/kyler-phillips",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PHILLIPS_KYLER_L_12-12.png?itok=8evdmdCe"
+                "name": "John Garza",
+                "url": "https://www.ufc.com/athlete/john-garza",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/GARZA_JOHN_R_07-11.png?itok=p4OW6xw7"
               },
               {
-                "name": "Ethyn Ewing",
-                "url": "https://www.ufc.com/athlete/ethyn-ewing",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/EWING_ETHYN_R_12-12.png?itok=7iZO8NRS"
+                "name": "Toshiomi Kazama",
+                "url": "https://www.ufc.com/athlete/toshiomi-kazama",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-08/KAZAMA_TOSHIOMI_R_08-09.png?itok=G6ZMRsuc"
               }
             ]
           },
           {
-            "id": "13305",
-            "division": "Lightweight Bout",
+            "id": "13284",
+            "division": "Heavyweight Bout",
             "fighters": [
               {
-                "name": "Chase Hooper",
-                "url": "https://www.ufc.com/athlete/chase-hooper",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/HOOPER_CHASE_L_12-12.png?itok=KwT9rR-s"
+                "name": "Steven Asplund",
+                "url": "https://www.ufc.com/athlete/steven-asplund",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/ASPLUND_STEVE_L_08-08.png?itok=zYc1_Vel"
               },
               {
-                "name": "Chris Padilla",
-                "url": "https://www.ufc.com/athlete/chris-padilla",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PADILLA_CHRIS_R_12-12.png?itok=Zpfst7iz"
+                "name": "Gokhan Saricam",
+                "url": "https://www.ufc.com/athlete/gokhan-saricam",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/SARICAM_GOKHAN_R_04-18.png?itok=RhmHWB1T"
               }
             ]
           },
           {
-            "id": "13306",
-            "division": "Bantamweight Bout",
+            "id": "13285",
+            "division": "Women's Strawweight Bout",
             "fighters": [
               {
-                "name": "Chris Gutierrez",
-                "url": "https://www.ufc.com/athlete/chris-gutierrez",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/GUTIERREZ_CHRIS_L_12-12.png?itok=Hmyd4T0v"
+                "name": "Sam Hughes",
+                "url": "https://www.ufc.com/athlete/sam-hughes",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-02/HUGHES_SAM_L_02-24.png?itok=VnUkusBq"
               },
               {
-                "name": "Cody Haddon",
-                "url": "https://www.ufc.com/athlete/cody-haddon",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/HADDON_CODY_R_12-12.png?itok=Th7kWtdq"
-              }
-            ]
-          },
-          {
-            "id": "13223",
-            "division": "Catchweight Bout",
-            "fighters": [
-              {
-                "name": "Quentin Pasley",
-                "url": "https://www.ufc.com/athlete/quentin-pasley",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/PASLEY_QUENTIN_L_12-12.png?itok=_e5pUJod"
-              },
-              {
-                "name": "Junior Tafa",
-                "url": "https://www.ufc.com/athlete/junior-tafa",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/TAFA_JUNIOR_R_12-12.png?itok=f93UEm5Q"
+                "name": "Karolina Kowalkiewicz",
+                "url": "https://www.ufc.com/athlete/karolina-kowalkiewicz",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/KOWALKIEWICZ_KAROLINA_R_10-11.png?itok=xJ2tlBc5"
               }
             ]
           }
@@ -168,75 +232,10 @@
       {
         "id": "early-prelims",
         "name": "Early Prelims",
-        "startsAt": "2026-12-12T22:00:00+00:00",
-        "bouts": [
-          {
-            "id": "13288",
-            "division": "Women's Bantamweight Bout",
-            "fighters": [
-              {
-                "name": "Jacqueline Cavalcanti",
-                "url": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/CAVALCANTI_JACQUELINE_L_12-12.png?itok=SYC3rrZC"
-              },
-              {
-                "name": "Michelle Montague",
-                "url": "https://www.ufc.com/athlete/michelle-montague",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/MONTAGUE_MICHELLE_R_04-25.png?itok=vhILTJM0"
-              }
-            ]
-          },
-          {
-            "id": "13309",
-            "division": "Featherweight Bout",
-            "fighters": [
-              {
-                "name": "Malcolm Wellmaker",
-                "url": "https://www.ufc.com/athlete/malcolm-wellmaker",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/WELLMAKER_MALCOM_L_12-12.png?itok=qSV7a2P1"
-              },
-              {
-                "name": "John Yannis",
-                "url": "https://www.ufc.com/athlete/john-yannis",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/YANNIS_JOHN_R_12-12.png?itok=y8C0i1mm"
-              }
-            ]
-          },
-          {
-            "id": "13310",
-            "division": "Women's Strawweight Bout",
-            "fighters": [
-              {
-                "name": "Angela Hill",
-                "url": "https://www.ufc.com/athlete/angela-hill",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/HILL_ANGELA_L_12-12.png?itok=FQe-OpZI"
-              },
-              {
-                "name": "Shanelle Dyer",
-                "url": "https://www.ufc.com/athlete/shanelle-dyer",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/DYER_SHANELLE_R_12-12.png?itok=tnvqX5Lc"
-              }
-            ]
-          },
-          {
-            "id": "13289",
-            "division": "Flyweight Bout",
-            "fighters": [
-              {
-                "name": "Roque Conceição",
-                "url": "https://www.ufc.com/athlete/roque-conceicao",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/CONCEICAO_ROQUE_L_12-12.png?itok=d3B3JyDa"
-              },
-              {
-                "name": "Nilson Rojas",
-                "url": "https://www.ufc.com/athlete/nilson-rojas",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-12/ROJAS_NILSON_R_12-12.png?itok=LPX8C6K0"
-              }
-            ]
-          }
-        ]
+        "startsAt": null,
+        "bouts": []
       }
     ],
-    "endsBy": "2026-12-13T10:00:00+00:00"
+    "endsBy": "2027-01-17T09:00:00+00:00"
   }
 }
