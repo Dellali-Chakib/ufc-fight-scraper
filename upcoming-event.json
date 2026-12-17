@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-17T06:39:38.057095+00:00",
+  "fetchedAt": "2026-12-17T13:48:49.092549+00:00",
   "event": {
     "name": "UFC Fight Night",
     "headline": "Yair Rodriguez vs Steve Garcia",
@@ -14,7 +14,7 @@
         "bouts": [
           {
             "id": "13266",
-            "division": "Poids plume",
+            "division": "Featherweight Bout",
             "fighters": [
               {
                 "name": "Yair Rodriguez",
@@ -30,7 +30,7 @@
           },
           {
             "id": "13267",
-            "division": "Poids mi-moyens",
+            "division": "Welterweight Bout",
             "fighters": [
               {
                 "name": "Daniel Rodriguez",
@@ -46,11 +46,11 @@
           },
           {
             "id": "13268",
-            "division": "Poids mi-moyens",
+            "division": "Welterweight Bout",
             "fighters": [
               {
                 "name": "Chidi Njokuani",
-                "url": "https://www.ufc.com/athlete/bruno-korea-0",
+                "url": "https://www.ufc.com/athlete/chidi-njokuani",
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/NJOKUANI_CHIDI_L_08-15.png?itok=gkjvf1XA"
               },
               {
@@ -62,7 +62,7 @@
           },
           {
             "id": "13276",
-            "division": "Poids mi-moyens",
+            "division": "Welterweight Bout",
             "fighters": [
               {
                 "name": "Geoff Neal",
@@ -78,7 +78,7 @@
           },
           {
             "id": "13281",
-            "division": "Poids légers",
+            "division": "Lightweight Bout",
             "fighters": [
               {
                 "name": "Diego Ferreira",
@@ -94,7 +94,7 @@
           },
           {
             "id": "13282",
-            "division": "Poids légers",
+            "division": "Lightweight Bout",
             "fighters": [
               {
                 "name": "Magomed Zaynukov",
@@ -117,7 +117,7 @@
         "bouts": [
           {
             "id": "13284",
-            "division": "Poids lourds",
+            "division": "Heavyweight Bout",
             "fighters": [
               {
                 "name": "Steven Asplund",
@@ -132,24 +132,8 @@
             ]
           },
           {
-            "id": "13279",
-            "division": "Poids moyens",
-            "fighters": [
-              {
-                "name": "Gilbert Urbina",
-                "url": "https://www.ufc.com/athlete/kiruhato-uruhina",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-02/URBINA_GILBERT_L_02-03.png?itok=ObjLiUvE"
-              },
-              {
-                "name": "Robert Valentin",
-                "url": "https://www.ufc.com/athlete/robert-valentin-frey",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/VALENTIN_ROBERT_R_08-01.png?itok=-0xSNlnc"
-              }
-            ]
-          },
-          {
             "id": "13277",
-            "division": "Poids lourds",
+            "division": "Heavyweight Bout",
             "fighters": [
               {
                 "name": "Ryan Spann",
@@ -165,7 +149,7 @@
           },
           {
             "id": "13280",
-            "division": "Poids mouche",
+            "division": "Flyweight Bout",
             "fighters": [
               {
                 "name": "Alden Coria",
@@ -181,7 +165,7 @@
           },
           {
             "id": "13278",
-            "division": "Poids lourds",
+            "division": "Heavyweight Bout",
             "fighters": [
               {
                 "name": "Kennedy Nzechukwu",
@@ -196,24 +180,8 @@
             ]
           },
           {
-            "id": "13285",
-            "division": "Poids paille féminins",
-            "fighters": [
-              {
-                "name": "Sam Hughes",
-                "url": "https://www.ufc.com/athlete/samu-hiyusu",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-02/HUGHES_SAM_L_02-24.png?itok=VnUkusBq"
-              },
-              {
-                "name": "Karolina Kowalkiewicz",
-                "url": "https://www.ufc.com/athlete/karolina-kowalkiewicz",
-                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/KOWALKIEWICZ_KAROLINA_R_10-11.png?itok=xJ2tlBc5"
-              }
-            ]
-          },
-          {
             "id": "13283",
-            "division": "Poids coq",
+            "division": "Bantamweight Bout",
             "fighters": [
               {
                 "name": "John Garza",
