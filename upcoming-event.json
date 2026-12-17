@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-17T13:48:49.092549+00:00",
+  "fetchedAt": "2026-12-17T22:30:45.034346+00:00",
   "event": {
     "name": "UFC Fight Night",
     "headline": "Yair Rodriguez vs Steve Garcia",
@@ -132,6 +132,22 @@
             ]
           },
           {
+            "id": "13279",
+            "division": "Middleweight Bout",
+            "fighters": [
+              {
+                "name": "Gilbert Urbina",
+                "url": "https://www.ufc.com/athlete/gilbert-urbina",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-02/URBINA_GILBERT_L_02-03.png?itok=ObjLiUvE"
+              },
+              {
+                "name": "Robert Valentin",
+                "url": "https://www.ufc.com/athlete/robert-valentin-frey",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/VALENTIN_ROBERT_R_08-01.png?itok=-0xSNlnc"
+              }
+            ]
+          },
+          {
             "id": "13277",
             "division": "Heavyweight Bout",
             "fighters": [
@@ -176,6 +192,22 @@
                 "name": "Elisha Ellison",
                 "url": "https://www.ufc.com/athlete/elisha-ellison",
                 "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/ELLISON_ELISHA_R_07-11.png?itok=RZifvGjl"
+              }
+            ]
+          },
+          {
+            "id": "13285",
+            "division": "Women's Strawweight Bout",
+            "fighters": [
+              {
+                "name": "Sam Hughes",
+                "url": "https://www.ufc.com/athlete/sam-hughes",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2024-02/HUGHES_SAM_L_02-24.png?itok=VnUkusBq"
+              },
+              {
+                "name": "Karolina Kowalkiewicz",
+                "url": "https://www.ufc.com/athlete/karolina-kowalkiewicz",
+                "imageUrl": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/KOWALKIEWICZ_KAROLINA_R_10-11.png?itok=xJ2tlBc5"
               }
             ]
           },
